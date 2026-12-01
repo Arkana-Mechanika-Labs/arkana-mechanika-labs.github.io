@@ -42,6 +42,19 @@ the game comes with the Workshop.
 - has a **Cards** page that shows how the game's cards fit together (below);
 - comes with short sample packs, the translator's guide, and the example sound pack and mod.
 
+A card text opens in rows, the English above your translation, and the preview on the right draws it as the game will:
+
+![A card text in the editor, with the game's preview](/images/1.2.0/workshop-editor-card-text.png)
+
+A screen text gets a bar that says whether it fits, and a **Layout** row that gives it a wider box, more lines or
+another font when your language needs the room:
+
+![A screen text, its width bar and layout](/images/1.2.0/workshop-editor-screen-layout.png)
+
+And your pack plays in the game, here a sample in Korean:
+
+![The city church card in Korean, from a sample pack](/images/1.1.0/korean-church.jpg)
+
 ## The Cards page
 
 New in 1.2. Open it from the Workshop's **…** menu (**Cards…**). It shows the game's cards, the exits between them and
@@ -50,8 +63,21 @@ appears, and under what conditions, before you translate it.
 
 ![The Cards page's graph of all the game's cards](/images/1.2.0/workshop-cards-graph.png)
 
-**Play this card** starts the game at a chosen card, on a Quick Start party, with the world set as the card needs. It is
-a preview: the way there is skipped. Its saves stay in the Workshop's own folder, apart from your games.
+**Card** shows a card as the game draws it, from your own game files, with every text block it can show and the
+conditions that show it, and the cards that lead to it and from it:
+
+![A card in the Cards page, drawn as the game draws it](/images/1.2.0/workshop-cards-card-view.png)
+
+**World state** lists what the cards read and write (a city's flags, the hour, events, quests), who sets each item and
+who reads it:
+
+![The world state's view of a city's flags, bit by bit](/images/1.2.0/workshop-cards-world-state.png)
+
+**Play this card** starts the game at a chosen card, on a Quick Start party, with the world set as the card needs. Before
+it starts, it shows what it will set. It is a preview: the way there is skipped. Its saves stay in the Workshop's own
+folder, apart from your games.
+
+![Play this card: what the scenario sets before the game starts](/images/1.2.0/workshop-cards-play-this-card.png)
 
 The first time you open the page, the Workshop builds its card database from your own game folder. That takes about a
 minute, and is done again only when the Workshop or the game's files change. The database holds your game's texts, so it
