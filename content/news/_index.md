@@ -10,6 +10,7 @@ sidebar:
 Releases and announcements. The devlogs written during the earlier development are kept in the [archives](/archives/devlogs/).
 
 {{< cards >}}
+{{< card link="1.2.0-rc1-released" title="Darklands Restoration Project 1.2.0-rc1 is out" icon="sparkles" subtitle="December 1, 2026. The first release candidate of 1.2: choose the rules you play, Original, Fixed or Restored. Please try it before it becomes 1.2.0." >}}
 {{< card link="1.1.5-released" title="Darklands Restoration Project 1.1.5 is out" icon="sparkles" subtitle="November 26, 2026. A small fix to 1.1: Groningen shows right again after a game loaded in the wilderness." >}}
 {{< card link="1.1.4-released" title="Darklands Restoration Project 1.1.4 is out" icon="sparkles" subtitle="November 25, 2026. A small fix to 1.1: with the HD fonts the pointer and card texts draw cleanly again, and language packs reach many more texts." >}}
 {{< card link="1.1.3-released" title="Darklands Restoration Project 1.1.3 is out" icon="sparkles" subtitle="November 25, 2026. A small fix to 1.1 for translators: the descriptions of saints, formulae and cities can be translated, with a new Workshop beta." >}}
