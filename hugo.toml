@@ -94,6 +94,11 @@ enableRobotsTXT = true
     parent = "project"
     weight = 40
   [[menu.main]]
+    name = "Darklands Workshop"
+    url = "/workshop/"
+    parent = "project"
+    weight = 45
+  [[menu.main]]
     name = "Tools"
     url = "/tools/"
     parent = "project"
