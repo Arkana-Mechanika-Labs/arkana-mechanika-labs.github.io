@@ -35,7 +35,7 @@ Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ)
 
 ## Translating: the Darklands Workshop (beta)
 
-The **Darklands Workshop** is the translators' editor. [Workshop 1.2.0-beta.1](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0) comes in the game's 1.2.0 release and needs the game 1.2 or later; unzip it into the game's folder. Its download, what it does, the Cards page, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
+The **Darklands Workshop** is the translators' editor. With the game 1.1.5 above, use [Workshop 1.1.0-beta.3](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/workshop-v1.1.0-beta.3). If you are testing the game's [1.2.0-rc2](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0-rc2), use Workshop 1.2.0-beta.2 from that release: it needs 1.2.0-rc2 and adds the Cards page. Unzip either into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
 
 To play in another language, put a language pack in `packs/languages` and choose it on the launcher's Advanced tab.
 
