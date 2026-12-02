@@ -109,7 +109,7 @@
         "src/Darklands.Presentation/LoadGameScreen.cs:18"
       ],
       "original": "R037+0x8B76",
-      "note": "Alt-L asks \"Loading is irreversable. Proceed?\" and then clears the party slots and frees the events before the load screen opens; in a game that screen has no Return button, and leaving it with Esc goes on with the emptied game (R037+0x8B76). Registered as B-14d327, with the fix flag FixLoadScreenEscape."
+      "note": "Alt-L asks \"Loading is irreversable. Proceed?\" and then clears the party slots and frees the events before the load screen opens; in a game that screen has no Return button, and leaving it with Esc goes on with the emptied game (R037+0x8B76). Registered as B-14d327, and the Fixed rules fix it."
     },
     "RPT-PLATFORM-0001": {
       "verdict": "not-in-483.07",
@@ -1109,7 +1109,7 @@
         "src/Darklands.Cards/Scripts/S057/ChurchAtNight_CityC01.cs:162"
       ],
       "original": "R057+0x0D32",
-      "note": "Asking the altar boy in hour bands 4 and 5 (and above 7) names a stale stack word as the hour in the original (-1, Matins: the hint's local left at the same address); the restoration reproduces it, FixChurchAltarBoyStaleHour fixes it. The night church is normally entered only at night, so these bands are hardly reached."
+      "note": "Asking the altar boy in hour bands 4 and 5 (and above 7) names a stale stack word as the hour in the original (-1, Matins: the hint's local left at the same address); the restoration reproduces it, and the Fixed rules fix it. The night church is normally entered only at night, so these bands are hardly reached."
     },
     "DL-ORIG-GAME-0023": {
       "verdict": "not-in-483.07",
@@ -1134,15 +1134,13 @@
     },
     "DL-ORIG-GAME-0026": {
       "verdict": "covered",
-      "register": [
-        "Z-ce9f89"
-      ],
+      "register": [],
       "source": [
         "src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs:109",
         "src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs:110"
       ],
       "original": "R076+0x0694",
-      "note": "The 120-hour arm of the ban set after an extreme surrender is unreachable, since only a party at -75 or worse gets there; recorded as dormant."
+      "note": "The 120-hour arm of the ban set after an extreme surrender is reachable in play (a party at -75 or worse gets there), so it is not a hidden branch; the code reproduces both arms as the original does (checked 2026-11-25)."
     },
     "DL-ORIG-GAME-0027": {
       "verdict": "covered",

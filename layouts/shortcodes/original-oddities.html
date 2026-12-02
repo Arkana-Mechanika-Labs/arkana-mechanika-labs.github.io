@@ -1,18 +1,29 @@
 {{- $data := index .Site.Data "original_oddities" -}}
 {{- $repo := $data.source_repository -}}
 {{- $parts := split $data.source_version "+" -}}
-{{- $version := cond (gt (len $parts) 1) (printf "%s + %s commits" (index $parts 0) (index $parts 1)) $data.source_version -}}
+{{- $version := cond (gt (len $parts) 1) (printf "%s + %s %s" (index $parts 0) (index $parts 1) (cond (eq (index $parts 1) "1") "commit" "commits")) $data.source_version -}}
+{{- $mended := add $data.counts.fixed $data.counts.fixed_every_mode -}}
 <div class="drp-bug-reference" data-bug-catalog>
   {{- $carried := $data.counts.carried_over -}}
   <div class="drp-bug-snapshot">
-    <div><strong>{{ $data.counts.reproduced }}</strong><span>original bugs reproduced</span></div>
+    <div><strong>{{ $data.counts.reproduced }}</strong><span>original bugs recorded</span></div>
+    <div><strong>{{ $data.counts.fixed }}</strong><span>fixed in the Fixed and Restored rules</span></div>
+    <div><strong>{{ $data.counts.fixed_every_mode }}</strong><span>fixed in every rule set</span></div>
+    <div><strong>{{ $data.counts.kept }}</strong><span>kept as the original</span></div>
+  </div>
+  <div class="drp-bug-snapshot drp-bug-snapshot--three">
     <div><strong>{{ $data.counts.dormant_total }}</strong><span>hidden branches recorded</span></div>
     <div><strong>{{ $data.counts.reported_leads }}</strong><span>reported leads</span></div>
     <div><strong>{{ $version }}</strong><span>source version ({{ $data.source_commit_date }})</span></div>
   </div>
+  <p class="drp-bug-counts-note">Of the {{ $data.counts.reproduced }} bugs in the register, {{ $mended }} are mended and {{ $data.counts.kept }} are kept as the original, either not decided yet or on purpose (the entry says which). The <a href="{{ $repo }}/blob/master/docs/FIXED.md" target="_blank" rel="noopener noreferrer">list of fixes</a> counts what a player notices, so it has {{ $data.counts.fixed_player_changes }} changes for the Fixed rules; one change can mend several rows of the register, and these {{ $data.counts.fixed_player_changes }} cover {{ $data.counts.fixed_gameplay_rows }} of the {{ $data.counts.fixed }} rows fixed in Fixed. The {{ $data.counts.fixed_every_mode }} fixed in every rule set are the bugs that damage a saved game or end the program, and plain drawing glitches: they are mended with the Original rules too, and only the testers' exact mode keeps them.</p>
 
-  <div class="drp-bug-legend" aria-label="Section legend">
-    <div><span class="drp-bug-dot confirmed"></span><strong>Reproduced</strong><p>A bug of the original that the restoration keeps for now, checked against the original program.</p></div>
+  <div class="drp-bug-legend" aria-label="Status legend">
+    <div><span class="drp-bug-dot fixed"></span><strong>Fixed</strong><p>Mended in the Fixed rules, the default for new games, and in Restored. The Original rules keep it as in 1992.</p></div>
+    <div><span class="drp-bug-dot every"></span><strong>Fixed in every rule set</strong><p>Mended in Original too: it damages a saved game or ends the program, or is a plain drawing glitch.</p></div>
+    <div><span class="drp-bug-dot confirmed"></span><strong>Kept as the original</strong><p>Not decided yet, or kept on purpose; the entry gives the reason where the register has one.</p></div>
+  </div>
+  <div class="drp-bug-legend drp-bug-legend--two" aria-label="Section legend">
     <div><span class="drp-bug-dot dormant"></span><strong>Hidden</strong><p>A branch present in the original that the game never reaches; the restoration keeps it hidden too.</p></div>
     <div><span class="drp-bug-dot reported"></span><strong>Reported</strong><p>A report from players or documentation, kept as a lead until it is checked against the original.</p></div>
   </div>
@@ -23,11 +34,17 @@
       <input id="bug-reference-search" type="search" placeholder="Try saint, alchemy, battle, inn, money…" autocomplete="off" data-bug-search>
       <button type="button" data-bug-clear>Clear</button>
     </div>
+    <div class="drp-bug-filter" role="group" aria-label="Show bugs by status">
+      <button type="button" data-status-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-status-filter="fixed" aria-pressed="false">Fixed</button>
+      <button type="button" data-status-filter="every" aria-pressed="false">Fixed in every rule set</button>
+      <button type="button" data-status-filter="kept" aria-pressed="false">Kept as the original</button>
+    </div>
     <p><span data-bug-visible>{{ add (add (add $data.counts.reproduced $data.counts.dormant_curated) $data.counts.reported_leads) $data.counts.earlier_findings }}</span> entries shown</p>
   </div>
 
   <nav class="drp-bug-jump" aria-label="Bug reference sections">
-    <a href="#reproduced-original-bugs">Reproduced bugs</a>
+    <a href="#reproduced-original-bugs">Original bugs</a>
     <a href="#hidden-original-branches">Hidden branches</a>
     <a href="#reported-leads">Reported leads</a>
     <a href="#earlier-findings">Earlier findings</a>
@@ -37,20 +54,28 @@
   <section class="drp-bug-tier" id="reproduced-original-bugs" data-bug-section>
     <div class="drp-bug-tier-heading">
       <span class="drp-bug-tier-number">01</span>
-      <div><h2>Original bugs the restoration reproduces</h2><p>Each of these is a defect of the original program. For this first release the restoration keeps them, so that what you play is the original game; they will be fixed one by one. Where a fix already exists in the code it is off by default.</p></div>
+      <div><h2>Original bugs and what 1.2 does with them</h2><p>Each of these is a defect of the original program, recorded in the register and checked against it. With the <strong>Original</strong> rules the game still plays every one of them as in 1992, so the original stays playable exactly. <strong>Fixed</strong>, the default for new games since 1.2, mends the ones marked fixed; <strong>Restored</strong> is Fixed plus the restorations. The work is in progress: most of the bugs kept are not decided yet, and more will be mended in later versions, one set at a time, each researched, decided and tested. <a href="{{ $repo }}/blob/master/docs/ORIGINAL-VS-FIXED.md" target="_blank" rel="noopener noreferrer">Original, Fixed and Restored</a> says what each is for.</p></div>
     </div>
     <div class="drp-bug-list">
       {{- range $data.reproduced }}
       {{- $search := printf "%s %s %s %s %s" .id .title .area .original .summary | plainify | lower -}}
-      <details class="drp-bug-entry drp-bug-entry--confirmed" id="{{ .id }}" data-bug-entry data-search="{{ $search }}">
+      {{- $status := .status -}}
+      {{- $label := cond (eq $status "fixed") "Fixed" (cond (eq $status "every") "Fixed in every rule set" "Kept as the original") -}}
+      {{- $search = printf "%s %s" $search (lower $label) -}}
+      <details class="drp-bug-entry drp-bug-entry--{{ $status }}" id="{{ .id }}" data-bug-entry data-status="{{ $status }}" data-search="{{ $search }}">
         <summary>
-          <span class="drp-bug-id">{{ .area }}</span>
+          <span class="drp-bug-id">{{ .area }}<br><span class="drp-verdict-badge">{{ $label }}</span></span>
           <span class="drp-bug-title">{{ .title | plainify }}</span>
           <span class="drp-bug-chevron" aria-hidden="true"></span>
         </summary>
         <div class="drp-bug-entry-body">
           <dl>
-            <div><dt>Status</dt><dd>Reproduced in {{ $version }}{{ with .fix }}; a fix exists in the code (<code>{{ . }}</code>, off by default){{ end }}</dd></div>
+            <div><dt>Status</dt><dd>
+              {{- if eq .status "fixed" }}Fixed in the Fixed and Restored rules, from 1.2. The Original rules keep it as in 1992.{{ with .status_note }} {{ . }}{{ end }}
+              {{- else if eq .status "every" }}Fixed in every rule set, Original included. Only the testers' exact mode keeps it.
+              {{- else }}Kept as the original{{ with .status_note }}: {{ strings.TrimSuffix "." . }}{{ else }}; not decided yet{{ end }}.{{ end -}}
+            </dd></div>
+            {{- with .fixed_entry }}<div><dt>In the list of fixes</dt><dd><a href="{{ .href }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a> (under “{{ .section }}”)</dd></div>{{ end }}
             <div><dt>In the original</dt><dd><code>{{ .original }}</code></dd></div>
             <div><dt>In the source</dt><dd><a href="{{ $repo }}/blob/{{ $data.source_commit }}/{{ index (split .code ":") 0 }}#L{{ index (split (index (split .code ":") 1) " ") 0 }}" target="_blank" rel="noopener noreferrer"><code>{{ .code }}</code></a></dd></div>
             <div><dt>Register entry</dt><dd><code>{{ .id }}</code></dd></div>
@@ -146,7 +171,7 @@
 
   <section class="drp-bug-sync" id="catalogue-synchronization">
     <h2>Source</h2>
-    <p>Sections 01 and 02 are generated from the faithfulness registers of <a href="{{ $repo }}" target="_blank" rel="noopener noreferrer">darklands-restoration</a> {{ $version }} (commit <code>{{ substr $data.source_commit 0 12 }}</code>, {{ $data.source_commit_date }}): <code>docs/faithfulness/original_bugs.csv</code> and <code>dormant.csv</code>. The registers in the repository are authoritative. Refresh with <code>python tools/sync-restoration-registers.py --repo &lt;checkout&gt;</code>.</p>
+    <p>Sections 01 and 02 are generated from the faithfulness registers of <a href="{{ $repo }}" target="_blank" rel="noopener noreferrer">darklands-restoration</a> master {{ substr $data.source_commit 0 8 }}, {{ $version }} (commit <code>{{ substr $data.source_commit 0 12 }}</code>, {{ $data.source_commit_date }}): <code>docs/faithfulness/original_bugs.csv</code> for the bugs, <code>switches.csv</code> for which rules a fix is on in, <code>docs/FIXED.md</code> for the list of fixes, and <code>dormant.csv</code>. The registers in the repository are authoritative. Refresh with <code>python tools/sync-restoration-registers.py --repo &lt;checkout&gt;</code>.</p>
   </section>
 </div>
 
@@ -159,12 +184,14 @@
   const count = root.querySelector('[data-bug-visible]');
   const entries = [...root.querySelectorAll('[data-bug-entry]')];
   const groups = [...root.querySelectorAll('[data-bug-group]')];
+  const filters = [...root.querySelectorAll('[data-status-filter]')];
+  let status = 'all';
 
   const update = () => {
     const query = input.value.trim().toLocaleLowerCase();
     let visible = 0;
     entries.forEach(entry => {
-      const match = !query || entry.dataset.search.includes(query);
+      const match = (!query || entry.dataset.search.includes(query)) && (status === 'all' || entry.dataset.status === status);
       entry.hidden = !match;
       if (match) visible += 1;
       if (query && match && entry.tagName === 'DETAILS') entry.open = true;
@@ -191,9 +218,17 @@
   window.addEventListener('hashchange', openTarget);
   openTarget();
 
+  filters.forEach(button => button.addEventListener('click', () => {
+    status = button.dataset.statusFilter;
+    filters.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+    update();
+  }));
+
   input.addEventListener('input', update);
   clear.addEventListener('click', () => {
     input.value = '';
+    status = 'all';
+    filters.forEach(other => other.setAttribute('aria-pressed', String(other.dataset.statusFilter === 'all')));
     entries.forEach(entry => { if (entry.tagName === 'DETAILS') entry.open = false; });
     groups.forEach(group => { group.open = false; });
     update();
