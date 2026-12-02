@@ -74,6 +74,11 @@ enableRobotsTXT = true
     parent = "project"
     weight = 10
   [[menu.main]]
+    name = "The Restored Rules"
+    url = "/restored/"
+    parent = "project"
+    weight = 15
+  [[menu.main]]
     name = "How It Is Made"
     url = "/method/"
     parent = "project"
