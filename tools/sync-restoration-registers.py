@@ -55,10 +55,30 @@ def without_flag_names(text: str) -> str:
     text = re.sub(r'\(fix flag ' + names + r': ', '(', text)                                       # (fix flag FixSomething: why)
     text = re.sub(r'\s*Decision:.*$', '', text, flags=re.S)                                          # the register's own bookkeeping
     text = re.sub(r'[;,]? the switch of the rule is planned as ' + names, '', text)
-    text = re.sub(r'^' + names + r'\s*[-:]\s*', '', text)                                            # a note that opens with the name
+    text = re.sub(r'^(?:OriginalBehaviour\.)?' + names + r'\s*[-:]\s*', '', text)                                            # a note that opens with the name
     text = re.sub(r'(?:OriginalBehaviour\.)?' + names, 'its fix', text)
     text = re.sub(r'\s*\(its fix[,;][^()]*\)', '', text)                                          # its register bookkeeping                             # whatever is left
     return text.strip()
+
+
+ADDRESS = r'(?:R\d{3}\+0x[0-9A-Fa-f]+|DS:[0-9A-F]{4}|\+0x[0-9A-Fa-f]+)'
+
+
+def without_addresses(text: str) -> str:
+    """The original's addresses taken out of a title (they stay in the entry's details): a parenthesis that holds one, a leading
+    code address (the sentence then starts at its verb), and "at <address>"."""
+    text = re.sub(r'\s*\([^()]*' + ADDRESS + r'[^()]*\)', '', text)
+    text = re.sub(r'^R\d{3}\+0x[0-9A-Fa-f]+(?:\.\.(?:0x)?[0-9A-Fa-f]+)?(?:\s*\([^()]*\))?\s*', '', text)
+    text = re.sub(r'\s+at ' + ADDRESS + r'(?:\.\.(?:0x)?[0-9A-Fa-f]+)?', '', text)
+    return text.strip()
+
+
+def title_for(note: str) -> str:
+    """The title of a bug: the register note's first clause without the switch names and the addresses; a clause that is only an
+    address is left as the register wrote it (the address is then all it says)."""
+    plain = without_flag_names(note)
+    title = title_of(without_addresses(plain))
+    return title if (title[:1].isalnum() or title[:1] == '"') and len(title) >= 12 else title_of(plain)
 
 
 def title_of(note: str) -> str:
@@ -169,7 +189,7 @@ def main():
         where = '.'.join(x for x in (r['type'], r['member']) if x)
         reproduced.append({
             'id': r['id'],
-            'title': title_of(without_flag_names(r['note'])),
+            'title': title_for(r['note']),
             'area': AREAS.get(r['area'], r['area']),
             'original': r['original'],
             'code': f"{r['file']}:{r['line']}" + (f" ({where})" if where else ''),
