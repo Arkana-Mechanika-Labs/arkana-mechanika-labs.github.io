@@ -11,6 +11,8 @@ width: normal
   <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases" class="drp-btn drp-btn-outline" target="_blank" rel="noopener noreferrer">All releases ↗</a>
 </div>
 
+**Want to help test 1.2?** The [1.2.0-rc2 release candidate](/news/1.2.0-rc2-released/) lets you choose the rules you play, and switch a game you are already playing. 1.1.5 above stays the stable release.
+
 **You need your own copy of Darklands** (version 483.07, for example the GOG or Steam release). Nothing from the game is included: the program reads your installation.
 
 ## Getting started
