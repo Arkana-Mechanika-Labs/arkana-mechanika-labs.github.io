@@ -1,6 +1,6 @@
 ---
 title: The Darklands Workshop
-description: "The Darklands Workshop (beta): the editor for translating Darklands into your language, with a Cards page that shows how the game's cards fit together. Beta 1.2.0-beta.2 is for testing the game's 1.2.0-rc2."
+description: "The Darklands Workshop (beta): the editor for translating Darklands into your language, with a Cards page that shows how the game's cards fit together. Beta 1.2.0-beta.3, with the game's 1.2.0."
 toc: true
 width: normal
 ---
@@ -10,21 +10,18 @@ draws it, checks your translation with the game's own check, and starts the game
 free, it is a beta, and it is made for translators who are not programmers.
 
 <div class="drp-hero-buttons">
-  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0-rc2/DarklandsWorkshop-1.2.0-beta.2-win-x64.zip" class="drp-btn drp-btn-primary">Download Workshop 1.2.0-beta.2 for Windows (93 MB)</a>
-  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0-rc2/DarklandsWorkshop-1.2.0-beta.2-linux-x64.tar.gz" class="drp-btn drp-btn-outline">Linux, experimental (90 MB)</a>
+  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsWorkshop-1.2.0-beta.3-win-x64.zip" class="drp-btn drp-btn-primary">Download Workshop 1.2.0-beta.3 for Windows (93 MB)</a>
+  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsWorkshop-1.2.0-beta.3-linux-x64.tar.gz" class="drp-btn drp-btn-outline">Linux, experimental (91 MB)</a>
 </div>
 
-**This Workshop is a beta for testing the game's 1.2.0-rc2**, a test version of 1.2, and needs that game. It is in the
-[1.2.0-rc2 release](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0-rc2). If you
-play the stable game 1.1.5, use
-[Workshop 1.1.0-beta.3](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/workshop-v1.1.0-beta.3)
-(Windows 80 MB, Linux 78 MB) instead: it does everything below except the Cards page.
+**This Workshop is a beta, for the game 1.2.0**, and needs that game or a later one. It is in the
+[1.2.0 release](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0), beside the game.
 
 ## Download and install
 
-1. You need **Darklands Restoration 1.2.0-rc2**: get it from the
-   [same release](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0-rc2) and unzip it
-   over your game (your saved games and settings stay; keep a copy of your `SAVES` folder while you test). The
+1. You need **Darklands Restoration 1.2.0**: get it from the
+   [same release](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0) or the [Download page](/download/) and unzip it
+   over your game (your saved games and settings stay). The
    Workshop plays your translation with the game beside it, and an older game cannot start the way the Workshop asks it
    to. With an older game, the Workshop says so and tells you which release to get; the editor still works until then.
 2. Download the Workshop above and **unzip it into the game's folder** (the one with `DarklandsRP.exe`). It makes a
@@ -65,7 +62,7 @@ And your pack plays in the game, here a sample in Korean:
 
 ## The Cards page
 
-New in Workshop 1.2.0-beta.2, with the game's 1.2.0-rc2. Open it from the Workshop's **…** menu (**Cards…**). It shows the game's cards, the exits between them and
+New in the Workshop of 1.2 (1.2.0-beta.3). Open it from the Workshop's **…** menu (**Cards…**). It shows the game's cards, the exits between them and
 the world's state they read and change, as a graph, card by card, or item by item. It helps you see where a text
 appears, and under what conditions, before you translate it.
 

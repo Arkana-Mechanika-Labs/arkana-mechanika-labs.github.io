@@ -136,4 +136,4 @@ yet.
 - [The restoration register](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/faithfulness/RESTORATION.md):
   every item considered, its sources, and the ones set aside and why.
 - [The roadmap](/roadmap/): what comes next.
-- Try it in the [1.2.0-rc2 release candidate](/news/1.2.0-rc2-released/).
+- Try it in [1.2](/news/1.2.0-released/): [Download](/download/).

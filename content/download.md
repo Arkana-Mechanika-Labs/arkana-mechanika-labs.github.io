@@ -6,18 +6,18 @@ width: normal
 ---
 
 <div class="drp-hero-buttons">
-  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.1.5/DarklandsRP-1.1.5-win-x64.zip" class="drp-btn drp-btn-primary">Download 1.1.5 for Windows (43 MB)</a>
-  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.1.5/DarklandsRP-1.1.5-linux-x64.tar.gz" class="drp-btn drp-btn-outline">Linux and Steam Deck, experimental (43 MB)</a>
+  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-win-x64.zip" class="drp-btn drp-btn-primary">Download 1.2.0 for Windows (45 MB)</a>
+  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-linux-x64.tar.gz" class="drp-btn drp-btn-outline">Linux and Steam Deck, experimental (45 MB)</a>
   <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases" class="drp-btn drp-btn-outline" target="_blank" rel="noopener noreferrer">All releases ↗</a>
 </div>
 
-**Want to help test 1.2?** The [1.2.0-rc2 release candidate](/news/1.2.0-rc2-released/) lets you choose the rules you play, and switch a game you are already playing. 1.1.5 above stays the stable release.
+**New in 1.2:** choose the rules you play (Original, Fixed or Restored), and switch a game you are already playing. [What's new](/news/1.2.0-released/).
 
 **You need your own copy of Darklands** (version 483.07, for example the GOG or Steam release). Nothing from the game is included: the program reads your installation.
 
 ## Getting started
 
-1. Download `DarklandsRP-1.1.5-win-x64.zip` and unpack it into a folder of its own, or over your 1.1.x or 1.0 folder. It holds `DarklandsRP.exe`, `DarklandsRP Launcher.exe`, `SDL3.dll`, `libmt32emu.dll`, an `MT32_ROMS` folder for your MT-32 ROM files, a `SOUNDFONT` folder for a SoundFont of your own, `mods` and `packs` folders (with the HD fonts pack, and room for language and sound packs), the licence, the third-party notices, the guides and the release notes.
+1. Download `DarklandsRP-1.2.0-win-x64.zip` and unpack it into a folder of its own, or over your 1.1.x or 1.0 folder. It holds `DarklandsRP.exe`, `DarklandsRP Launcher.exe`, `SDL3.dll`, `libmt32emu.dll`, an `MT32_ROMS` folder for your MT-32 ROM files, a `SOUNDFONT` folder for a SoundFont of your own, `mods` and `packs` folders (with the HD fonts pack, and room for language and sound packs), the licence, the third-party notices, the guides and the release notes.
 2. Start `DarklandsRP Launcher.exe`. The launcher finds your Darklands by itself (GOG, Steam, or a folder next to it); check the game folder and the settings (display, picture filter with a preview, sound, packs), then press Play. They are kept in `darklands.settings.json`. Later, `DarklandsRP.exe` starts the game directly; the launcher is there whenever you want to change something.
 3. Play. It starts like the original: the banner, the opening, then the start screen.
 
@@ -35,13 +35,13 @@ Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ)
 
 ## Translating: the Darklands Workshop (beta)
 
-The **Darklands Workshop** is the translators' editor. With the game 1.1.5 above, use [Workshop 1.1.0-beta.3](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/workshop-v1.1.0-beta.3). If you are testing the game's [1.2.0-rc2](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0-rc2), use Workshop 1.2.0-beta.2 from that release: it needs 1.2.0-rc2 and adds the Cards page. Unzip either into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
+The **Darklands Workshop** is the translators' editor. Use [Workshop 1.2.0-beta.3](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0), in the same release as the game 1.2.0 above: it needs that game, and has the Cards page. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
 
 To play in another language, put a language pack in `packs/languages` and choose it on the launcher's Advanced tab.
 
 ### Linux and the Steam Deck (experimental)
 
-`DarklandsRP-1.1.5-linux-x64.tar.gz` runs on Linux x64 and on the Steam Deck, in desktop mode or added to Steam as a non-Steam game. Unpack it with `tar` so that `DarklandsRP` stays executable, then start `./DarklandsRP-Launcher` for the settings or `./DarklandsRP` for the game. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. This build has been tested by the automated builds only; if something does not work, please report it with your distribution and what you saw.
+`DarklandsRP-1.2.0-linux-x64.tar.gz` runs on Linux x64 and on the Steam Deck, in desktop mode or added to Steam as a non-Steam game. Unpack it with `tar` so that `DarklandsRP` stays executable, then start `./DarklandsRP-Launcher` for the settings or `./DarklandsRP` for the game. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. This build has been tested by the automated builds only; if something does not work, please report it with your distribution and what you saw.
 
 ## Music and sound
 
@@ -60,6 +60,12 @@ The keys and the mouse are the original's (Alt-S save, Alt-L load, Alt-P pause, 
 ## Release notes
 
 The full notes of each release are on [GitHub](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases).
+
+### 1.2.0 — December 9, 2026
+
+Version 1.2 lets you choose the rules you play. **Fixed**, the new default for new games, is the 1992 game with its gameplay bugs mended, so that potions, saints, chances and rewards do what the game's own texts and the manual say. **Original** keeps the 1992 rules. **Restored** adds four things the 1992 game holds but never lets you reach ([the Restored page](/restored/)). The rules are kept in each saved game, and the new settings screen (**Alt+T**) switches a game you are already playing, keeping a copy of the save first; a game saved before 1.2 loads with the Original rules. The Comfort interface gains more keys and fixes, many from senner007's reports and pull requests; Chinese, Japanese and Korean packs get pixel fonts on a grid; and Workshop 1.2.0-beta.3, in the same release, has the Cards page. All 1,057 recorded battles and sessions agree with the original. Your saved games and settings carry over. [What's new](/news/1.2.0-released/).
+
+SHA-256 of the Windows zip: `5a98d1c930b371de66ab496f7dfdce79077e5891a5cbd645ee2072e99d4b33ed`; of the Linux archive: `11fc716f171e7fd3c561ab62a736db7b6ff867548fdbd6e52486f21df819ce7c`
 
 ### 1.1.5 — November 26, 2026
 

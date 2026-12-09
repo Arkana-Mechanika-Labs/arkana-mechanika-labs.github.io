@@ -1,6 +1,6 @@
 ---
 title: Darklands Restoration Project
-description: MicroProse's 1992 role-playing game Darklands, rebuilt in C# to run on today's Windows and to play exactly like the original. Version 1.1 is out.
+description: MicroProse's 1992 role-playing game Darklands, rebuilt in C# to run on today's Windows and to play exactly like the original. Version 1.2 is out.
 toc: false
 width: wide
 params:
@@ -12,9 +12,9 @@ params:
   <div class="drp-hero-copy">
     <div class="drp-hero-eyebrow">Arkana Mechanika Studios</div>
     <p class="drp-hero-tagline">Darklands, rebuilt for today's Windows</p>
-    <p class="drp-hero-subtitle">MicroProse's 1992 role-playing game of saints, alchemy, witches and robber knights, running without DOSBox and playing exactly like the original. Version 1.1 is out.</p>
+    <p class="drp-hero-subtitle">MicroProse's 1992 role-playing game of saints, alchemy, witches and robber knights, running without DOSBox and playing exactly like the original. Version 1.2 is out.</p>
     <div class="drp-hero-buttons">
-      <a href="/download/" class="drp-btn drp-btn-primary">Download 1.1</a>
+      <a href="/download/" class="drp-btn drp-btn-primary">Download 1.2</a>
       <a href="https://discord.gg/HjzWvmHhqZ" class="drp-btn drp-btn-outline" target="_blank" rel="noopener noreferrer">Join the Discord ↗</a>
       <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration" class="drp-btn drp-btn-outline" target="_blank" rel="noopener noreferrer">Source code ↗</a>
     </div>
@@ -47,8 +47,8 @@ Darklands is MicroProse's ambitious 1992 role-playing game set in a grounded, fo
 The Darklands Restoration Project brings it back as a native program. This is not a remake and not an emulator: every rule of the original — combat, prices, saints, alchemy, the cards of every city and encounter, the generators of castles, mines and battlefields — has been rewritten from the original program and checked against it. The screens, the music and the sound are the original's, drawn and played from your own copy of the game.
 
 <div class="drp-current-note">
-  <strong>Version 1.1 is out</strong>
-  <p>Darklands becomes translatable: language packs for the card texts, the screens, the names and the battle messages, HD fonts for English, the Interface switch, and the Darklands Workshop beta for translators. The game's rules are those of 1.0. You need your own copy of Darklands (GOG or Steam). <a href="/news/1.1.0-released/">What's new →</a> <a href="/download/">Get it →</a></p>
+  <strong>Version 1.2 is out</strong>
+  <p>Choose the rules you play: Fixed, the new default, mends the 1992 game's gameplay bugs; Original keeps the 1992 rules; Restored adds four things the 1992 game holds but never lets you reach. The rules are kept in each saved game, and a game you are already playing can switch. With a new settings screen (Alt+T) and a new Workshop beta. You need your own copy of Darklands (GOG or Steam). <a href="/news/1.2.0-released/">What's new →</a> <a href="/download/">Get it →</a></p>
 </div>
 
 ## New on the way to 1.0
