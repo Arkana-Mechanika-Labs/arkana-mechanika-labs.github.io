@@ -1,17 +1,17 @@
 {
   "schema": "darklands.original-oddities.public.v2",
   "source_repository": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration",
-  "source_commit": "edf6c34124af2eb89fe034ac4e845325d8edc54e",
-  "source_commit_date": "2026-12-02",
-  "source_version": "v1.2.0-rc2+2",
-  "generated": "2026-12-02",
+  "source_commit": "269b9c499325d4f359c03c880f0f6c40b0c6fe13",
+  "source_commit_date": "2026-12-09",
+  "source_version": "v1.2.0",
+  "generated": "2026-12-09",
   "counts": {
-    "reproduced": 295,
-    "reproduced_with_fix": 131,
+    "reproduced": 300,
+    "reproduced_with_fix": 136,
     "fixed": 91,
-    "fixed_every_mode": 41,
+    "fixed_every_mode": 46,
     "kept": 163,
-    "fixed_with_entry": 131,
+    "fixed_with_entry": 136,
     "fixed_player_changes": 72,
     "fixed_gameplay_rows": 90,
     "dormant_total": 873,
@@ -25,7 +25,7 @@
       "open": 20
     }
   },
-  "checked_against": "v1.2.0-rc2+2",
+  "checked_against": "v1.2.0",
   "reproduced": [
     {
       "id": "B-2e264a",
@@ -59,7 +59,7 @@
     },
     {
       "id": "B-08f8dd",
-      "title": "Damage queued faster than it is applied (blows resolved at engagement time, applied at the end of each...",
+      "title": "Damage queued faster than it is applied...",
       "area": "Battles",
       "original": "R014+0xAD5A",
       "code": "src/Darklands.Core/Battles/Attacks.cs:468 (Attacks.QueueDamage)",
@@ -124,7 +124,7 @@
     },
     {
       "id": "B-a044f7",
-      "title": "The original removes an empty group by shifting the later groups down but keeps testing the same (stale,...",
+      "title": "The original removes an empty group by shifting the later groups down but keeps testing the same...",
       "area": "Battles",
       "original": "R004+0x1D90",
       "code": "src/Darklands.Core/Battles/BattlefieldForces.cs:666 (BattlefieldForces.FixGroups)",
@@ -536,7 +536,7 @@
     },
     {
       "id": "B-fd2ef4",
-      "title": "The pile goes to the level SHOWN whatever level he fell on (merged with a pile of that level near his...",
+      "title": "The pile goes to the level SHOWN whatever level he fell on...",
       "area": "Battles",
       "original": "R014+0x2324",
       "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Loot.cs:25 (TacticalBattle.LeavePile)",
@@ -1054,7 +1054,7 @@
     },
     {
       "id": "B-77afe4",
-      "title": "The errand is made for giver 0, the town's merchants, where the card's own tests (an errand open, one done",
+      "title": "The errand is made for giver 0, the town's merchants, where the card's own tests...",
       "area": "Cards and encounters",
       "original": "R056+0x2782;R056+0x26CA",
       "code": "src/Darklands.Cards/Scripts/S056/CathedralByDay.cs:316 (CathedralByDay.AskForARelic)",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": "B-759d5e",
-      "title": "The original adds rand(10)+8 Endurance and rand(6)+6 Strength although text 6 says everyone is hurt (the...",
+      "title": "The original adds rand(10)+8 Endurance and rand(6)+6 Strength although text 6 says everyone is hurt...",
       "area": "Cards and encounters",
       "original": "R130+0x107E",
       "code": "src/Darklands.Cards/Scripts/S130/CavernOfFireAndHail.cs:102 (CavernOfFireAndHail.CreepAcrossUnderArmour)",
@@ -1115,7 +1115,7 @@
     },
     {
       "id": "B-8bb92c",
-      "title": "The loop's wrap test (`cmp ax, si",
+      "title": "The loop's wrap test...",
       "area": "Cards and encounters",
       "original": "R057+0x067C;R029+0x14A4",
       "code": "src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs:216 (CityChurchByDay.PhantomLack)",
@@ -1180,7 +1180,7 @@
     },
     {
       "id": "B-83f56d",
-      "title": "\"menu-choice-index = 2\" and \"param-plus-6 = 0x64\" overwrite the chosen potion and the chance (the...",
+      "title": "\"menu-choice-index = 2\" and \"param-plus-6 = 0x64\" overwrite the chosen potion and the chance...",
       "area": "Cards and encounters",
       "original": "R055+0x1136",
       "code": "src/Darklands.Cards/Scripts/S055/CityWallSallyPort.cs:106 (CityWallSallyPort.BlastWithPotion)",
@@ -1446,7 +1446,7 @@
     },
     {
       "id": "B-fea303",
-      "title": "Text 2 says \"teach $Text1 ... our teacher's ability is $Text2\", but the card sets neither slot (R070 sets...",
+      "title": "Text 2 says \"teach $Text1 ... our teacher's ability is $Text2\", but the card sets neither slot...",
       "area": "Cards and encounters",
       "original": "R070+0x1B04",
       "code": "src/Darklands.Cards/Scripts/S070/GuildMastersAudience.cs:157 (GuildMastersAudience.AskAboutTraining)",
@@ -1908,7 +1908,7 @@
     },
     {
       "id": "B-cf6e40",
-      "title": "The boars' \"outrun them\" chance is always 1 %, whatever the riders and the horses (the wolves' card counts...",
+      "title": "The boars' \"outrun them\" chance is always 1 %, whatever the riders and the horses...",
       "area": "Cards and encounters",
       "original": "R085+0x0CD8;R085+0x0CDE",
       "code": "src/Darklands.Cards/Scripts/S085/WildBoarsCharge.cs:93 (WildBoarsCharge.OutrunChance)",
@@ -1978,7 +1978,7 @@
     },
     {
       "id": "B-2c6441",
-      "title": "The weapon potions' kind 0x4A events (Deadly Blade, Strongedge, Great Power",
+      "title": "The weapon potions' kind 0x4A events...",
       "area": "Events",
       "original": "R029+0x448A",
       "code": "src/Darklands.Core/Events/EventExpiry.cs:161 (EventExpiry.UndoBoost)",
@@ -2104,7 +2104,7 @@
     },
     {
       "id": "B-abb9be",
-      "title": "A click lights any of the four shop rows (R032+0x0000",
+      "title": "A click lights any of the four shop rows...",
       "area": "Rules",
       "original": "R032+0x0F60",
       "code": "src/Darklands.Simulation/BarterSession.cs:100 (BarterSession.Purchase)",
@@ -2129,7 +2129,7 @@
     },
     {
       "id": "B-9d82a1",
-      "title": "The scan for the member's brews starts at the slot numbered as many as there are formulas (1462:1F71 `mov...",
+      "title": "The scan for the member's brews starts at the slot numbered as many as there are formulas...",
       "area": "Rules",
       "original": "R036+0x1EC2",
       "code": "src/Darklands.Core/Rules/Brewing.cs:284 (Brewing.CallOff)",
@@ -2264,7 +2264,7 @@
     },
     {
       "id": "B-ae5599",
-      "title": "Fact 0x17 (the guild the agitators meet in, a bit 1 << d for the first d from a random one with...",
+      "title": "Fact 0x17...",
       "area": "Rules",
       "original": "R039+0x0558",
       "code": "src/Darklands.Core/Rules/CityPolitics.cs:178 (CityPolitics.SetUpCity)",
@@ -2414,7 +2414,7 @@
     },
     {
       "id": "B-cf6bdb",
-      "title": "The rewrite finds store 1 by the signed low byte of its offset (p = buf + (signed char)buf[2], cbw...",
+      "title": "The rewrite finds store 1 by the signed low byte of its offset (p = buf +...",
       "area": "Rules",
       "original": "R035+0x04BC;R035+0x1468",
       "code": "src/Darklands.Core/Items/ItemStores.cs:277 (ItemStores.Rewrite)",
@@ -2469,7 +2469,7 @@
     },
     {
       "id": "B-dc949d",
-      "title": "The second test reads party[leader] instead of party[i] (as in the source",
+      "title": "The second test reads party[leader] instead of party[i]...",
       "area": "Rules",
       "original": "R040+0x0000",
       "code": "src/Darklands.Core/Rules/LootSharing.cs:34 (LootSharing.ReplaceFallenLeader)",
@@ -2644,7 +2644,7 @@
     },
     {
       "id": "B-23a975",
-      "title": "Strongedge and Great Power record the pack index as the bonus event's type (Deadly Blade records the...",
+      "title": "Strongedge and Great Power record the pack index as the bonus event's type...",
       "area": "Rules",
       "original": "R031+0x10AE;R031+0x43B2;R031+0x4CC4",
       "code": "src/Darklands.Core/Rules/PotionEffects.cs:86 (PotionEffects.Drink)",
@@ -2654,7 +2654,7 @@
     },
     {
       "id": "B-555b7a",
-      "title": "Great Power adds 14/22/30 to the whole damage-and-penetration byte (+14 penetration",
+      "title": "Great Power adds 14/22/30 to the whole damage-and-penetration byte...",
       "area": "Rules",
       "original": "R031+0x10AE;R031+0x43B2;R031+0x4CC4",
       "code": "src/Darklands.Core/Rules/PotionEffects.cs:97 (PotionEffects.Drink)",
@@ -2734,7 +2734,7 @@
     },
     {
       "id": "B-09130e",
-      "title": "So for a prayer for the party (-1) the weapon-skill boost reaches nobody (its fix",
+      "title": "So for a prayer for the party (-1) the weapon-skill boost reaches nobody...",
       "area": "Rules",
       "original": "R029+0x0792;R031+0x5D06",
       "code": "src/Darklands.Core/Rules/SaintBook.cs:146 (SaintBook.EquippedWeaponSkills)",
@@ -2749,7 +2749,7 @@
     },
     {
       "id": "B-6878fe",
-      "title": "In Prague the standing goes to u, a local the function never sets (165C:42D4 pushes [bp-2]; its frame's...",
+      "title": "In Prague the standing goes to u, a local the function never sets...",
       "area": "Rules",
       "original": "R039+0x619A",
       "code": "src/Darklands.Core/Rules/SaintBook.cs:216 (SaintBook.PragueStanding)",
@@ -2809,7 +2809,7 @@
     },
     {
       "id": "B-747355",
-      "title": "Strength and Endurance \"healing only\" by the text (DARKLAND.SNT), a day's boost of each in the code (see...",
+      "title": "Strength and Endurance \"healing only\" by the text (DARKLAND.SNT), a day's boost of each in the code...",
       "area": "Rules",
       "original": "R039+0x2732",
       "code": "src/Darklands.Core/Rules/SaintBook.cs:613 (SaintBook.new)",
@@ -3269,7 +3269,7 @@
     },
     {
       "id": "B-78a26c",
-      "title": "The text (DARKLAND.SNT) gives \"a very great increase to Religion\"; the code gives none (Healing 10..19...",
+      "title": "The text (DARKLAND.SNT) gives \"a very great increase to Religion\"; the code gives none...",
       "area": "Rules",
       "original": "R039+0x8B58",
       "code": "src/Darklands.Core/Rules/SaintBook.cs:1040 (SaintBook.new)",
@@ -3390,7 +3390,7 @@
     },
     {
       "id": "B-700b91",
-      "title": "The original compares its uninitialised size slot where location-now was meant (checked against asm 1D72",
+      "title": "The original compares its uninitialised size slot where location-now was meant...",
       "area": "Rules",
       "original": "R032+0x1D18",
       "code": "src/Darklands.Core/Rules/Trading.cs:237 (Trading.ShopHasItem)",
@@ -3440,16 +3440,76 @@
       "status": "kept"
     },
     {
+      "id": "B-bdb8b5",
+      "title": "Party creation's figure (PICS\\XXXSMALL.PIC at 0x0C, 0xA4) is drawn by the arrow keys only...",
+      "area": "Screens",
+      "original": "R037+0x0444",
+      "code": "src/Darklands.Presentation/CharacterCreationScreen.cs:642 (CharacterCreationScreen.ShowFigureAfterChange)",
+      "fix": "FixCreationFigurePreview",
+      "summary": "party creation's figure (PICS\\XXXSMALL.PIC at 0x0C, 0xA4) is drawn by the arrow keys only (R037+0x0444 cases 0x4800/0x4B00/0x4D00/0x5000: copy back (0x0A, 0xA5), then the slot's figure): R037+0x0000's click on the list moves only the highlight, D (R037+0x0EF1) and K (R037+0x126B, R037+0x4048) redraw only the party row and the list, so the figure of the character highlighted before (or just taken out of the party) stays until the next arrow (GitHub issue 17, senner007). Fixed (an evident display fix, every player game): the highlighted character's figure, or none. Faithful keeps it.",
+      "status": "every",
+      "fixed_entry": {
+        "title": "On party creation the figure does not follow a click, Delete or Kill",
+        "section": "In every rule set: plain display glitches",
+        "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/FIXED.md#in-every-rule-set-plain-display-glitches"
+      }
+    },
+    {
+      "id": "B-253406",
+      "title": "After the move the lit line is still the one the stack was picked from, now another stack, and U, A, D, P...",
+      "area": "Screens",
+      "original": "R031+0x5922",
+      "code": "src/Darklands.Presentation/CharacterSheetScreen.cs:923 (CharacterSheetScreen.ClickListLine)",
+      "fix": "FixSheetDragHighlight",
+      "summary": "after the move the lit line is still the one the stack was picked from (R031+0x2044 relocates, R031+0x204F redraws the list, nothing writes the box's lit line between them), now another stack, and U, A, D, P act on that one. Reproduced (vis10 of DKSAVE8, the Crossbow dragged from line 0 to 3: the original's frames equal the Faithful C#'s but for the pointer); SheetIssue18Tests. Fixed (an evident display fix, every player game, senner007's GitHub issue 18): the line the stack now stands on is lit (only when it moved: a drop past the last stack moves nothing, and the picked line stays lit).",
+      "status": "every",
+      "fixed_entry": {
+        "title": "On the character sheet, after a Pack item is dragged to another line, the highlight stays behind",
+        "section": "In every rule set: plain display glitches",
+        "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/FIXED.md#in-every-rule-set-plain-display-glitches"
+      }
+    },
+    {
       "id": "B-c26daf",
       "title": "The third group's values (Healing to Woodwise) are printed at the box's x + 3 (0x109), three pixels left...",
       "area": "Screens",
       "original": "R031+0x39C6;R031+0x39A0",
-      "code": "src/Darklands.Presentation/CharacterSheetScreen.cs:1200 (CharacterSheetScreen.DrawBoxText)",
+      "code": "src/Darklands.Presentation/CharacterSheetScreen.cs:1427 (CharacterSheetScreen.DrawBoxText)",
       "fix": "FixSheetSkillValueColumn",
       "summary": "the third group's values (Healing to Woodwise) are printed at the box's x + 3 (0x109), three pixels left of the two groups above (0x10C, DS:2E73 / DS:2E95's columns), so their column stands out of line. Reproduced (the original's frame of vis10 comm-inn is byte-identical to the Faithful C#'s); CharacterSheetSkillColumnTests. Fixed (an evident display fix, every player game, GitHub issue 4): at 0x10C.",
       "status": "every",
       "fixed_entry": {
         "title": "The character sheet's skill values are out of line",
+        "section": "In every rule set: plain display glitches",
+        "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/FIXED.md#in-every-rule-set-plain-display-glitches"
+      }
+    },
+    {
+      "id": "B-d55c17",
+      "title": "The screen under the open Pack is not saved again after D, so closing the Pack puts back the sheet as it...",
+      "area": "Screens",
+      "original": "R031+0x10AE",
+      "code": "src/Darklands.Presentation/CharacterSheetScreen.cs:790 (CharacterSheetScreen.HandleKey)",
+      "fix": "FixSheetDropFigure",
+      "summary": "the screen under the open Pack is not saved again after D, so closing the Pack puts back the sheet as it was before the drop: a dropped worn item is still on the figure (the equipment box already says it is gone) until the sheet is drawn again. Reproduced (vis10 of DKSAVE8, the chainmail dropped: the original's frames equal the Faithful C#'s but for the pointer); SheetDropFigureTests. Fixed (an evident display fix, every player game, senner007's GitHub PR 16): saved again after the figure, as a give does.",
+      "status": "every",
+      "fixed_entry": {
+        "title": "On the character sheet, a dropped item stays on the figure until the sheet is drawn again",
+        "section": "In every rule set: plain display glitches",
+        "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/FIXED.md#in-every-rule-set-plain-display-glitches"
+      }
+    },
+    {
+      "id": "B-adf28d",
+      "title": "The screen under the scroll, text included, stays in the back page...",
+      "area": "Screens",
+      "original": "R031+0x264C",
+      "code": "src/Darklands.Presentation/CharacterSheetScreen.cs:1133 (CharacterSheetScreen.Open)",
+      "fix": "FixSheetPanelLeftovers",
+      "summary": "the screen under the scroll, text included, stays in the back page (R031+0x2749 saves it, R031+0x2815 draws it there for each piece of the unroll, as R031+0x1999 (A) and R031+0x1A50 (U) do again); the equipment and load boxes, copied back from it (R031+0x1B21) and written again, show old letters under the new and the equipment box loses its frame's top line. Reproduced (vis10 of DKSAVE8: the Pack, U; Saints, then the Pack, U: the original's frames equal the Faithful C#'s but for the pointer); SheetIssue18Tests. Fixed (an evident display fix, every player game, senner007's GitHub issue 18): the clean background is given back here, and the sheet under the scroll is brought up to date as with Comfort (RedrawUnderScroll).",
+      "status": "every",
+      "fixed_entry": {
+        "title": "On the character sheet, the equipment and load boxes show old letters under the new ones after a scroll was open",
         "section": "In every rule set: plain display glitches",
         "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/FIXED.md#in-every-rule-set-plain-display-glitches"
       }
@@ -3540,11 +3600,26 @@
       }
     },
     {
+      "id": "B-eafe33",
+      "title": "World-map-start R030+0x0242 sets the hot spot to (5, 0) and nothing after the map puts it back...",
+      "area": "Screens",
+      "original": "root 05BA:00C2;R030+0x00A8",
+      "code": "src/Darklands.Presentation/OverlandScreen.cs:142 (OverlandScreen.DrawTheHandWhereTheMouseActs)",
+      "fix": "FixPointerHotSpotAfterTheMap",
+      "summary": "world-map-start R030+0x0242 sets the hot spot to (5, 0) and nothing after the map puts it back (the card engine R043, the camp R036, the inn and the shops set no shape): off the map the hand is drawn 5 pixels left of where the mouse acts, so a card line lights while the hand stands beside its end (GitHub issue 11, senner007). Fixed (an evident display fix, every player game): the drawn hot spot is (0, 0) off the map. Faithful keeps it.",
+      "status": "every",
+      "fixed_entry": {
+        "title": "After the travel map the hand is drawn beside the mouse",
+        "section": "In every rule set: plain display glitches",
+        "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/FIXED.md#in-every-rule-set-plain-display-glitches"
+      }
+    },
+    {
       "id": "B-983895",
-      "title": "After the map's Alt-Q answered \"no\" the handles are 0, and the next free of one (a second Alt-Q \"M\", a...",
+      "title": "After the map's Alt-Q answered \"no\" the handles are 0, and the next free of one...",
       "area": "Screens",
       "original": "root 05BA:00C2;root 0000:13A0;root 0000:0CAA;R030+0x0C44;R030+0x02C0",
-      "code": "src/Darklands.Presentation/OverlandScreen.cs:419 (OverlandScreen.FreeBuffer)",
+      "code": "src/Darklands.Presentation/OverlandScreen.cs:439 (OverlandScreen.FreeBuffer)",
       "fix": "FixMapQuitFreedBuffers",
       "summary": "after the map's Alt-Q answered \"no\" the handles are 0, and the next free of one (a second Alt-Q \"M\", a portrait click or the camp \"S\", leaving the map \"Map\") fails root 05BA:00C2's check (root 044A:0164): root 0000:1354 (the drivers stopped, text mode), \"<name> - Buffer dealloc error\" by DOS function 9, exit(0) (session tk-map-altq-twice, local/batch/mapquit: the second Alt-Q). Fixed (DataSafe): the buffers are the map's as before.",
       "status": "every",
@@ -3559,7 +3634,7 @@
       "title": "R030+0x01EB..0x0220",
       "area": "Screens",
       "original": "R030+0x00A8",
-      "code": "src/Darklands.Presentation/OverlandScreen.cs:580 (OverlandScreen.PlaceParty)",
+      "code": "src/Darklands.Presentation/OverlandScreen.cs:602 (OverlandScreen.PlaceParty)",
       "fix": "",
       "summary": "R030+0x01EB..0x0220: with x - 8 < 0 the marker x is 0x82 - (x - 8), one pixel per missing tile instead of 16, and the view column is 0; the party that leaves a place whose column is below 8 stands 2 to 5 tiles east of it (a column of 3 gives 8, a column of 6 gives 8 as well: 0x82 + 5 and 0x82 + 2 pixels read as tile 8) once the map runs (each pass of R030+0x0C44 takes the party's cell from the marker). In the shipped data the places are Nancy and Elberg (their exit points, DARKLAND.CTY, columns 6 and 6) and Valkenberg, Tongeren, Gemert, Helmond, Limberg, Spa and Briey (DARKLAND.LOC columns 5, 5, 5, 3, 6, 3, 3); a column of exactly 8 (Moresnet) is exact. Reproduced as the original.",
       "status": "kept",
@@ -3570,7 +3645,7 @@
       "title": "Sets DS:286E to the last 0x83 rows without reading them",
       "area": "Screens",
       "original": "R030+0x0C44",
-      "code": "src/Darklands.Presentation/OverlandScreen.cs:645 (OverlandScreen.Scroll)",
+      "code": "src/Darklands.Presentation/OverlandScreen.cs:667 (OverlandScreen.Scroll)",
       "fix": "",
       "summary": "R030+0x1133..0x1154 sets DS:286E to the last 0x83 rows without reading them (no call of R030+0x1DD4 on this path): when the buffer's top was not already there (a top of 0x318 from world-map-start, the party walking south), the row buffer keeps the rows from the old top and the map drawn (and the cells read) from it are (height - 0x83 - old top) rows north of the view's registers until a scroll reads the rows again. Reproduced (map.Rows is left as it is).",
       "status": "kept"
@@ -3881,19 +3956,19 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/Trading.cs:162",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Trading.cs#L162"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Trading.cs#L162"
               },
               {
                 "code": "src/Darklands.Core/Rules/Trading.cs:166",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Trading.cs#L166"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Trading.cs#L166"
               },
               {
                 "code": "src/Darklands.Core/Rules/Trading.cs:192",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Trading.cs#L192"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Trading.cs#L192"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:27",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L27"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L27"
               }
             ],
             "original": "R032+0x192E; R032+0x1B26",
@@ -3919,11 +3994,11 @@
             "source": [
               {
                 "code": "src/Darklands.Persistence/OriginalSaves.cs:264",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Persistence/OriginalSaves.cs#L264"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Persistence/OriginalSaves.cs#L264"
               },
               {
                 "code": "src/Darklands.Presentation/SaveGameDialog.cs:26",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/SaveGameDialog.cs#L26"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/SaveGameDialog.cs#L26"
               }
             ],
             "original": "R037+0x2ACE",
@@ -3943,19 +4018,19 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Characters/Character.cs:90",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Characters/Character.cs#L90"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Characters/Character.cs#L90"
               },
               {
                 "code": "src/Darklands.Core/Battles/BattlefieldLevel.cs:12",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/BattlefieldLevel.cs#L12"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/BattlefieldLevel.cs#L12"
               },
               {
                 "code": "src/Darklands.Presentation/Battles/BattleScreen.cs:348",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/Battles/BattleScreen.cs#L348"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/Battles/BattleScreen.cs#L348"
               },
               {
                 "code": "src/Darklands.Persistence/OriginalSaves.cs:176",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Persistence/OriginalSaves.cs#L176"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Persistence/OriginalSaves.cs#L176"
               }
             ],
             "original": "R136+0x33FC; R136+0x0000",
@@ -3974,21 +4049,21 @@
             "register": [
               {
                 "id": "D-66e575",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L4"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L4"
               },
               {
                 "id": "D-66bf7d",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L304"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L304"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Presentation/CharacterCreationScreen.cs:105",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/CharacterCreationScreen.cs#L105"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/CharacterCreationScreen.cs#L105"
               },
               {
                 "code": "src/Darklands.Simulation/NewGame.cs:30",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Simulation/NewGame.cs#L30"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Simulation/NewGame.cs#L30"
               }
             ],
             "original": "R037+0x4184",
@@ -4013,15 +4088,15 @@
             "source": [
               {
                 "code": "src/Darklands.Presentation/DarklandsGame.cs:232",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/DarklandsGame.cs#L232"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/DarklandsGame.cs#L232"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:136",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L136"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L136"
               },
               {
                 "code": "src/Darklands.Presentation/LoadGameScreen.cs:18",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/LoadGameScreen.cs#L18"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/LoadGameScreen.cs#L18"
               }
             ],
             "original": "R037+0x8B76",
@@ -4040,13 +4115,13 @@
             "register": [
               {
                 "id": "D-efcb07",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L312"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L312"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Presentation/StartUp.cs:153",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/StartUp.cs#L153"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/StartUp.cs#L153"
               }
             ],
             "original": "",
@@ -4081,35 +4156,35 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Characters/Pack.cs:59",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Characters/Pack.cs#L59"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Characters/Pack.cs#L59"
               },
               {
                 "code": "src/Darklands.Core/Rules/Inventory.cs:195",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Inventory.cs#L195"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Inventory.cs#L195"
               },
               {
                 "code": "src/Darklands.Core/Rules/Trading.cs:325",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Trading.cs#L325"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Trading.cs#L325"
               },
               {
                 "code": "src/Darklands.Core/Rules/Trading.cs:339",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Trading.cs#L339"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Trading.cs#L339"
               },
               {
                 "code": "src/Darklands.Core/Rules/Storing.cs:67",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Storing.cs#L67"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Storing.cs#L67"
               },
               {
                 "code": "src/Darklands.Core/Rules/Storing.cs:73",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Storing.cs#L73"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Storing.cs#L73"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:30",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L30"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L30"
               },
               {
                 "code": "src/Darklands.Core/Rules/PackRules.cs:53",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PackRules.cs#L53"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PackRules.cs#L53"
               }
             ],
             "original": "R031+0x4A04; R032+0x0F60 (case P); R035+0x0A46 (case G)",
@@ -4134,27 +4209,27 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/Inventory.cs:234",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Inventory.cs#L234"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Inventory.cs#L234"
               },
               {
                 "code": "src/Darklands.Core/Battles/Tactics/LootStore.cs:146",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/LootStore.cs#L146"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/LootStore.cs#L146"
               },
               {
                 "code": "src/Darklands.Core/Battles/Tactics/LootStore.cs:156",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/LootStore.cs#L156"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/LootStore.cs#L156"
               },
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Loot.cs:46",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Loot.cs#L46"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Loot.cs#L46"
               },
               {
                 "code": "src/Darklands.Core/Rules/Storing.cs:24",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Storing.cs#L24"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Storing.cs#L24"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:29",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L29"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L29"
               }
             ],
             "original": "R014+0xE930 (19CD:33C0); R031+0x4A04; R035+0x10D2",
@@ -4173,21 +4248,21 @@
             "register": [
               {
                 "id": "D-674296",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L12"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L12"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/Inventory.cs:55",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Inventory.cs#L55"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Inventory.cs#L55"
               },
               {
                 "code": "src/Darklands.Core/Items/StoreTable.cs:13",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Items/StoreTable.cs#L13"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Items/StoreTable.cs#L13"
               },
               {
                 "code": "src/Darklands.Core/Items/StoreTable.cs:16",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Items/StoreTable.cs#L16"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Items/StoreTable.cs#L16"
               }
             ],
             "original": "R029+0x0C76; R035+0x10D2",
@@ -4207,19 +4282,19 @@
             "source": [
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:29",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L29"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L29"
               },
               {
                 "code": "src/Darklands.Core/Rules/Storing.cs:15",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Storing.cs#L15"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Storing.cs#L15"
               },
               {
                 "code": "src/Darklands.Core/Rules/Storing.cs:24",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Storing.cs#L24"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Storing.cs#L24"
               },
               {
                 "code": "src/Darklands.Core/Rules/Storing.cs:33",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Storing.cs#L33"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Storing.cs#L33"
               }
             ],
             "original": "R035+0x10D2; R035+0x114A",
@@ -4250,33 +4325,33 @@
               },
               {
                 "id": "D-856386",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L8"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L8"
               },
               {
                 "id": "D-2a45ce",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L6"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L6"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Core/Items/ItemStores.cs:147",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Items/ItemStores.cs#L147"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Items/ItemStores.cs#L147"
               },
               {
                 "code": "src/Darklands.Core/Items/ItemStores.cs:148",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Items/ItemStores.cs#L148"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Items/ItemStores.cs#L148"
               },
               {
                 "code": "src/Darklands.Core/Items/ItemStores.cs:169",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Items/ItemStores.cs#L169"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Items/ItemStores.cs#L169"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:62",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L62"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L62"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:71",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L71"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L71"
               }
             ],
             "original": "R035+0x1468; R035+0x1532; R035+0x15A2; R035+0x04BC; R037+0x4184",
@@ -4301,27 +4376,27 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:142",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L142"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L142"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:274",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L274"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L274"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:324",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L324"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L324"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:325",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L325"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L325"
               },
               {
                 "code": "src/Darklands.Core/Events/EventExpiry.cs:144",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventExpiry.cs#L144"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventExpiry.cs#L144"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:125",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L125"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L125"
               }
             ],
             "original": "R029+0x4C04; R029+0x0A72; R029+0x448A; R029+0x4E0C",
@@ -4352,11 +4427,11 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S064/AlchemistFormulaSeller.cs:76",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S064/AlchemistFormulaSeller.cs#L76"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S064/AlchemistFormulaSeller.cs#L76"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S064/AlchemistFormulaSeller.cs:17",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S064/AlchemistFormulaSeller.cs#L17"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S064/AlchemistFormulaSeller.cs#L17"
               }
             ],
             "original": "R064+0x2D38",
@@ -4379,21 +4454,21 @@
               },
               {
                 "id": "Z-9318d7",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L28"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L28"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/SaintBook.cs:631",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/SaintBook.cs#L631"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/SaintBook.cs#L631"
               },
               {
                 "code": "src/Darklands.Core/Rules/SaintBook.cs:638",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/SaintBook.cs#L638"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/SaintBook.cs#L638"
               },
               {
                 "code": "src/Darklands.Core/Rules/SaintBook.cs:372",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/SaintBook.cs#L372"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/SaintBook.cs#L372"
               }
             ],
             "original": "R039+0x7C6A; R039+0x7D0C; R039+0x9578; the saint handler R136+0xAFC7",
@@ -4418,19 +4493,19 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:274",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L274"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L274"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:315",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L315"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L315"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:125",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L125"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L125"
               },
               {
                 "code": "src/Darklands.Core/Events/EventExpiry.cs:143",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventExpiry.cs#L143"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventExpiry.cs#L143"
               }
             ],
             "original": "R029+0x4C04; R029+0x0A72; R029+0x4E0C; R029+0x448A",
@@ -4455,11 +4530,11 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/SaintBook.cs:685",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/SaintBook.cs#L685"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/SaintBook.cs#L685"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:407",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L407"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L407"
               }
             ],
             "original": "R039+0x8A88; R029+0x0792",
@@ -4492,31 +4567,31 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:71",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L71"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L71"
               },
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:93",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L93"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L93"
               },
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:121",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L121"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L121"
               },
               {
                 "code": "src/Darklands.Core/Rules/SaintBook.cs:269",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/SaintBook.cs#L269"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/SaintBook.cs#L269"
               },
               {
                 "code": "src/Darklands.Core/Events/EventExpiry.cs:133",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventExpiry.cs#L133"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventExpiry.cs#L133"
               },
               {
                 "code": "src/Darklands.Presentation/CharacterSheetScreen.cs:1022",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/CharacterSheetScreen.cs#L1022"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/CharacterSheetScreen.cs#L1022"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:18",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L18"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L18"
               }
             ],
             "original": "R031+0x43B2; R029+0x4D24; R029+0x448A; R039 charm saints (St.Polycarp and others)",
@@ -4536,27 +4611,27 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:76",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L76"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L76"
               },
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:82",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L82"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L82"
               },
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:93",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L93"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L93"
               },
               {
                 "code": "src/Darklands.Core/Rules/SaintBook.cs:243",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/SaintBook.cs#L243"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/SaintBook.cs#L243"
               },
               {
                 "code": "src/Darklands.Core/Rules/SaintBook.cs:257",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/SaintBook.cs#L257"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/SaintBook.cs#L257"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:23",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L23"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L23"
               }
             ],
             "original": "R031+0x43B2; R039 saint functions",
@@ -4581,11 +4656,11 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:82",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L82"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L82"
               },
               {
                 "code": "src/Darklands.Core/Battles/Attacks.cs:339",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Attacks.cs#L339"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Attacks.cs#L339"
               }
             ],
             "original": "R031+0x43B2; R014+0xAC08",
@@ -4610,23 +4685,23 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:315",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L315"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L315"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:125",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L125"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L125"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:142",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L142"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L142"
               },
               {
                 "code": "src/Darklands.Core/Events/EventLog.cs:474",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventLog.cs#L474"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventLog.cs#L474"
               },
               {
                 "code": "src/Darklands.Core/Events/EventExpiry.cs:143",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventExpiry.cs#L143"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventExpiry.cs#L143"
               }
             ],
             "original": "R029+0x4C04; R029+0x0A72; R029+0x4E0C; R029+0x448A",
@@ -4651,15 +4726,15 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Battles/Generation/FortressBattlefield.cs:746",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Generation/FortressBattlefield.cs#L746"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Generation/FortressBattlefield.cs#L746"
               },
               {
                 "code": "src/Darklands.Core/Battles/Generation/FortressBattlefield.cs:766",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Generation/FortressBattlefield.cs#L766"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Generation/FortressBattlefield.cs#L766"
               },
               {
                 "code": "src/Darklands.Core/Battles/Generation/FortressBattlefield.cs:786",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Generation/FortressBattlefield.cs#L786"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Generation/FortressBattlefield.cs#L786"
               }
             ],
             "original": "R011+0x096A (room 14); R011+0x16D2; R011+0x1794",
@@ -4679,11 +4754,11 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/Saints.cs:75",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Saints.cs#L75"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Saints.cs#L75"
               },
               {
                 "code": "src/Darklands.Core/Rules/SaintPrayer.cs:73",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/SaintPrayer.cs#L73"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/SaintPrayer.cs#L73"
               }
             ],
             "original": "R039+0x1FA0; R034+0x022C; R029+0x20C6; R029+0x2116",
@@ -4702,29 +4777,29 @@
             "register": [
               {
                 "id": "D-09b57b",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L165"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L165"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/Quests.cs:310",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Quests.cs#L310"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Quests.cs#L310"
               },
               {
                 "code": "src/Darklands.Core/Rules/Quests.cs:304",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Quests.cs#L304"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Quests.cs#L304"
               },
               {
                 "code": "src/Darklands.Cards/TextVariables.cs:319",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/TextVariables.cs#L319"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/TextVariables.cs#L319"
               },
               {
                 "code": "src/Darklands.Cards/TextVariables.cs:338",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/TextVariables.cs#L338"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/TextVariables.cs#L338"
               },
               {
                 "code": "src/Darklands.Core/Rules/Quests.cs:192",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Quests.cs#L192"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Quests.cs#L192"
               }
             ],
             "original": "R039+0x1CD2; R039+0x1CE8; R039+0x1CFE; R029+0x4534; R039+0x1B0C",
@@ -4749,19 +4824,19 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Events/EventLog.cs:23",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventLog.cs#L23"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventLog.cs#L23"
               },
               {
                 "code": "src/Darklands.Core/Events/EventLog.cs:82",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventLog.cs#L82"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventLog.cs#L82"
               },
               {
                 "code": "src/Darklands.Core/Events/EventExpiry.cs:15",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventExpiry.cs#L15"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventExpiry.cs#L15"
               },
               {
                 "code": "src/Darklands.Core/Rules/Quests.cs:169",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Quests.cs#L169"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Quests.cs#L169"
               }
             ],
             "original": "R029+0x2C4E; R029+0x3F30; R039+0x1B0C",
@@ -4786,15 +4861,15 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs:151",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L151"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L151"
               },
               {
                 "code": "src/Darklands.Core/Time/Calendar.cs:15",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Time/Calendar.cs#L15"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Time/Calendar.cs#L15"
               },
               {
                 "code": "src/Darklands.Core/Rules/Quests.cs:44",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Quests.cs#L44"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Quests.cs#L44"
               }
             ],
             "original": "R057+0x03CC; R029+0x54D8",
@@ -4819,11 +4894,11 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs:208",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L208"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L208"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs:215",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L215"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L215"
               }
             ],
             "original": "R057+0x067C",
@@ -4843,11 +4918,11 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs:212",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L212"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L212"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs:244",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L244"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L244"
               }
             ],
             "original": "R057+0x067C",
@@ -4867,23 +4942,23 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.OrderMode.cs:181",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.OrderMode.cs#L181"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.OrderMode.cs#L181"
               },
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.OrderMode.cs:465",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.OrderMode.cs#L465"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.OrderMode.cs#L465"
               },
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.OrderMode.cs:529",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.OrderMode.cs#L529"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.OrderMode.cs#L529"
               },
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Ai.cs:208",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Ai.cs#L208"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Ai.cs#L208"
               },
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Ai.cs:232",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Ai.cs#L232"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Ai.cs#L232"
               }
             ],
             "original": "R016+0x156E; R014+0xBCA8; R014+0xFADC; R014+0xFC50",
@@ -4908,11 +4983,11 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S065/BowyersGuildAtNight.cs:87",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S065/BowyersGuildAtNight.cs#L87"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S065/BowyersGuildAtNight.cs#L87"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S065/BowyersGuild.cs:105",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S065/BowyersGuild.cs#L105"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S065/BowyersGuild.cs#L105"
               }
             ],
             "original": "R065+0x21BC; R065+0x0F18",
@@ -4937,15 +5012,15 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs:676",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L676"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L676"
               },
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs:478",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L478"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L478"
               },
               {
                 "code": "src/Darklands.Core/Rules/Inventory.cs:195",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Inventory.cs#L195"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Inventory.cs#L195"
               }
             ],
             "original": "R019+0x0968; R019+0x0300",
@@ -4970,19 +5045,19 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S050/FortressByDay.cs:38",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S050/FortressByDay.cs#L38"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S050/FortressByDay.cs#L38"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S050/FortressByDay.cs:103",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S050/FortressByDay.cs#L103"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S050/FortressByDay.cs#L103"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S054/CouncilHall.cs:240",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L240"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L240"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S048/CitySquareByDay.cs:40",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S048/CitySquareByDay.cs#L40"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S048/CitySquareByDay.cs#L40"
               }
             ],
             "original": "R050+0x1CEE; R050+0x21F8; R050+0x24E0; R054+0x1D08",
@@ -5009,29 +5084,29 @@
               },
               {
                 "id": "Z-c3c497",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L92"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L92"
               },
               {
                 "id": "Z-798fad",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L142"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L142"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S054/CouncilHall.cs:393",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L393"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L393"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S050/FortressByDay.cs:219",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S050/FortressByDay.cs#L219"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S050/FortressByDay.cs#L219"
               },
               {
                 "code": "src/Darklands.Core/Events/EventExpiry.cs:24",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventExpiry.cs#L24"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventExpiry.cs#L24"
               },
               {
                 "code": "src/Darklands.Core/Events/EventExpiry.cs:60",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Events/EventExpiry.cs#L60"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Events/EventExpiry.cs#L60"
               }
             ],
             "original": "R054+0x22F8; R050+0x2298; R029+0x3F30; R029+0x4436",
@@ -5051,19 +5126,19 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/Quests.cs:386",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Quests.cs#L386"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Quests.cs#L386"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S060/WildHunt.cs:47",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S060/WildHunt.cs#L47"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S060/WildHunt.cs#L47"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S058/LibraryOfSaints.cs:44",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S058/LibraryOfSaints.cs#L44"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S058/LibraryOfSaints.cs#L44"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S114/HermitByTheFire.cs:131",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S114/HermitByTheFire.cs#L131"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S114/HermitByTheFire.cs#L131"
               }
             ],
             "original": "R039+0x1F00; R060+0x0978; R058+0x0928; R114+0x0566",
@@ -5083,11 +5158,11 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S056/University_Unive00.cs:47",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S056/University_Unive00.cs#L47"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S056/University_Unive00.cs#L47"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S056/University_Unive00.cs:195",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S056/University_Unive00.cs#L195"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S056/University_Unive00.cs#L195"
               }
             ],
             "original": "R056+0x088C; R056+0x0E7C",
@@ -5113,11 +5188,11 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:107",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L107"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L107"
               },
               {
                 "code": "src/Darklands.Core/Rules/MemberRules.cs:274",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/MemberRules.cs#L274"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/MemberRules.cs#L274"
               }
             ],
             "original": "R031+0x43B2; R029+0x4C04",
@@ -5137,15 +5212,15 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs:803",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L803"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L803"
               },
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs:430",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L430"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L430"
               },
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:36",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L36"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L36"
               }
             ],
             "original": "R019+0x0C80; R019+0x0300",
@@ -5165,7 +5240,7 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs:526",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L526"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.cs#L526"
               }
             ],
             "original": "R019+0x058A",
@@ -5190,19 +5265,19 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:76",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L76"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L76"
               },
               {
                 "code": "src/Darklands.Core/Rules/PotionEffects.cs:82",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PotionEffects.cs#L82"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PotionEffects.cs#L82"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:18",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L18"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L18"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:23",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L23"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L23"
               }
             ],
             "original": "R031+0x43B2; R029+0x4D24",
@@ -5248,11 +5323,11 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Battles/BattlefieldForces.cs:666",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/BattlefieldForces.cs#L666"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/BattlefieldForces.cs#L666"
               },
               {
                 "code": "src/Darklands.Core/Battles/Generation/WildBattlefield.cs:1579",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Generation/WildBattlefield.cs#L1579"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Generation/WildBattlefield.cs#L1579"
               }
             ],
             "original": "R004+0x1D90; R008+0x2ADC",
@@ -5286,25 +5361,25 @@
             "register": [
               {
                 "id": "D-b8e305",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L95"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L95"
               },
               {
                 "id": "D-4d1f0e",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L76"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L76"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Cards/CardTable.cs:13",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/CardTable.cs#L13"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/CardTable.cs#L13"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S045/BattleStandIn.cs:45",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S045/BattleStandIn.cs#L45"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S045/BattleStandIn.cs#L45"
               },
               {
                 "code": "src/Darklands.Cards/CardContext.Fights.cs:50",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/CardContext.Fights.cs#L50"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/CardContext.Fights.cs#L50"
               }
             ],
             "original": "R044+0x0000; R045+0x0726; R029+0x577A",
@@ -5324,15 +5399,15 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Rules/InnRoster.cs:190",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/InnRoster.cs#L190"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/InnRoster.cs#L190"
               },
               {
                 "code": "src/Darklands.Core/Rules/InnRoster.cs:191",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/InnRoster.cs#L191"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/InnRoster.cs#L191"
               },
               {
                 "code": "src/Darklands.Core/OriginalBehaviour.cs:33",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L33"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L33"
               }
             ],
             "original": "R038+0x02F8",
@@ -5351,17 +5426,17 @@
             "register": [
               {
                 "id": "D-9c9eab",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L322"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L322"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Presentation/DarklandsGame.cs:271",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/DarklandsGame.cs#L271"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/DarklandsGame.cs#L271"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/PartyAtTheInn.cs:115",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/PartyAtTheInn.cs#L115"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/PartyAtTheInn.cs#L115"
               }
             ],
             "original": "R030+0x0000",
@@ -5381,11 +5456,11 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs:23",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L23"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L23"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs:93",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L93"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L93"
               }
             ],
             "original": "R048+0x0000",
@@ -5405,7 +5480,7 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs:23",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L23"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L23"
               }
             ],
             "original": "R048+0x0000",
@@ -5431,11 +5506,11 @@
             "source": [
               {
                 "code": "src/Darklands.Persistence/OriginalSaves.cs:264",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Persistence/OriginalSaves.cs#L264"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Persistence/OriginalSaves.cs#L264"
               },
               {
                 "code": "src/Darklands.Persistence/OriginalSaves.cs:349",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Persistence/OriginalSaves.cs#L349"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Persistence/OriginalSaves.cs#L349"
               }
             ],
             "original": "R037+0x2ACE; R037+0x8ED4",
@@ -5491,11 +5566,11 @@
             "source": [
               {
                 "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.cs:395",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.cs#L395"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.cs#L395"
               },
               {
                 "code": "src/Darklands.Presentation/Battles/BattleScreen.cs:756",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/Battles/BattleScreen.cs#L756"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/Battles/BattleScreen.cs#L756"
               }
             ],
             "original": "R014+0x0000",
@@ -5530,11 +5605,11 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S064/AlchemistFormulaSeller.cs:107",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S064/AlchemistFormulaSeller.cs#L107"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S064/AlchemistFormulaSeller.cs#L107"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S066/AlchemistsShop.cs:283",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S066/AlchemistsShop.cs#L283"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S066/AlchemistsShop.cs#L283"
               }
             ],
             "original": "R064+0x31DC; R066+0x13BC",
@@ -5554,7 +5629,7 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S122/DemonPrinceAndTheSealedBook.cs:85",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S122/DemonPrinceAndTheSealedBook.cs#L85"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S122/DemonPrinceAndTheSealedBook.cs#L85"
               }
             ],
             "original": "R122+0x0000",
@@ -5574,11 +5649,11 @@
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S108/CryptUnderTheRuinedChurch.cs:182",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S108/CryptUnderTheRuinedChurch.cs#L182"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S108/CryptUnderTheRuinedChurch.cs#L182"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S108/CryptUnderTheRuinedChurch.cs:228",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S108/CryptUnderTheRuinedChurch.cs#L228"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S108/CryptUnderTheRuinedChurch.cs#L228"
               }
             ],
             "original": "R108+0x084E; R108+0x0A5E",
@@ -5597,21 +5672,21 @@
             "register": [
               {
                 "id": "D-ce32da",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L103"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L103"
               },
               {
                 "id": "D-a76a27",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L125"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L125"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Cards/Scripts/S087/RandomMonsterFromTheSlime.cs:80",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S087/RandomMonsterFromTheSlime.cs#L80"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S087/RandomMonsterFromTheSlime.cs#L80"
               },
               {
                 "code": "src/Darklands.Cards/Scripts/S060/WildHunt.cs:48",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S060/WildHunt.cs#L48"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S060/WildHunt.cs#L48"
               }
             ],
             "original": "R087+0x0000; R060+0x0978",
@@ -5630,13 +5705,13 @@
             "register": [
               {
                 "id": "D-9c9eab",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L322"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L322"
               }
             ],
             "source": [
               {
                 "code": "src/Darklands.Presentation/DarklandsGame.cs:271",
-                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/DarklandsGame.cs#L271"
+                "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/DarklandsGame.cs#L271"
               }
             ],
             "original": "R030+0x0000",
@@ -5661,17 +5736,17 @@
         "register": [
           {
             "id": "D-e758be",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L273"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L273"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Presentation/Battles/AnimationLibrary.cs:28",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/Battles/AnimationLibrary.cs#L28"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/Battles/AnimationLibrary.cs#L28"
           },
           {
             "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Animation.cs:280",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Animation.cs#L280"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Animation.cs#L280"
           }
         ],
         "original": "R025+0x0A84",
@@ -5692,13 +5767,13 @@
         "register": [
           {
             "id": "Z-d0f3c7",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L809"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L809"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Core/Battles/Generation/CastleGenerator.Furniture.cs:494",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Generation/CastleGenerator.Furniture.cs#L494"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Generation/CastleGenerator.Furniture.cs#L494"
           }
         ],
         "original": "R007+0x4076",
@@ -5725,11 +5800,11 @@
         "source": [
           {
             "code": "src/Darklands.Core/Battles/Generation/CastleGenerator.Walls.cs:158",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Generation/CastleGenerator.Walls.cs#L158"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Generation/CastleGenerator.Walls.cs#L158"
           },
           {
             "code": "src/Darklands.Core/Battles/Generation/CastleGenerator.Walls.cs:167",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Generation/CastleGenerator.Walls.cs#L167"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Generation/CastleGenerator.Walls.cs#L167"
           }
         ],
         "original": "R007+0x0698",
@@ -5751,7 +5826,7 @@
         "source": [
           {
             "code": "src/Darklands.Presentation/Battles/BattleScreen.cs:454",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/Battles/BattleScreen.cs#L454"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/Battles/BattleScreen.cs#L454"
           }
         ],
         "original": "R014+0x9C8C",
@@ -5778,15 +5853,15 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs:33",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs#L33"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs#L33"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs:39",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs#L39"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs#L39"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs:296",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs#L296"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs#L296"
           }
         ],
         "original": "R058+0x0E24; R058+0x17DA",
@@ -5808,7 +5883,7 @@
         "source": [
           {
             "code": "src/Darklands.Core/Battles/EnemyKind.cs:187",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/EnemyKind.cs#L187"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/EnemyKind.cs#L187"
           }
         ],
         "original": "R024+0x0000; R020+0x0000; R025+0x0000",
@@ -5830,15 +5905,15 @@
         "source": [
           {
             "code": "src/Darklands.Core/Battles/Attacks.cs:396",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Attacks.cs#L396"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Attacks.cs#L396"
           },
           {
             "code": "src/Darklands.Core/Battles/Attacks.cs:425",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Attacks.cs#L425"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Attacks.cs#L425"
           },
           {
             "code": "src/Darklands.Core/Battles/Attacks.cs:439",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Attacks.cs#L439"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Attacks.cs#L439"
           }
         ],
         "original": "R014+0xAE1E; R014+0xAD5A",
@@ -5876,13 +5951,13 @@
         "register": [
           {
             "id": "Z-1e0c6c",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L107"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L107"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S051/InnAtNight.cs:136",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S051/InnAtNight.cs#L136"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S051/InnAtNight.cs#L136"
           }
         ],
         "original": "R051+0x1B12; R051+0x1B30",
@@ -5904,15 +5979,15 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S061/HanseaticLeague.cs:11",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S061/HanseaticLeague.cs#L11"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S061/HanseaticLeague.cs#L11"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S062/HanseHousePlaceholder_Hanse01.cs:4",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S062/HanseHousePlaceholder_Hanse01.cs#L4"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S062/HanseHousePlaceholder_Hanse01.cs#L4"
           },
           {
             "code": "src/Darklands.Cards/CardTable.cs:84",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/CardTable.cs#L84"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/CardTable.cs#L84"
           }
         ],
         "original": "R061+0x2278",
@@ -5933,13 +6008,13 @@
         "register": [
           {
             "id": "Z-44c195",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L82"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L82"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S049/MilitaryCraftsQuarter.cs:74",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S049/MilitaryCraftsQuarter.cs#L74"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S049/MilitaryCraftsQuarter.cs#L74"
           }
         ],
         "original": "R049+0x2E2C; R049+0x310E; R049+0x315C",
@@ -5960,13 +6035,13 @@
         "register": [
           {
             "id": "Z-44f5f6",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L215"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L215"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S063/BlacksmithsGuildAtNight.cs:55",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S063/BlacksmithsGuildAtNight.cs#L55"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S063/BlacksmithsGuildAtNight.cs#L55"
           }
         ],
         "original": "R063+0x0964; R063+0x0966",
@@ -5987,29 +6062,29 @@
         "register": [
           {
             "id": "Z-21ab87",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L140"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L140"
           },
           {
             "id": "Z-9f11da",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L141"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L141"
           },
           {
             "id": "Z-0880d0",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L146"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L146"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S054/CouncilHall.cs:98",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L98"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L98"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S054/CouncilHall.cs:101",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L101"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L101"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S054/CouncilHall.cs:542",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L542"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L542"
           }
         ],
         "original": "R054+0x2C4C; R054+0x2C6A; R054+0x2CA2; R054+0x2CC0",
@@ -6030,29 +6105,29 @@
         "register": [
           {
             "id": "Z-a901ed",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L139"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L139"
           },
           {
             "id": "Z-67029d",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L144"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L144"
           },
           {
             "id": "Z-622af1",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L145"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L145"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S054/CouncilHall.cs:94",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L94"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L94"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S054/CouncilHall.cs:196",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L196"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L196"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S054/CouncilHall.cs:510",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L510"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S054/CouncilHall.cs#L510"
           }
         ],
         "original": "R054+0x2B8C; R054+0x29F8",
@@ -6074,15 +6149,15 @@
         "source": [
           {
             "code": "src/Darklands.Core/OriginalBehaviour.cs:28",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/OriginalBehaviour.cs#L28"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/OriginalBehaviour.cs#L28"
           },
           {
             "code": "src/Darklands.Presentation/BarterScreen.cs:196",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/BarterScreen.cs#L196"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/BarterScreen.cs#L196"
           },
           {
             "code": "src/Darklands.Presentation/BarterScreen.cs:370",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Presentation/BarterScreen.cs#L370"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Presentation/BarterScreen.cs#L370"
           }
         ],
         "original": "R032+0x0F60",
@@ -6109,19 +6184,19 @@
         "source": [
           {
             "code": "src/Darklands.Core/Rules/Trading.cs:338",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Trading.cs#L338"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Trading.cs#L338"
           },
           {
             "code": "src/Darklands.Core/Rules/Trading.cs:339",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Trading.cs#L339"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Trading.cs#L339"
           },
           {
             "code": "src/Darklands.Core/Rules/Inventory.cs:230",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/Inventory.cs#L230"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/Inventory.cs#L230"
           },
           {
             "code": "src/Darklands.Core/Characters/Pack.cs:59",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Characters/Pack.cs#L59"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Characters/Pack.cs#L59"
           }
         ],
         "original": "R032+0x0F60; R029+0x5090; R031+0x4A04",
@@ -6148,11 +6223,11 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S051/InnByDay.cs:181",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S051/InnByDay.cs#L181"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S051/InnByDay.cs#L181"
           },
           {
             "code": "src/Darklands.Core/Rules/PartyQueries.cs:237",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/PartyQueries.cs#L237"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/PartyQueries.cs#L237"
           }
         ],
         "original": "R051+0x0EE0; R029+0x1326",
@@ -6179,15 +6254,15 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs:53",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs#L53"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs#L53"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs:73",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs#L73"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs#L73"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs:76",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs#L76"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs#L76"
           }
         ],
         "original": "R071+0x15A4",
@@ -6208,21 +6283,21 @@
         "register": [
           {
             "id": "D-b167a7",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L117"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L117"
           },
           {
             "id": "D-b83f90",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L118"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L118"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S080/RobberKnightTaskOffered.cs:26",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S080/RobberKnightTaskOffered.cs#L26"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S080/RobberKnightTaskOffered.cs#L26"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs:20",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs#L20"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs#L20"
           }
         ],
         "original": "R080+0x0000; R080+0x031C",
@@ -6249,11 +6324,11 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S077/VillageSchulz.cs:113",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S077/VillageSchulz.cs#L113"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S077/VillageSchulz.cs#L113"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S077/VillageSchulz.cs:114",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S077/VillageSchulz.cs#L114"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S077/VillageSchulz.cs#L114"
           }
         ],
         "original": "R077+0x1958",
@@ -6284,15 +6359,15 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs:48",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs#L48"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs#L48"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs:57",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs#L57"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs#L57"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S080/RobberKnightTaskOffered.cs:30",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S080/RobberKnightTaskOffered.cs#L30"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S080/RobberKnightTaskOffered.cs#L30"
           }
         ],
         "original": "R080+0x038C",
@@ -6314,11 +6389,11 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S052/DocksAtNight_Docks01.cs:38",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S052/DocksAtNight_Docks01.cs#L38"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S052/DocksAtNight_Docks01.cs#L38"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S052/DocksAtNight_Docks01.cs:39",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S052/DocksAtNight_Docks01.cs#L39"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S052/DocksAtNight_Docks01.cs#L39"
           }
         ],
         "original": "R052+0x0000",
@@ -6340,11 +6415,11 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S049/BusinessDistrict.cs:24",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S049/BusinessDistrict.cs#L24"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S049/BusinessDistrict.cs#L24"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs:87",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs#L87"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs#L87"
           }
         ],
         "original": "R049+0x0000",
@@ -6371,11 +6446,11 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs:100",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs#L100"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs#L100"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs:103",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs#L103"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs#L103"
           }
         ],
         "original": "R046+0x1866",
@@ -6397,15 +6472,15 @@
         "source": [
           {
             "code": "src/Darklands.Core/Rules/LocationRules.cs:45",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Rules/LocationRules.cs#L45"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Rules/LocationRules.cs#L45"
           },
           {
             "code": "src/Darklands.Core/Randomness/MscRandom.cs:46",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Randomness/MscRandom.cs#L46"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Randomness/MscRandom.cs#L46"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S052/GroveAtNight_CityG06.cs:54",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S052/GroveAtNight_CityG06.cs#L54"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S052/GroveAtNight_CityG06.cs#L54"
           }
         ],
         "original": "R029+0x19D0",
@@ -6426,13 +6501,13 @@
         "register": [
           {
             "id": "Z-39c955",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L294"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L294"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S075/FactionLeadersHomes.cs:46",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S075/FactionLeadersHomes.cs#L46"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S075/FactionLeadersHomes.cs#L46"
           }
         ],
         "original": "R075+0x0000",
@@ -6453,25 +6528,25 @@
         "register": [
           {
             "id": "Z-1b902d",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L849"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L849"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs:45",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs#L45"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs#L45"
           },
           {
             "code": "src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs:46",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs#L46"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs#L46"
           },
           {
             "code": "src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs:47",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs#L47"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs#L47"
           },
           {
             "code": "src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs:48",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs#L48"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Content/Formats/Characters/PersonalNamesDecoder.cs#L48"
           }
         ],
         "original": "R029+0x5CC4",
@@ -6492,29 +6567,29 @@
         "register": [
           {
             "id": "Z-a9bfd4",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L72"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L72"
           },
           {
             "id": "Z-8c4e78",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L73"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L73"
           },
           {
             "id": "Z-5c96c0",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/dormant.csv#L67"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/dormant.csv#L67"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs:108",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L108"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L108"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs:112",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L112"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L112"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseAtNight.cs:75",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S048/RevolutionHouseAtNight.cs#L75"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S048/RevolutionHouseAtNight.cs#L75"
           }
         ],
         "original": "R048+0x0000; R048+0x0D6E",
@@ -6541,7 +6616,7 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs:163",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L163"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L163"
           }
         ],
         "original": "R048+0x03D6",
@@ -6563,7 +6638,7 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs:213",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L213"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs#L213"
           }
         ],
         "original": "R048+0x0506",
@@ -6590,7 +6665,7 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S057/ChurchAtNight_CityC01.cs:162",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S057/ChurchAtNight_CityC01.cs#L162"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S057/ChurchAtNight_CityC01.cs#L162"
           }
         ],
         "original": "R057+0x0D32",
@@ -6612,11 +6687,11 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs:124",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L124"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs#L124"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S057/ChurchAtNight_CityC01.cs:137",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S057/ChurchAtNight_CityC01.cs#L137"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S057/ChurchAtNight_CityC01.cs#L137"
           }
         ],
         "original": "R057+0x0214; R057+0x0B6A",
@@ -6638,7 +6713,7 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs:118",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L118"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L118"
           }
         ],
         "original": "R076+0x0822",
@@ -6660,11 +6735,11 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs:109",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L109"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L109"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs:110",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L110"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L110"
           }
         ],
         "original": "R076+0x0694",
@@ -6686,11 +6761,11 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs:12",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L12"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L12"
           },
           {
             "code": "src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs:13",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L13"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L13"
           }
         ],
         "original": "R076+0x0430",
@@ -6711,17 +6786,17 @@
         "register": [
           {
             "id": "D-fb3254",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/docs/faithfulness/divergences.csv#L204"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/docs/faithfulness/divergences.csv#L204"
           }
         ],
         "source": [
           {
             "code": "src/Darklands.Core/Battles/Tactics/BattleMap.cs:317",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/BattleMap.cs#L317"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/BattleMap.cs#L317"
           },
           {
             "code": "src/Darklands.Core/Battles/Tactics/BattleMap.cs:319",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/BattleMap.cs#L319"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/BattleMap.cs#L319"
           }
         ],
         "original": "R014+0xF284",
@@ -6743,11 +6818,11 @@
         "source": [
           {
             "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Missiles.cs:176",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Missiles.cs#L176"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Missiles.cs#L176"
           },
           {
             "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Missiles.cs:177",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Core/Battles/Tactics/TacticalBattle.Missiles.cs#L177"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Core/Battles/Tactics/TacticalBattle.Missiles.cs#L177"
           }
         ],
         "original": "R018+0x02BE",
@@ -6769,7 +6844,7 @@
         "source": [
           {
             "code": "src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs:132",
-            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/edf6c34124af2eb89fe034ac4e845325d8edc54e/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L132"
+            "href": "https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/269b9c499325d4f359c03c880f0f6c40b0c6fe13/src/Darklands.Cards/Scripts/S076/ChurchSanctuary.cs#L132"
           }
         ],
         "original": "R076+0x08AC",

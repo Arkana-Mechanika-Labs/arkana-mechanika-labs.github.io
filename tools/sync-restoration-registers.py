@@ -78,7 +78,10 @@ def title_for(note: str) -> str:
     address is left as the register wrote it (the address is then all it says)."""
     plain = without_flag_names(note)
     title = title_of(without_addresses(plain))
-    return title if (title[:1].isalnum() or title[:1] == '"') and len(title) >= 12 else title_of(plain)
+    title = title if (title[:1].isalnum() or title[:1] == '"') and len(title) >= 12 else title_of(plain)
+    if title.count('(') > title.count(')'):  # a title cut inside a parenthesis ends before it
+        title = title[:title.rindex('(')].rstrip(' ,;') + '...'
+    return title
 
 
 def title_of(note: str) -> str:
