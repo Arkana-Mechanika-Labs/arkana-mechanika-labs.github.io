@@ -21,6 +21,18 @@ width: normal
 </div>
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.15rem;margin:0 0 0.5rem;">
+  <div style="display:block;border:1px solid rgba(185,148,87,.22);border-radius:14px;background:rgba(36,22,16,.46);box-shadow:0 16px 45px rgba(0,0,0,.16);overflow:hidden;">
+    <div style="padding:1rem 1.05rem 1.1rem;">
+      <div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.45rem;">
+        <span style="display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:rgba(185,148,87,.16);color:#ddb97b;font-size:.72rem;padding:.22rem .55rem;">GAME</span>
+        <span style="font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#b99457;">Where to buy</span>
+      </div>
+      <div style="font-weight:700;font-size:1.06rem;margin-bottom:.45rem;">Get the game</div>
+      <p style="margin:0 0 .8rem;color:#bcae95;line-height:1.65;font-size:.93rem;">Darklands is sold on GOG and Steam. The restoration needs your own copy: it includes nothing from the game, and finds a GOG or Steam installation by itself.</p>
+      <p style="margin:0;font-size:.95rem;"><a href="https://www.gog.com/en/game/darklands" target="_blank" rel="noopener noreferrer">Darklands on GOG ↗</a> &nbsp;·&nbsp; <a href="https://store.steampowered.com/app/327930/Darklands/" target="_blank" rel="noopener noreferrer">Darklands on Steam ↗</a></p>
+    </div>
+  </div>
+
   <a href="http://www.darklands.net/" style="display:block;text-decoration:none;border:1px solid rgba(185,148,87,.22);border-radius:14px;background:rgba(36,22,16,.46);box-shadow:0 16px 45px rgba(0,0,0,.16);overflow:hidden;">
     <img src="/images/links/darklands-net.png" alt="darklands.net preview" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid rgba(185,148,87,.18);" />
     <div style="padding:1rem 1.05rem 1.1rem;">
