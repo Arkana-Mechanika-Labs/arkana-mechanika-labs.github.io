@@ -8,7 +8,7 @@ type: dlpage
 <div class="dlp-intro">
   <div class="dl-kicker">Taking part</div>
   <p class="dlp-lead">Players help the restoration in many ways: by playing and reporting, translating, researching and making packs. Pick what you like, and say hello on the Discord.</p>
-  <p>Your own art, sound and writing stay yours: you choose a licence that lets others share them. Language packs are different: they translate the game's text, which belongs to its rights holder, so they are shared free of charge, for players who own the game. The one thing the project never takes is the original game's files, or anything copied from them.</p>
+  <p>Your own art, sound and writing stay yours: you choose a licence that lets others share them. The one thing the project never takes is the original game's files, or anything copied from them.</p>
   <div class="dlh-actions"><a class="dl-btn dl-btn-primary" href="https://discord.gg/HjzWvmHhqZ" target="_blank" rel="noopener noreferrer">Join the Discord ↗</a><a class="dl-btn dl-btn-ghost" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration" target="_blank" rel="noopener noreferrer">The code on GitHub ↗</a></div>
 </div>
 
