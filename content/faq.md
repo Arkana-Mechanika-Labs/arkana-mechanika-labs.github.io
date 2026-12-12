@@ -56,6 +56,10 @@ The original program's own functions run in an emulated processor, from your cop
 
 Yes, on GitHub: [Arkana-Mechanika-Studios/darklands-restoration](https://github.com/Arkana-Mechanika-Studios/darklands-restoration). The game logic is kept apart from graphics, sound and input, so other hosts can be built on the same core; each piece of code cites the place in the original program it reproduces.
 
+### Is this an official Darklands release?
+
+No. Darklands is a trademark of its respective owner. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by the rights holder. Darklands is available on [GOG](https://www.gog.com/en/game/darklands) and [Steam](https://store.steampowered.com/app/327930/Darklands/), and you need your own copy to play: the restoration's own code is free software, while the game's pictures, music, sound and text remain the rights holder's and are read from your copy.
+
 ### Why C#?
 
 The goal is a readable, testable rewrite of the original's behaviour that runs natively. C# lets each rule be written clearly, tested quickly and checked against the original; the original program, not the choice of language, defines the behaviour.

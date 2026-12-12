@@ -138,6 +138,10 @@ enableRobotsTXT = true
     parent = "community"
     weight = 40
   [[menu.main]]
+    name = "Arkana Mechanika"
+    url = "/about/"
+    weight = 45
+  [[menu.main]]
     name = "Search"
     weight = 50
     [menu.main.params]
