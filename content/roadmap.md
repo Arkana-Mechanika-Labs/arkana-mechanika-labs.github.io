@@ -1,52 +1,71 @@
 ---
 title: "Roadmap"
-description: "What comes after Darklands Restoration 1.0: translations and the Darklands Workshop, the Fixed and Restored games, a modular engine, and mods."
+description: "What comes after Darklands Restoration 1.2: patches with the battle fixes and more of the Fixed game, then mods in 1.3, with editors in the Darklands Workshop."
 toc: true
 width: normal
 ---
 
-Version 1.0 is the faithful game: Darklands 483.07 rebuilt, every rule checked against the original program. After 1.0 the project opens up, and the faithful game stays the reference. There are no dates: each release ships when it is ready.
+Version 1.0 was the faithful game: Darklands 483.07 rebuilt, every rule checked against the original program. Since then the project has added translations, a choice of rules and the Darklands Workshop, and the faithful game stays the reference. There are no dates: each release ships when it is ready.
 
-## Three games to choose from
+## What every release keeps
 
-- **Classic**: the 1992 game, its bugs included. Only bugs that damage your saved games, and plain display glitches, are fixed. It stays exactly as 1.0 plays it, and is checked against the original in every release.
-- **Fixed**: the same game with the original's bugs fixed, each one by its own switch. It is meant to become the default.
-- **Restored**: Fixed, plus what the original holds but never uses and what its designers meant to do, each item with its sources.
+- **The original program is the reference.** The Original rules are the faithful game, checked against the original in every release. Where our game is found to differ from the original, that is our mistake, and the fix goes into every rule set.
+- **Everything new is a switch.** Every departure from the original has its own switch, and the original's way stays beside it.
+- **Your saved games stay compatible with the original** wherever the rules allow, and each save records the rules it was played with.
 
-Any switch can also be set on its own, and your saved games keep working in the original game wherever the rules allow.
+## The rules you can choose
 
-## 1.1: translatable (out now)
+- **Original**: the 1992 game, its bugs included. Only bugs that damage your saved games, and plain display glitches, are fixed. It is checked against the original in every release.
+- **Fixed**: the same game with the original's bugs fixed, each one by its own switch. It is the default for new games.
+- **Restored**: Fixed, plus what the original holds but never lets you reach and what its designers meant to do, each item with its sources. See [The Restored Rules](/restored/).
+- **Custom**: any choice of switches.
 
-[Version 1.1](/news/1.1.0-released/) makes the game translatable:
+## 1.1: translatable (out)
 
-- **language packs** for every text of the game, card texts included, in Latin, Greek and Cyrillic letters and in Chinese, Japanese and Korean, with fonts that fit and sharp HD fonts;
-- the **Darklands Workshop** (beta), the translators' editor, which shows each text as the game draws it and opens the game at the text being translated;
-- the **Interface** switch: Comfort, with walking on over the map and a clearer saved-games list, or Classic, with the 1992 map and saved-games screens.
+[Version 1.1](/news/1.1.0-released/) made the game translatable:
 
-## 1.2: fixed and modular
+- **language packs** for every text of the game (card texts, screens, the names of items, places and saints, battle messages), in Latin, Greek and Cyrillic letters and in Chinese, Japanese and Korean;
+- **font packs**: pixel fonts in the game's style, and sharp HD fonts;
+- the **Interface** switch: Comfort, the default, changes how orders are given and never what the game decides; Classic is the 1992 interface;
+- the [Darklands Workshop](/workshop/), the translators' editor, as a beta.
 
-A large release that reworks the engine once, in order:
+## 1.2: choose your rules (out now)
 
-- the **Fixed** game, with as many of the original's bugs fixed as we can;
-- an **in-game settings screen**, and problem reports that can be replayed exactly;
-- a **modular engine**: screens, rules, game data, battles and the world map separated, so they can be changed one at a time;
-- the first items of the **Restored** game.
+[Version 1.2](/news/1.2.0-released/) lets you choose the rules:
+
+- the **Original, Fixed and Restored** rules, each fix and restoration a switch, kept inside the saved game, which the original game still loads;
+- the **first fixed rules** and the **first restorations**; neither is complete yet, and both grow in later versions;
+- an **in-game settings screen** (Alt+T), more Comfort conveniences, and problem reports with a recording of what you did;
+- more of the game's texts for translators, and pixel fonts on a grid for Chinese, Japanese and Korean;
+- a new **Workshop** beta with the **Cards page**: the game's cards and their links as a graph, played from any card.
+
+## 1.2.x: patches
+
+They ship as each is ready, the rules checked against the original as in every release:
+
+- the battle engine restructured, checked against the original after every change, and then the battle fixes;
+- the remaining sets of fixes of the original's bugs, set by set;
+- fixes for the problems players report, and restorations that only need wiring, one by one.
 
 ## 1.3: mods
 
-Once the engine work is done, the mod format is fixed and the tools come:
+The mod system and its tools, built so that the mod format is fixed only once:
 
-- a mod format for pictures, sounds, fonts, texts, cards and quests, items and other data, rules, battles, the world map and screens. A draft of the specification will be posted for your review on the Discord;
-- a checker that explains every problem, a packager, and mods in the launcher;
-- editors for each kind of mod in the **Darklands Workshop**, each showing its change in the running game;
-- public notes on the original game's file formats.
+- the mod specification, after a review of the draft on the Discord;
+- one mod format and its loader: today's picture, sound, language and font packs become mods, with a checker that explains every problem, and one Mods row in the launcher;
+- **Workshop editors** for each kind of mod, each with a sample mod, showing its change in the running game;
+- a **developer mode** in the game.
+
+## Later
+
+What modders find missing; more of Restored as each item is researched; right-to-left languages; more platforms as they become ready (Linux and the Steam Deck are experimental today).
 
 ## How you can help now
 
-- **Play 1.1 and report** anything that plays differently from the original: **Ctrl+F12** in the game packs a report.
-- **Share your ideas** for the Fixed game, comfort features and mods on the [Discord](https://discord.gg/HjzWvmHhqZ).
+- **Play 1.2 and report** anything that seems wrong or differs from the original: **Ctrl+F12** in the game packs a report.
+- **Choose your rules** and tell us about the fixes and restorations.
+- **Translate**: the [Workshop](/workshop/) is ready for you; tell us on the [Discord](https://discord.gg/HjzWvmHhqZ) which language you are working on.
 - **Research**: what the designers meant, what the manual or the hint book describes that the game does not do, the history behind places, saints and alchemy.
-- **Translate**: download the [Workshop](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/workshop-v1.1.0-beta.3), and tell us on Discord which language you are working on.
-- **Make packs**: picture and sound packs already work today.
+- **Make packs**: picture, sound and font packs already work today.
 
-Contributions are welcome and stay their authors' own. How it all works is on the [Get involved](/community/) page and in the [contributing guide](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/CONTRIBUTING.md).
+How it all works is on the [Get involved](/community/) page.

@@ -1,13 +1,14 @@
 ---
 title: The Darklands Workshop
-description: "The Darklands Workshop (beta): the editor for translating Darklands into your language, with a Cards page that shows how the game's cards fit together. Beta 1.2.0-beta.3, with the game's 1.2.0."
+description: "The Darklands Workshop (beta): a free editor for translating the whole of Darklands into your language, with fonts for your alphabet and a Cards page that shows how the game's cards fit together. Beta 1.2.0-beta.3, with the game's 1.2.0."
 toc: true
 width: normal
 ---
 
-The **Darklands Workshop** is the editor for Darklands' language packs. It shows every text of the game as the game
-draws it, checks your translation with the game's own check, and starts the game at the text you are working on. It is
-free, it is a beta, and it is made for translators who are not programmers.
+**Play Darklands in your language.** The **Darklands Workshop** is a free editor for translating the whole game: the
+card texts, the screens, the names of items, places and saints, and the battle messages. It shows every text as the game
+draws it, checks your translation with the game's own check, and starts the game at the text you are working on. It is a
+beta, made for translators who are not programmers.
 
 <div class="drp-hero-buttons">
   <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsWorkshop-1.2.0-beta.3-win-x64.zip" class="drp-btn drp-btn-primary">Download Workshop 1.2.0-beta.3 for Windows (93 MB)</a>
@@ -16,6 +17,15 @@ free, it is a beta, and it is made for translators who are not programmers.
 
 **This Workshop is a beta, for the game 1.2.0**, and needs that game or a later one. It is in the
 [1.2.0 release](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0), beside the game.
+
+## Which languages
+
+Languages written in Latin, Greek or Cyrillic letters, and Chinese, Japanese and Korean. For an alphabet, the Workshop
+builds a pixel font in the game's own style; Chinese, Japanese and Korean use fonts on the game's grid, and sharp
+TrueType fonts work for every language. Right-to-left languages, such as Hebrew and Arabic, come later.
+
+Short samples of the game's opening in French, Spanish, Polish, Russian, Greek, Japanese and Korean come with the
+Workshop, and the packs players make are listed on the [Download page](/download/#language-packs).
 
 ## Download and install
 

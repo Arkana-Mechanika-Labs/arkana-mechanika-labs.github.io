@@ -37,6 +37,10 @@ enableRobotsTXT = true
     url = "/download/"
     weight = 5
   [[menu.main]]
+    name = "Workshop"
+    url = "/workshop/"
+    weight = 7
+  [[menu.main]]
     name = "News"
     url = "/news/"
     weight = 10
@@ -93,11 +97,6 @@ enableRobotsTXT = true
     url = "/formats/"
     parent = "project"
     weight = 40
-  [[menu.main]]
-    name = "Darklands Workshop"
-    url = "/workshop/"
-    parent = "project"
-    weight = 45
   [[menu.main]]
     name = "Tools"
     url = "/tools/"
