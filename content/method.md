@@ -1,6 +1,6 @@
 ---
 title: How It Is Made
-description: How the Darklands Restoration Project rebuilds the original game in C# and checks it against the original program.
+description: How Walpurgis rebuilds the original game in C# and checks it against the original program.
 toc: true
 ---
 

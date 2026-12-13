@@ -9,7 +9,8 @@ type: dlpage
   <div class="dla-intro-text">
     <div class="dl-kicker">Arkana Mechanika</div>
     <p class="dlp-lead">A long-time Darklands player, a players' group that has kept the game alive for more than twenty years, and a restoration that grew out of both.</p>
-    <p>Arkana Mechanika is the name I work under. I make the Darklands Restoration Project, and before it the tools and writing on this site.</p>
+    <p>Arkana Mechanika is the name I work under. I make the Darklands Restoration Project and its program, Walpurgis, and before them the tools and writing on this site.</p>
+    <p>The Darklands Restoration Project is the study of the original game: its rules, files, bugs and history, and the community around it. Walpurgis is the engine that came out of that study, and the study is what it is checked against. The name comes from the world the game is set in: Walpurgis Night, the eve of the first of May, when German folklore had the witches gather on the Brocken.</p>
   </div>
   <div class="dla-logo"><img src="/images/about/arkana-mechanika-logo.png" alt="The Arkana Mechanika logo: a key inside a cogwheel" width="187" height="187"></div>
 </div>
@@ -32,7 +33,7 @@ type: dlpage
     <div class="dl-kicker">2003 to 2026</div>
     <h2>How the restoration began</h2>
     <p>My first attempts to take the game apart date from 2003 and 2004. I shared a small program with the group that simulated the game's character creation, worked out with another member how the world map joins its tiles, and built a map editor on it, the Darklands Mapper. I also decoded the game's fonts. A full rewrite was the hope then, but it got no further than that.</p>
-    <p>I came back to it in March 2026. The restoration rewrites the original program's rules in C#, one by one, so that the game runs natively on today's machines.</p>
+    <p>I came back to it in March 2026. Walpurgis rewrites the original program's rules in C#, one by one, so that the game runs natively on today's machines.</p>
   </div>
   <figure class="dla-figure">
     <div class="dl-frame"><img src="/images/about/darklands-mapper-2004.png" alt="The Darklands Mapper showing the country around Nürnberg, with its tile list" loading="lazy"></div>
@@ -45,7 +46,7 @@ type: dlpage
     <div class="dl-kicker">The method</div>
     <h2>How it is checked</h2>
     <p>Much of the work, reading the original program and writing the C#, was done with AI-assisted tools. What makes the result trustworthy is not the tools but the checks: the rewritten rules run side by side with the original program's own code, from the player's copy of the game, on tens of thousands of cases, and every deliberate difference and open question is listed with its reason. <a href="/method/">How it is made</a> describes the method in full.</p>
-    <p>The restoration includes no part of the original game. You need your own copy of Darklands, from GOG or Steam, and the program reads the pictures, music and sound from it. Darklands is a trademark of its respective owner. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by the rights holder, and it claims no rights to the game. The restoration's own code is free software under the GPL-3.0, and the <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration" target="_blank" rel="noopener noreferrer">source</a> is public.</p>
+    <p>Walpurgis includes no part of the original game. You need your own copy of Darklands, from GOG or Steam, and the program reads the pictures, music and sound from it. Darklands is a trademark of its respective owner. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by the rights holder, and it claims no rights to the game. The code of Walpurgis is free software under the GPL-3.0, and the <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration" target="_blank" rel="noopener noreferrer">source</a> is public.</p>
   </div>
 </section>
 

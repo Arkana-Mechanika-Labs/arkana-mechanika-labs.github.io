@@ -1,6 +1,6 @@
 baseURL = "https://arkana-mechanika-labs.github.io/"
 languageCode = "en-us"
-title = "Darklands Restoration Project"
+title = "Walpurgis"
 enableRobotsTXT = true
 
 [module]
@@ -39,7 +39,7 @@ enableRobotsTXT = true
     [menu.main.params]
       cta = true
   [[menu.main]]
-    name = "The Darklands Workshop"
+    name = "The Walpurgis Workshop"
     url = "/workshop/"
     parent = "game"
     weight = 5

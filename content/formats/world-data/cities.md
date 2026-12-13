@@ -114,7 +114,7 @@ Validation notes:
 - `is_fortress` behaves like a positive fortress flag, not a reversed boolean
 - `is_kloster`, `is_cathedral`, and `is_town_hall` match their corresponding name fields across all 92 stock cities
 - `is_polit`, `docks`, `is_pawnshop`, and `is_university` each have a single known stock-city mismatch
-- `is_polit` and the constant bit `0x0800` (Mask column) are not named in the restoration's code; `is_polit` follows the older format notes
+- `is_polit` and the constant bit `0x0800` (Mask column) are not named in the code of Walpurgis; `is_polit` follows the older format notes
 - the `+0x18E` slot is populated in Koln, Freiberg, Mainz, Frankfurt am Main, Trier, and Prag; the German edition keeps the same six cities
 - the game's text-variable code reads `$imperialMint` from the `+0x18E` slot and `$cityBarracks` from the `+0x1CE` slot; no shipped English or German `MSGFILES` card seems to use `$imperialMint`, so the mint name is rarely if ever shown
 - the `0x2000` flag correlates strongly with the `+0x1CE` slot (`31/34` exact matches); the flagged-but-empty exceptions are Groningen, Koblenz, and Basel

@@ -1,6 +1,6 @@
 ---
-title: The Darklands Workshop
-description: "The Darklands Workshop (beta): a free editor for translating the whole of Darklands into your language, with fonts for your alphabet and a Cards page that shows how the game's cards fit together. Beta 1.2.0-beta.3, with the game's 1.2.0. Mods come next, with the game's 1.3."
+title: The Walpurgis Workshop
+description: "The Walpurgis Workshop (beta): a free editor for translating the whole of Darklands into your language, with fonts for your alphabet and a Cards page that shows how the game's cards fit together. Beta 1.2.0-beta.3, with the game's 1.2.0. Mods come next, with the game's 1.3."
 type: dlpage
 toc: false
 ---
@@ -145,7 +145,7 @@ toc: false
   <div class="dld-step">
     <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
     <h3>Update the game</h3>
-    <p>You need <strong>Darklands Restoration 1.2.0</strong>: get it from the <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0">same release</a> or the <a href="/download/">Download page</a> and unzip it over your game (your saved games and settings stay). The Workshop plays your translation with the game beside it, and an older game cannot start the way the Workshop asks it to. With an older game, the Workshop says so and tells you which release to get; the editor still works until then.</p>
+    <p>You need <strong>Walpurgis 1.2.0</strong>: get it from the <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0">same release</a> or the <a href="/download/">Download page</a> and unzip it over your game (your saved games and settings stay). The Workshop plays your translation with the game beside it, and an older game cannot start the way the Workshop asks it to. With an older game, the Workshop says so and tells you which release to get; the editor still works until then.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h6l2 2h10V19H3z"/><path d="M12 11.5v5M9.5 14l2.5 2.5 2.5-2.5"/></svg>

@@ -43,7 +43,7 @@
     {{- end }}
   </div>
   <div class="drp-bug-legend drp-bug-legend--two" aria-label="Section legend">
-    <div><span class="drp-bug-dot dormant"></span><strong>Hidden</strong><p>A branch present in the original that the game never reaches; the restoration keeps it hidden too.</p></div>
+    <div><span class="drp-bug-dot dormant"></span><strong>Hidden</strong><p>A branch present in the original that the game never reaches; Walpurgis keeps it hidden too.</p></div>
     <div><span class="drp-bug-dot reported"></span><strong>Reported</strong><p>A report from players or documentation, kept as a lead until it is checked against the original.</p></div>
   </div>
 
@@ -116,7 +116,7 @@
   <section class="drp-bug-tier" id="hidden-original-branches" data-bug-section>
     <div class="drp-bug-tier-heading">
       <span class="drp-bug-tier-number">02</span>
-      <div><h2>Hidden branches of the original</h2><p>The original contains texts, choices and code paths that the shipped game never reaches. The restoration reproduces them and keeps them hidden, as the original does. The register records {{ $data.counts.dormant_total }} of them ({{ range $i, $a := $data.dormant_counts }}{{ if $i }}, {{ end }}{{ $a.area | lower }} {{ $a.count }}{{ end }}); the full list is <a href="{{ $repo }}/blob/{{ $data.source_commit }}/docs/faithfulness/dormant.csv" target="_blank" rel="noopener noreferrer">in the repository</a>. A selection of the most interesting:</p></div>
+      <div><h2>Hidden branches of the original</h2><p>The original contains texts, choices and code paths that the shipped game never reaches. Walpurgis reproduces them and keeps them hidden, as the original does. The register records {{ $data.counts.dormant_total }} of them ({{ range $i, $a := $data.dormant_counts }}{{ if $i }}, {{ end }}{{ $a.area | lower }} {{ $a.count }}{{ end }}); the full list is <a href="{{ $repo }}/blob/{{ $data.source_commit }}/docs/faithfulness/dormant.csv" target="_blank" rel="noopener noreferrer">in the repository</a>. A selection of the most interesting:</p></div>
     </div>
     <div class="drp-bug-list">
       {{- range $data.dormant_curated }}
@@ -131,7 +131,7 @@
           <dl>
             {{- with .text }}<div><dt>Text</dt><dd>{{ . | markdownify }}</dd></div>{{ end }}
             {{- with .effect }}<div><dt>What it would do</dt><dd>{{ . | markdownify }}</dd></div>{{ end }}
-            {{- with .disposition }}<div><dt>In the restoration</dt><dd>{{ . | markdownify }}</dd></div>{{ end }}
+            {{- with .disposition }}<div><dt>In Walpurgis</dt><dd>{{ . | markdownify }}</dd></div>{{ end }}
           </dl>
           {{- with .summary }}<div class="drp-bug-summary">{{ . | markdownify }}</div>{{ end }}
         </div>
@@ -169,7 +169,7 @@
   <section class="drp-bug-tier" id="earlier-findings" data-bug-section>
     <div class="drp-bug-tier-heading">
       <span class="drp-bug-tier-number">04</span>
-      <div><h2>Findings of the earlier development</h2><p>Original-code findings recorded by the earlier engine{{ with $data.earlier_source.source_commit_date }} (as of {{ . }}){{ end }}, in its own notation. Each was re-checked against the restoration's registers and code in version {{ $data.checked_against }}; the verdict comes first, the earlier note follows as it was.</p></div>
+      <div><h2>Findings of the earlier development</h2><p>Original-code findings recorded by the earlier engine{{ with $data.earlier_source.source_commit_date }} (as of {{ . }}){{ end }}, in its own notation. Each was re-checked against the project's registers and the code of Walpurgis in version {{ $data.checked_against }}; the verdict comes first, the earlier note follows as it was.</p></div>
     </div>
     <details class="drp-reported-group" data-bug-group>
       <summary><span>Earlier findings</span><small>{{ len $data.earlier_findings }} entries</small><span class="drp-bug-chevron" aria-hidden="true"></span></summary>

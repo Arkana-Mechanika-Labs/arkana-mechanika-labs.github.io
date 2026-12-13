@@ -18,7 +18,7 @@ Each character in a Darklands save file occupies exactly **554 bytes (0x22a)**. 
 >}}
 
 {{< format-caution >}}
-**Partial.** The first 0x80 bytes of a character record are the same record the game uses for a fighter in battle, so many of the "gap" bytes between the character fields are battle working data (position, facing, target, readied weapon values). The restoration's code names nearly all of them; two bytes (+0x1C and +0x7F) are still unnamed. Equipment type and quality fields are non-adjacent.
+**Partial.** The first 0x80 bytes of a character record are the same record the game uses for a fighter in battle, so many of the "gap" bytes between the character fields are battle working data (position, facing, target, readied weapon values). The code of Walpurgis names nearly all of them; two bytes (+0x1C and +0x7F) are still unnamed. Equipment type and quality fields are non-adjacent.
 {{< /format-caution >}}
 
 *Source: `dksaveXX.sav.xml` ([Wendigo's Darklands repo](https://github.com/vvendigo/Darklands))*

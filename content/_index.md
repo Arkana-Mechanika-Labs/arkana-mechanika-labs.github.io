@@ -1,5 +1,5 @@
 ---
-title: Darklands Restoration Project
+title: Walpurgis
 description: MicroProse's 1992 role-playing game Darklands, rebuilt in C# to run on today's Windows and to play exactly like the original. Version 1.2 is out.
 toc: false
 width: wide
@@ -30,10 +30,10 @@ params:
 
 <section class="drp-showcase" id="release-video">
   <span class="drp-section-kicker">Release video</span>
-  <h2>Darklands Restoration Project</h2>
+  <h2>Walpurgis</h2>
   <p>Four and a half minutes of the game: character creation, the cities, a night ambush and a real-time battle, the world map and the camp, and what comes next.</p>
   <div class="drp-video-frame">
-    <iframe src="https://www.youtube-nocookie.com/embed/jaFP2INDo88" title="Darklands Restoration Project" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/jaFP2INDo88" title="Walpurgis" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
   <p class="drp-video-link"><a href="https://youtu.be/jaFP2INDo88" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
@@ -44,7 +44,7 @@ params:
 
 Darklands is MicroProse's ambitious 1992 role-playing game set in a grounded, folkloric medieval Germany: robber knights, saints, alchemy, political intrigue, and danger on every road. It was made for 16-bit DOS and is normally played through emulation today.
 
-The Darklands Restoration Project brings it back as a native program. This is not a remake and not an emulator: every rule of the original — combat, prices, saints, alchemy, the cards of every city and encounter, the generators of castles, mines and battlefields — has been rewritten from the original program and checked against it. The screens, the music and the sound are the original's, drawn and played from your own copy of the game.
+Walpurgis brings it back as a native program. This is not a remake and not an emulator: every rule of the original — combat, prices, saints, alchemy, the cards of every city and encounter, the generators of castles, mines and battlefields — has been rewritten from the original program and checked against it. The screens, the music and the sound are the original's, drawn and played from your own copy of the game.
 
 <div class="drp-current-note">
   <strong>Version 1.2 is out</strong>

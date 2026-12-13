@@ -4,7 +4,7 @@ linkTitle: "Common structures"
 weight: 7
 ---
 
-Shared data structures used across multiple Darklands file formats. Offsets and field names come from the community format specifications (`structures.xml`, `dksaveXX.sav.xml`), completed where noted with what the restoration's code reads.
+Shared data structures used across multiple Darklands file formats. Offsets and field names come from the community format specifications (`structures.xml`, `dksaveXX.sav.xml`), completed where noted with what the code of Walpurgis reads.
 
 At the moment, the shared/common material is split across existing pages instead of a separate "Common" section:
 

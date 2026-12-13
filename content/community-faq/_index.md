@@ -26,5 +26,5 @@ All figures are those of version 483.07, the last version MicroProse released. W
 
 ## Elsewhere on this site
 
-- The [project FAQ](/faq/) answers questions about the restoration itself.
+- The [project FAQ](/faq/) answers questions about Walpurgis and the project itself.
 - The [file format](/formats/) pages describe the game's data: cities, saints, items, enemies.

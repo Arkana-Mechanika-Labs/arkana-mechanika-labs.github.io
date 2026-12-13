@@ -1,13 +1,13 @@
 ---
 title: "Roadmap"
-description: "What comes next for Darklands Restoration: the battle fixes, more of the Fixed game and mods, with editors in the Darklands Workshop."
+description: "What comes next for Walpurgis: the battle fixes, more of the Fixed game and mods, with editors in the Walpurgis Workshop."
 toc: false
 type: dlpage
 ---
 
 <div class="dlp-intro">
 <div class="dl-kicker">Where the project stands, and where it goes</div>
-<p class="dlp-lead">Version 1.0 was the faithful game: Darklands running as a native program, every rule checked against the original program. Since then the project has added translations, a choice of rules and the Darklands Workshop.</p>
+<p class="dlp-lead">Version 1.0 was the faithful game: Darklands running as a native program, every rule checked against the original program. Since then the project has added translations, a choice of rules and the Walpurgis Workshop.</p>
 <p>The faithful game stays the reference. There are no dates: each release ships when it is ready.</p>
 </div>
 
@@ -52,7 +52,7 @@ Darklands 483.07 as a native program for today's machines, every rule checked ag
 - **language packs** for every text of the game (card texts, screens, the names of items, places and saints, battle messages), in Latin, Greek and Cyrillic letters and in Chinese, Japanese and Korean;
 - **font packs**: pixel fonts in the game's style, and sharp HD fonts;
 - the **Interface** switch: Comfort, the default, changes how orders are given and never what the game decides; Classic is the 1992 interface;
-- the [Darklands Workshop](/workshop/), the translators' editor, as a beta.
+- the [Walpurgis Workshop](/workshop/), the translators' editor, as a beta.
 
 </div>
 <figure class="drm-art"><img src="/images/languages/church-el.jpg" alt="The city church card in Greek" loading="lazy"></figure>

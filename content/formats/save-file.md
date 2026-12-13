@@ -20,7 +20,7 @@ Each saved game consists of two files:
 >}}
 
 {{< format-caution >}}
-**Partial.** Every field of the world state header and of the 48-byte event record is now placed by the restoration's code, which reads and writes the original's saved games byte for byte; what an event's words mean still depends on the event's kind, and not every kind is fully described here. Character records keep a few unnamed bytes (see [Character Struct](../structs/character)).
+**Partial.** Every field of the world state header and of the 48-byte event record is now placed by the code of Walpurgis, which reads and writes the original's saved games byte for byte; what an event's words mean still depends on the event's kind, and not every kind is fully described here. Character records keep a few unnamed bytes (see [Character Struct](../structs/character)).
 {{< /format-caution >}}
 
 *Canonical source: `dksaveXX.sav.xml` ([Wendigo's Darklands repo](https://github.com/vvendigo/Darklands))*
@@ -59,7 +59,7 @@ Each saved game consists of two files:
 | 0xa4 | 2 | `map_leave_mode` | How the party last left the world map: 1 after waiting, 3 after travelling, 0 after any other card |
 | 0xa6 | 73 | *(constant)* | Zero-filled tail block before the party roster; the original writes zeros and its loader reads and discards these bytes |
 
-Saves written by the restoration may keep a little data of their own in the last 72 bytes of that block (each part marked by a two-letter tag); the original game ignores them, and when it saves again it writes zeros there.
+Saves written by Walpurgis may keep a little data of their own in the last 72 bytes of that block (each part marked by a two-letter tag); the original game ignores them, and when it saves again it writes zeros there.
 
 ### Party Roster (0xef–0x188)
 

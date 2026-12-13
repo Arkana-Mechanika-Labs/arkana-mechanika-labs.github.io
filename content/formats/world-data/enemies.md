@@ -14,11 +14,11 @@ All enemy and creature definitions: stats, equipment, sprite references, palette
   compression="None"
   magic="None — first record begins immediately at 0x00"
   status="partial"
-  source="Wendigo — darkland.enm.xml; field names and meanings from the restoration's battle code, checked against the original game"
+  source="Wendigo — darkland.enm.xml; field names and meanings from the battle code of Walpurgis, checked against the original game"
 >}}
 
 {{< format-caution >}}
-**Nearly complete.** The restoration's battle code reads every field of both record types except a handful of bytes: in each `enemy_type` record +0x13 (copied into the battle's enemy data, use not established), +0x2F, +0xB7–+0xB8 and +0xB9 (copied, use uncertain); in each `enemy` record the last byte, +0x17.
+**Nearly complete.** The battle code of Walpurgis reads every field of both record types except a handful of bytes: in each `enemy_type` record +0x13 (copied into the battle's enemy data, use not established), +0x2F, +0xB7–+0xB8 and +0xB9 (copied, use uncertain); in each `enemy` record the last byte, +0x17.
 {{< /format-caution >}}
 
 *Canonical source: `darkland.enm.xml` ([Wendigo's Darklands repo](https://github.com/vvendigo/Darklands))*
@@ -96,4 +96,4 @@ Notes:
 
 ## Confidence
 
-High. Confirmed by `darkland.enm.xml` and by the restoration's battle code, which builds the enemies from every named field and is checked against the original game.
+High. Confirmed by `darkland.enm.xml` and by the battle code of Walpurgis, which builds the enemies from every named field and is checked against the original game.

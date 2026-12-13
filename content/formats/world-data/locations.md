@@ -14,11 +14,11 @@ All named locations on the Darklands wilderness map: cities, villages, castles, 
   compression="None"
   magic="None — num_locations word = 0x019E at 0x00"
   status="partial"
-  source="Wendigo — darkland.loc.xml; field names from the restoration's travel and card code, checked against save file copies"
+  source="Wendigo — darkland.loc.xml; field names from the travel and card code of Walpurgis, checked against save file copies"
 >}}
 
 {{< format-caution >}}
-**Partial.** The restoration's code names nearly every field of the 58-byte record from how the game uses it. Still unnamed: +0x02 (non-zero for non-cities) and +0x10, which nothing in the game reads, and the trailing bytes +0x22–+0x25. The game's cards can read and set three local values, a mark and three recorded words per place, but what the game stores in them is not established. Runtime fields (`local_rep`, `inn_cache_idx`) are zero in the static file and live in save copies.
+**Partial.** The code of Walpurgis names nearly every field of the 58-byte record from how the game uses it. Still unnamed: +0x02 (non-zero for non-cities) and +0x10, which nothing in the game reads, and the trailing bytes +0x22–+0x25. The game's cards can read and set three local values, a mark and three recorded words per place, but what the game stores in them is not established. Runtime fields (`local_rep`, `inn_cache_idx`) are zero in the static file and live in save copies.
 {{< /format-caution >}}
 
 *Canonical source: `darkland.loc.xml` ([Wendigo's Darklands repo](https://github.com/vvendigo/Darklands))*
@@ -84,15 +84,15 @@ Any unlisted icon values display as the standard castle-style image.
 
 ## Validation Notes
 
-- Raw `DARKLAND.LOC` bytes confirm the shifted tail-half layout used by the restoration's parser
+- Raw `DARKLAND.LOC` bytes confirm the shifted tail-half layout used by the parser in Walpurgis
 - `0x15..0x17` is `local_values`, `19 19 19` in every record of the file
 - `0x18..0x19` is `inn_cache_idx`
 - `0x1a..0x1b` is `mark`, zero in the file
 - `0x1c..0x21` is `recorded`, three words
 - `0x22..0x25` is a 4-byte zero block
 - `0x26..0x39` is the name string
-- record 373 (icon 5) lies at map row 931, one row below the map's last row; the party cannot step onto it, in the original as in the restoration
+- record 373 (icon 5) lies at map row 931, one row below the map's last row; the party cannot step onto it, in the original as in Walpurgis
 
 ## Confidence
 
-High for the named fields: the restoration's code uses them as the game does and round-trips the records through saved games. The meaning of `local_values`, `mark` and `recorded` is open.
+High for the named fields: the code of Walpurgis uses them as the game does and round-trips the records through saved games. The meaning of `local_values`, `mark` and `recorded` is open.

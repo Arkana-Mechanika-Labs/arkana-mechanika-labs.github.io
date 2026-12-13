@@ -14,10 +14,10 @@ Compact startup graphics bank loaded during the VGA bootstrap phase. It holds th
   compression="None"
   magic="None — payload_length word (0x0FD0) at 0x00"
   status="high"
-  source="RE — direct file inspection + DARKLAND.EXE startup analysis (2026-04-16); sprite encoding and roles from the restoration's decoder, which draws all 14 sprites"
+  source="RE — direct file inspection + DARKLAND.EXE startup analysis (2026-04-16); sprite encoding and roles from the decoder in Walpurgis, which draws all 14 sprites"
 >}}
 
-*Reverse-engineered from direct file inspection and `DARKLAND.EXE` startup analysis (2026-04-16); completed with the restoration's decoder.*
+*Reverse-engineered from direct file inspection and `DARKLAND.EXE` startup analysis (2026-04-16); completed with the decoder in Walpurgis.*
 
 ## File Layout
 
@@ -81,4 +81,4 @@ Later presentation logic compares `[9C42]` against runtime-selected resource han
 
 ## Confidence
 
-High. The restoration's decoder reads all 14 sprites with this layout, every sprite's rows end inside its slot, and the sprites are drawn on the game's screens.
+High. The decoder in Walpurgis reads all 14 sprites with this layout, every sprite's rows end inside its slot, and the sprites are drawn on the game's screens.

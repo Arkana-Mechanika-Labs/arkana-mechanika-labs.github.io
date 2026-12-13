@@ -13,7 +13,7 @@ document.querySelectorAll(".dlh-player").forEach(function (p) {
   function play() {
     var f = document.createElement("iframe");
     f.src = "https://www.youtube-nocookie.com/embed/" + p.dataset.yt + "?autoplay=1";
-    f.title = p.dataset.title || "Darklands Restoration Project"; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+    f.title = p.dataset.title || "Walpurgis"; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
     p.innerHTML = ""; p.appendChild(f); p.style.cursor = "default";
   }
   p.addEventListener("click", play, { once: true });

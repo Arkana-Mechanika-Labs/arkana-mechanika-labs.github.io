@@ -1,6 +1,6 @@
 ---
 title: Download
-description: Download the Darklands Restoration Project for Windows or Linux, also meant for the Steam Deck. Requires your own copy of Darklands.
+description: Download Walpurgis for Windows or Linux, also meant for the Steam Deck. Requires your own copy of Darklands.
 toc: false
 type: dlpage
 ---
@@ -84,9 +84,9 @@ Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ)
 <div class="dld-workshop">
   <div>
     <div class="dl-kicker">Translating</div>
-    <h3 id="translating-the-darklands-workshop-beta">The Darklands Workshop (beta)</h3>
+    <h3 id="translating-the-darklands-workshop-beta">The Walpurgis Workshop (beta)</h3>
 
-The **Darklands Workshop** is the translators' editor. Use [Workshop 1.2.0-beta.3](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0), in the same release as the game 1.2.0 above: it needs that game, and has the Cards page. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
+The **Walpurgis Workshop** is the translators' editor. Use [Workshop 1.2.0-beta.3](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0), in the same release as the game 1.2.0 above: it needs that game, and has the Cards page. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
 
 To play in another language, put a language pack in `packs/languages` and choose it on the launcher's Advanced tab.
 
@@ -155,13 +155,13 @@ SHA-256 of the Windows zip: `72b7c4a2002a33297490065c91031787ecff89ebc42ab3ad61d
 
 ### 1.1.4 — November 25, 2026
 
-A small fix to 1.1 for players who use the HD fonts, and for translators. With the HD fonts, the pointer no longer hides under the text or wipes the letters next to it, and coming back to a card from a store no longer leaves pieces of the store's text over the picture. With a language pack, many more texts are translated (the character generator, the camp, the battle's messages, the saved games' places, the names cards copy, the map's messages) and none loses its Chinese, Japanese, Korean, Greek or Cyrillic letters. The Darklands Workshop 1.1.0-beta.3 comes with it. Without a font or language pack the game is exactly as before. All 1,040 recorded battles and sessions agree with the original. Your saved games and settings carry over.
+A small fix to 1.1 for players who use the HD fonts, and for translators. With the HD fonts, the pointer no longer hides under the text or wipes the letters next to it, and coming back to a card from a store no longer leaves pieces of the store's text over the picture. With a language pack, many more texts are translated (the character generator, the camp, the battle's messages, the saved games' places, the names cards copy, the map's messages) and none loses its Chinese, Japanese, Korean, Greek or Cyrillic letters. The Walpurgis Workshop 1.1.0-beta.3 comes with it. Without a font or language pack the game is exactly as before. All 1,040 recorded battles and sessions agree with the original. Your saved games and settings carry over.
 
 SHA-256 of the Windows zip: `d8e068759ec09c79131cb208b4b0620c90b4449708ec863d5a9354a356cc9ef6`; of the Linux archive: `2dc3c13f07ad17e76e172fb6b77e76b26840100a5d4e32e50f24f46c491f58ce`
 
 ### 1.1.3 — November 25, 2026
 
-A small fix to 1.1 for translators: language packs can now translate the long descriptions from the game's data files (a saint's on the prayer screen, a formula's in the alchemy book, a city's in the cards that show it), and the alchemy and camp screens draw a pack's Greek, Cyrillic, Chinese, Japanese or Korean letters instead of question marks. Without a language pack the game is exactly as before. The Darklands Workshop 1.1.0-beta.2 comes with it and lists the descriptions with the room each one has. Everything else is as in 1.1.2; all 1,040 recorded battles and sessions agree with the original. Your saved games and settings carry over.
+A small fix to 1.1 for translators: language packs can now translate the long descriptions from the game's data files (a saint's on the prayer screen, a formula's in the alchemy book, a city's in the cards that show it), and the alchemy and camp screens draw a pack's Greek, Cyrillic, Chinese, Japanese or Korean letters instead of question marks. Without a language pack the game is exactly as before. The Walpurgis Workshop 1.1.0-beta.2 comes with it and lists the descriptions with the room each one has. Everything else is as in 1.1.2; all 1,040 recorded battles and sessions agree with the original. Your saved games and settings carry over.
 
 SHA-256 of the Windows zip: `790e20abef4fa9af1d8faf45f32ccf1ceaa25d35796ffaf5dbdff2bf918e4b8b`; of the Linux archive: `c79d37ec30c36e0c318c4aeed7876922b15af5dadc79fb706bfbd71ec2547391`
 
@@ -179,7 +179,7 @@ SHA-256 of the Windows zip: `367d1ffa91c5578b9aa1a4e09c5561e56e3879ac89070c19894
 
 ### 1.1.0 — November 22, 2026
 
-Darklands Restoration 1.1 makes Darklands translatable: language packs for the card texts, the screens, the names and the battle messages, in Latin, Greek and Cyrillic letters and in Chinese, Japanese and Korean, with pixel or TrueType fonts. HD fonts for English, and the Interface switch: Comfort (the default) walks on over the map with a double tap or Shift and a direction and has a clearer saved-games list; Classic keeps the 1992 map and saved-games screens. The character sheet's skill values now line up. The Darklands Workshop beta, the translators' editor, is a download of its own. The game's rules are those of 1.0: all 1,040 recorded battles and sessions agree with the original. Your saved games and settings carry over.
+Walpurgis 1.1 makes Darklands translatable: language packs for the card texts, the screens, the names and the battle messages, in Latin, Greek and Cyrillic letters and in Chinese, Japanese and Korean, with pixel or TrueType fonts. HD fonts for English, and the Interface switch: Comfort (the default) walks on over the map with a double tap or Shift and a direction and has a clearer saved-games list; Classic keeps the 1992 map and saved-games screens. The character sheet's skill values now line up. The Walpurgis Workshop beta, the translators' editor, is a download of its own. The game's rules are those of 1.0: all 1,040 recorded battles and sessions agree with the original. Your saved games and settings carry over.
 
 SHA-256 of the Windows zip: `e6cebb49ed897c03665e3e4de1398682b6d03c3198748e29252b65d2335c6d8e`; of the Linux archive: `8c5197767e32b59d1fee60164b7f2d5d6c3edf4265422191a05d36ba1aaaac7c`
 
@@ -190,7 +190,7 @@ SHA-256 of the Windows zip: `e6cebb49ed897c03665e3e4de1398682b6d03c3198748e29252
 
 ### 1.0.0 — November 18, 2026
 
-Darklands Restoration 1.0: the game of the release candidates, with one small fix. Saving inside a battle now stores each party member's slot number exactly as the original does; before, a game saved in a battle in a newly started game could carry a wrong slot number in the saved file. All 1,029 recorded battles and sessions agree with the original. Your saved games and settings carry over.
+Walpurgis 1.0: the game of the release candidates, with one small fix. Saving inside a battle now stores each party member's slot number exactly as the original does; before, a game saved in a battle in a newly started game could carry a wrong slot number in the saved file. All 1,029 recorded battles and sessions agree with the original. Your saved games and settings carry over.
 
 SHA-256 of the Windows zip: `5eb0587b82efa5a77d405133726cd2b62b690341d5877a8f210279e0684f622e`; of the Linux archive: `8926b275ec51c24048ee0e0aa65ace06e8761d0416e31435b52281e48afb6bd0`
 

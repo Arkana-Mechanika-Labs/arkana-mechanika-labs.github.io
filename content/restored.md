@@ -1,6 +1,6 @@
 ---
 title: The Restored Rules
-description: "Restored, one of the three rule sets of Darklands Restoration: the Fixed rules plus four things the 1992 game holds but never lets you reach. What each one is, how to find it in play, and how to choose Restored."
+description: "Restored, one of the three rule sets of Walpurgis: the Fixed rules plus four things the 1992 game holds but never lets you reach. What each one is, how to find it in play, and how to choose Restored."
 toc: false
 type: dlpage
 ---

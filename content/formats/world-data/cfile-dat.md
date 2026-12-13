@@ -14,7 +14,7 @@ A work file the game writes and removes during battles. It holds the items lying
   compression="None on disk (packed inside a saved game's battle file)"
   magic="None — no header"
   status="high"
-  source="The restoration's code (battle loot and battle-file save/restore), checked against the original game"
+  source="The code of Walpurgis (battle loot and battle-file save/restore), checked against the original game"
 >}}
 
 ## Item record (6 bytes)
@@ -57,4 +57,4 @@ Because the file outlives the program, a game folder often holds the one the las
 
 ## Confidence
 
-High. The record layout and the file's life cycle (append, take, removal, save and restore) are reimplemented in the restoration's code and checked against the original game.
+High. The record layout and the file's life cycle (append, take, removal, save and restore) are reimplemented in the code of Walpurgis and checked against the original game.

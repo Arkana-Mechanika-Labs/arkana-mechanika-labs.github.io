@@ -176,7 +176,7 @@ Fans tried several times. The remakes of the 2000s, among them the SourceForge "
 
 Hendrick spent his last years on a successor of his own, *Free Companions: A Cursed Kingdom*, set in France during the Hundred Years' War. Matt Scibilia, the game's lead artist, said in 2026 that he was still working on it. *Dixit Dominus* (from 2022) and *Nürnberg* (announced in 2026) are new games made in Darklands' spirit rather than remakes.
 
-The Darklands Restoration Project runs the game as a native program, every rule checked against the original program, using the data from your own copy. Its Original rules play exactly as 483.07 does; Fixed, the default, mends the original's bugs, and Restored adds what the game holds but never lets you reach. See the [project FAQ](/faq/).
+Walpurgis, the program of the Darklands Restoration Project, runs the game as a native program, every rule checked against the original program, using the data from your own copy. Its Original rules play exactly as 483.07 does; Fixed, the default, mends the original's bugs, and Restored adds what the game holds but never lets you reach. See the [project FAQ](/faq/).
 
 ## 1.8 Was anything cut from the game?
 
