@@ -1,5 +1,6 @@
 ---
 title: Font Sets (FONTS.FNT)
+linkTitle: "Font sets"
 weight: 3
 ---
 

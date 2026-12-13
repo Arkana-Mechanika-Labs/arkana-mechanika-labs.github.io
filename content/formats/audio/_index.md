@@ -1,5 +1,6 @@
 ---
 title: Audio Formats
+linkTitle: "Sound"
 weight: 5
 ---
 

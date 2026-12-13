@@ -15,7 +15,7 @@ enableRobotsTXT = true
     noClasses = false
 
 [params]
-  description = "MicroProse's Darklands (1992) rebuilt in C# to run on today's Windows and to play exactly like the original. Version 1.0 is out."
+  description = "MicroProse's Darklands (1992) running as a native program on today's machines, every rule checked against the original. Play the Original, Fixed or Restored rules."
   images = ["/images/0.9.0/city.png"]
 
   [params.theme]
@@ -36,10 +36,15 @@ enableRobotsTXT = true
     name = "Download"
     url = "/download/"
     weight = 5
+    [menu.main.params]
+      cta = true
   [[menu.main]]
-    name = "Workshop"
+    name = "The Darklands Workshop"
     url = "/workshop/"
-    weight = 7
+    parent = "game"
+    weight = 5
+    [menu.main.params]
+      description = "Translate the game into your language"
   [[menu.main]]
     name = "News"
     url = "/news/"
@@ -49,25 +54,26 @@ enableRobotsTXT = true
     name = "The Game"
     weight = 20
   [[menu.main]]
-    name = "The Darklands FAQ"
+    name = "The Darklands FAQ 4.0"
     url = "/community-faq/"
     parent = "game"
     weight = 10
+    [menu.main.params]
+      description = "The players' guide, checked against the original program"
   [[menu.main]]
     name = "History"
     url = "/history/"
     parent = "game"
     weight = 20
+    [menu.main.params]
+      description = "The video series on how Darklands was made"
   [[menu.main]]
     name = "Bugs & Oddities"
     url = "/formats/original-bugs-and-oddities/"
     parent = "game"
     weight = 30
-  [[menu.main]]
-    name = "The Classic FAQ, Checked"
-    url = "/classic-faq/"
-    parent = "game"
-    weight = 40
+    [menu.main.params]
+      description = "The 1992 game's quirks and defects, explained"
   [[menu.main]]
     identifier = "project"
     name = "Project"
@@ -77,41 +83,50 @@ enableRobotsTXT = true
     url = "/roadmap/"
     parent = "project"
     weight = 10
+    [menu.main.params]
+      description = "What comes next"
   [[menu.main]]
     name = "The Restored Rules"
     url = "/restored/"
     parent = "project"
     weight = 15
+    [menu.main.params]
+      description = "What the 1992 game holds but never lets you reach"
   [[menu.main]]
     name = "How It Is Made"
     url = "/method/"
     parent = "project"
     weight = 20
+    [menu.main.params]
+      description = "The method, and how every rule is checked"
   [[menu.main]]
     name = "Restoration FAQ"
     url = "/faq/"
     parent = "project"
     weight = 30
+    [menu.main.params]
+      description = "Questions about the project"
   [[menu.main]]
     name = "File Formats"
     url = "/formats/"
     parent = "project"
     weight = 40
+    [menu.main.params]
+      description = "The game's files, documented"
   [[menu.main]]
     name = "Tools"
     url = "/tools/"
     parent = "project"
     weight = 50
-  [[menu.main]]
-    name = "Archives"
-    url = "/archives/"
-    parent = "project"
-    weight = 60
+    [menu.main.params]
+      description = "The project's own tools"
   [[menu.main]]
     name = "Links"
     url = "/links/"
     parent = "project"
     weight = 70
+    [menu.main.params]
+      description = "Darklands sites, and where to get the game"
   [[menu.main]]
     identifier = "community"
     name = "Community"
@@ -121,23 +136,31 @@ enableRobotsTXT = true
     url = "/community/"
     parent = "community"
     weight = 10
+    [menu.main.params]
+      description = "Play, report, translate, research"
   [[menu.main]]
     name = "Discord ↗"
     url = "https://discord.gg/HjzWvmHhqZ"
     parent = "community"
     weight = 20
+    [menu.main.params]
+      description = "Talk with other players"
   [[menu.main]]
     name = "GitHub ↗"
     url = "https://github.com/Arkana-Mechanika-Studios/darklands-restoration"
     parent = "community"
     weight = 30
+    [menu.main.params]
+      description = "Source code and problem reports"
   [[menu.main]]
     name = "Our Other Projects"
     url = "/projects/"
     parent = "community"
     weight = 40
+    [menu.main.params]
+      description = "The RPG Combat Toolkit, and more"
   [[menu.main]]
-    name = "Arkana Mechanika"
+    name = "About"
     url = "/about/"
     weight = 45
   [[menu.main]]

@@ -1,6 +1,7 @@
 ---
 title: Auxiliary Executables
-weight: 10
+linkTitle: "Helper programs"
+weight: 12
 ---
 
 Darklands ships several supporting executables alongside the main game. Some are pure

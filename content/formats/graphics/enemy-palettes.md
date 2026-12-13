@@ -1,5 +1,6 @@
 ---
 title: Enemy Palettes (ENEMYPAL.DAT)
+linkTitle: "Enemy palettes"
 weight: 5
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Raw Audio (*.DGT)
+linkTitle: "Digitised sound"
 weight: 1
 ---
 

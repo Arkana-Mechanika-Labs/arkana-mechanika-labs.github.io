@@ -3,25 +3,44 @@
 {{- $parts := split $data.source_version "+" -}}
 {{- $version := cond (gt (len $parts) 1) (printf "%s + %s %s" (index $parts 0) (index $parts 1) (cond (eq (index $parts 1) "1") "commit" "commits")) $data.source_version -}}
 {{- $mended := add $data.counts.fixed $data.counts.fixed_every_mode -}}
+{{- /* The register can tell the kept rows apart: kept on purpose ("original"), a fix planned ("planned"),
+       or not decided yet ("undecided"). Until the data has that field, every kept row shows as one group. */ -}}
+{{- $split := isset $data.counts "kept_planned" -}}
 <div class="drp-bug-reference" data-bug-catalog>
   {{- $carried := $data.counts.carried_over -}}
   <div class="drp-bug-snapshot">
     <div><strong>{{ $data.counts.reproduced }}</strong><span>original bugs recorded</span></div>
     <div><strong>{{ $data.counts.fixed }}</strong><span>fixed in the Fixed and Restored rules</span></div>
     <div><strong>{{ $data.counts.fixed_every_mode }}</strong><span>fixed in every rule set</span></div>
+    {{- if $split }}
+    <div><strong>{{ $data.counts.kept_original }}</strong><span>kept as the original, on purpose</span></div>
+    {{- else }}
     <div><strong>{{ $data.counts.kept }}</strong><span>kept as the original</span></div>
+    {{- end }}
   </div>
+  {{- if $split }}
+  <div class="drp-bug-snapshot drp-bug-snapshot--three">
+    <div><strong>{{ $data.counts.kept_planned }}</strong><span>fix planned</span></div>
+    <div><strong>{{ $data.counts.kept_undecided }}</strong><span>not decided yet</span></div>
+  </div>
+  {{- end }}
   <div class="drp-bug-snapshot drp-bug-snapshot--three">
     <div><strong>{{ $data.counts.dormant_total }}</strong><span>hidden branches recorded</span></div>
     <div><strong>{{ $data.counts.reported_leads }}</strong><span>reported leads</span></div>
     <div><strong>{{ $version }}</strong><span>source version ({{ $data.source_commit_date }})</span></div>
   </div>
-  <p class="drp-bug-counts-note">Of the {{ $data.counts.reproduced }} bugs in the register, {{ $mended }} are mended and {{ $data.counts.kept }} are kept as the original, either not decided yet or on purpose (the entry says which). The <a href="{{ $repo }}/blob/master/docs/FIXED.md" target="_blank" rel="noopener noreferrer">list of fixes</a> counts what a player notices, so it has {{ $data.counts.fixed_player_changes }} changes for the Fixed rules; one change can mend several rows of the register, and these {{ $data.counts.fixed_player_changes }} cover {{ $data.counts.fixed_gameplay_rows }} of the {{ $data.counts.fixed }} rows fixed in Fixed. The {{ $data.counts.fixed_every_mode }} fixed in every rule set are the bugs that damage a saved game or end the program, and plain drawing glitches: they are mended with the Original rules too, and only the testers' exact mode keeps them.</p>
+  <p class="drp-bug-counts-note">Of the {{ $data.counts.reproduced }} bugs in the register, {{ $mended }} are mended and {{ if $split }}{{ $data.counts.kept_original }} are kept as the original on purpose, {{ $data.counts.kept_planned }} have a fix planned, and {{ $data.counts.kept_undecided }} are not decided yet; until a fix comes, these play as in 1992 in every rule set.{{ else }}{{ $data.counts.kept }} are kept as the original, either not decided yet or on purpose (the entry says which).{{ end }} The <a href="{{ $repo }}/blob/master/docs/FIXED.md" target="_blank" rel="noopener noreferrer">list of fixes</a> counts what a player notices, so it has {{ $data.counts.fixed_player_changes }} changes for the Fixed rules; one change can mend several rows of the register, and these {{ $data.counts.fixed_player_changes }} cover {{ $data.counts.fixed_gameplay_rows }} of the {{ $data.counts.fixed }} rows fixed in Fixed. The {{ $data.counts.fixed_every_mode }} fixed in every rule set are the bugs that damage a saved game or end the program, and plain drawing glitches: they are mended with the Original rules too, and only the testers' exact mode keeps them.</p>
 
   <div class="drp-bug-legend" aria-label="Status legend">
     <div><span class="drp-bug-dot fixed"></span><strong>Fixed</strong><p>Mended in the Fixed rules, the default for new games, and in Restored. The Original rules keep it as in 1992.</p></div>
     <div><span class="drp-bug-dot every"></span><strong>Fixed in every rule set</strong><p>Mended in Original too: it damages a saved game or ends the program, or is a plain drawing glitch.</p></div>
+    {{- if $split }}
+    <div><span class="drp-bug-dot confirmed"></span><strong>Kept as the original</strong><p>Kept on purpose, as in 1992, in every rule set; the entry gives the reason.</p></div>
+    <div><span class="drp-bug-dot planned"></span><strong>Fix planned</strong><p>A fix is decided for a coming version; until then the game plays it as in 1992.</p></div>
+    <div><span class="drp-bug-dot undecided"></span><strong>Not decided yet</strong><p>Checked against the original, but not yet decided whether to mend it.</p></div>
+    {{- else }}
     <div><span class="drp-bug-dot confirmed"></span><strong>Kept as the original</strong><p>Not decided yet, or kept on purpose; the entry gives the reason where the register has one.</p></div>
+    {{- end }}
   </div>
   <div class="drp-bug-legend drp-bug-legend--two" aria-label="Section legend">
     <div><span class="drp-bug-dot dormant"></span><strong>Hidden</strong><p>A branch present in the original that the game never reaches; the restoration keeps it hidden too.</p></div>
@@ -39,6 +58,10 @@
       <button type="button" data-status-filter="fixed" aria-pressed="false">Fixed</button>
       <button type="button" data-status-filter="every" aria-pressed="false">Fixed in every rule set</button>
       <button type="button" data-status-filter="kept" aria-pressed="false">Kept as the original</button>
+      {{- if $split }}
+      <button type="button" data-status-filter="planned" aria-pressed="false">Fix planned</button>
+      <button type="button" data-status-filter="undecided" aria-pressed="false">Not decided yet</button>
+      {{- end }}
     </div>
     <p><span data-bug-visible>{{ add (add (add $data.counts.reproduced $data.counts.dormant_curated) $data.counts.reported_leads) $data.counts.earlier_findings }}</span> entries shown</p>
   </div>
@@ -54,13 +77,14 @@
   <section class="drp-bug-tier" id="reproduced-original-bugs" data-bug-section>
     <div class="drp-bug-tier-heading">
       <span class="drp-bug-tier-number">01</span>
-      <div><h2>Original bugs and what 1.2 does with them</h2><p>Each of these is a defect of the original program, recorded in the register and checked against it. With the <strong>Original</strong> rules the game still plays every one of them as in 1992, so the original stays playable exactly. <strong>Fixed</strong>, the default for new games since 1.2, mends the ones marked fixed; <strong>Restored</strong> is Fixed plus the restorations. The work is in progress: most of the bugs kept are not decided yet, and more will be mended in later versions, one set at a time, each researched, decided and tested. <a href="{{ $repo }}/blob/master/docs/ORIGINAL-VS-FIXED.md" target="_blank" rel="noopener noreferrer">Original, Fixed and Restored</a> says what each is for.</p></div>
+      <div><h2>Original bugs and what the rule sets do with them</h2><p>Each of these is a defect of the original program, recorded in the register and checked against it. With the <strong>Original</strong> rules the game still plays every one of them as in 1992, so the original stays playable exactly. <strong>Fixed</strong>, the default for new games since 1.2, mends the ones marked fixed; <strong>Restored</strong> is Fixed plus the restorations. The work is in progress: most of the bugs kept are not decided yet, and more will be mended in later versions, one set at a time, each researched, decided and tested. <a href="{{ $repo }}/blob/master/docs/ORIGINAL-VS-FIXED.md" target="_blank" rel="noopener noreferrer">Original, Fixed and Restored</a> says what each is for.</p></div>
     </div>
     <div class="drp-bug-list">
       {{- range $data.reproduced }}
       {{- $search := printf "%s %s %s %s %s" .id .title .area .original .summary | plainify | lower -}}
       {{- $status := .status -}}
-      {{- $label := cond (eq $status "fixed") "Fixed" (cond (eq $status "every") "Fixed in every rule set" "Kept as the original") -}}
+      {{- if and $split (eq $status "kept") (in (slice "planned" "undecided") .kept) }}{{ $status = .kept }}{{ end -}}
+      {{- $label := cond (eq $status "fixed") "Fixed" (cond (eq $status "every") "Fixed in every rule set" (cond (eq $status "planned") "Fix planned" (cond (eq $status "undecided") "Not decided yet" "Kept as the original"))) -}}
       {{- $search = printf "%s %s" $search (lower $label) -}}
       <details class="drp-bug-entry drp-bug-entry--{{ $status }}" id="{{ .id }}" data-bug-entry data-status="{{ $status }}" data-search="{{ $search }}">
         <summary>
@@ -71,9 +95,11 @@
         <div class="drp-bug-entry-body">
           <dl>
             <div><dt>Status</dt><dd>
-              {{- if eq .status "fixed" }}Fixed in the Fixed and Restored rules, from 1.2. The Original rules keep it as in 1992.{{ with .status_note }} {{ . }}{{ end }}
+              {{- if eq .status "fixed" }}Fixed in the Fixed and Restored rules. The Original rules keep it as in 1992.{{ with .status_note }} {{ . }}{{ end }}
               {{- else if eq .status "every" }}Fixed in every rule set, Original included. Only the testers' exact mode keeps it.
-              {{- else }}Kept as the original{{ with .status_note }}: {{ strings.TrimSuffix "." . }}{{ else }}; not decided yet{{ end }}.{{ end -}}
+              {{- else if eq $status "planned" }}{{ with .status_note }}{{ . }}{{ else }}Fix planned{{ with .planned_for }} for {{ . }}{{ end }}.{{ end }} Until then it plays as in 1992 in every rule set.
+              {{- else if eq $status "undecided" }}{{ with .status_note }}{{ . }}{{ else }}Not decided yet.{{ end }} Until then it plays as in 1992 in every rule set.
+              {{- else }}Kept as the original{{ with .status_note }}: {{ strings.TrimSuffix "." . }}{{ else }}{{ if not $split }}; not decided yet{{ end }}{{ end }}.{{ end -}}
             </dd></div>
             {{- with .fixed_entry }}<div><dt>In the list of fixes</dt><dd><a href="{{ .href }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a> (under “{{ .section }}”)</dd></div>{{ end }}
             <div><dt>In the original</dt><dd><code>{{ .original }}</code></dd></div>

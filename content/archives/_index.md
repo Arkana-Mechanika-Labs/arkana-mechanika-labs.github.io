@@ -14,7 +14,7 @@ The restoration's earlier development, up to the 0.9.0 release, kept for the rec
 
 ## Earlier presentations
 
-The two presentations made during the development, before the first release. The [0.9.0 release video](/#release-video) is on the home page.
+The two presentations made during the development, before the first release. The [0.9.0 release video](/news/0.9.0-released/) is with its news post.
 
 <div class="drp-video-grid">
   <figure class="drp-video">

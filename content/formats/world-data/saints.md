@@ -1,5 +1,6 @@
 ---
 title: Saints (DARKLAND.SNT)
+linkTitle: "Saints"
 weight: 5
 ---
 

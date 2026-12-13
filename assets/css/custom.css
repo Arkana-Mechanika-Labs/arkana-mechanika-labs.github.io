@@ -1717,3 +1717,8 @@ html:not(.dark) .drp-reported-entry header code {
   .drp-story-grid, .drp-featured-grid { grid-template-columns: 1fr; }
   .drp-hero-box-art { right: 0; }
 }
+/* Bugs & Oddities: kept rows split into a planned fix and not decided yet (when the register gives the split) */
+.drp-bug-dot.planned { background: #c98bb0; }
+.drp-bug-dot.undecided { background: #9a8f80; }
+.drp-bug-entry--planned { border-left: 3px solid #c98bb0; }
+.drp-bug-entry--undecided { border-left: 3px solid #9a8f80; }

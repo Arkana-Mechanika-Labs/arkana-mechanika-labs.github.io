@@ -1,5 +1,6 @@
 ---
 title: CACHE.TMP — Inn Storage Cache
+linkTitle: "Inn cache"
 weight: 1
 ---
 

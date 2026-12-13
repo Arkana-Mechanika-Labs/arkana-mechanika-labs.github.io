@@ -1,5 +1,6 @@
 ---
 title: Alchemy (DARKLAND.ALC)
+linkTitle: "Alchemy"
 weight: 4
 ---
 

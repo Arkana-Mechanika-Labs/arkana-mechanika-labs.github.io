@@ -1,9 +1,10 @@
 ---
 title: Common Structures
-weight: 6
+linkTitle: "Common structures"
+weight: 7
 ---
 
-Shared data structures used across multiple Darklands file formats. All offsets and field names are sourced from the canonical KB specifications (`structures.xml`, `dksaveXX.sav.xml`).
+Shared data structures used across multiple Darklands file formats. Offsets and field names come from the community format specifications (`structures.xml`, `dksaveXX.sav.xml`), completed where noted with what the restoration's code reads.
 
 At the moment, the shared/common material is split across existing pages instead of a separate "Common" section:
 

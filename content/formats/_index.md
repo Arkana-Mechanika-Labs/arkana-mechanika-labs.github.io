@@ -1,24 +1,93 @@
 ---
 title: File Formats
 weight: 1
+toc: false
+width: wide
+cascade:
+  type: docs
+  toc: false
+  width: wide
 ---
 
-On-disk format documentation for selected Darklands data files, produced by cross-referencing community research with reverse-engineered code from `DARKLAND.EXE`.
+How the files of Darklands are laid out, byte by byte: the world data, the pictures and sounds, the saves and the program itself. These pages are for modders, tool makers and anyone curious about how a 1992 game is put together.
 
-The primary source for community-documented formats is [Wendigo's Darklands repository](https://github.com/vvendigo/Darklands) ([wendigo.online-siesta.com/darklands](https://wendigo.online-siesta.com/darklands/)), which preserves the XML format specifications originally assembled by Merle, Quadko (Joel McIntyre), and others. For general Darklands reference — game mechanics, items, locations, and lore — [darklands.net](http://www.darklands.net) by Matt Wirkkala remains the authoritative community resource.
+They draw on two kinds of work. The first is the community's: above all the format notes kept on [Wendigo's Darklands repository](https://github.com/vvendigo/Darklands) ([wendigo.online-siesta.com/darklands](https://wendigo.online-siesta.com/darklands/)), first assembled by Merle, Quadko (Joel McIntyre) and others. The second is the study of the original program, `DARKLAND.EXE`, which shows exactly how the game reads each file. Each page cites its sources. For the game itself, its rules, items, places and lore, [darklands.net](http://www.darklands.net) by Matt Wirkkala remains the community's reference.
 
-All formats documented here are based on the original game files and are public knowledge. Sources are cited per page.
+<div class="dlfm-legend"><span class="dlfm-key"><span class="drp-status high">Documented</span> every field is known</span> <span class="dlfm-key"><span class="drp-status partial">Partial</span> a few bytes still unnamed</span> <span class="dlfm-key"><span class="drp-status ref">Reference</span> notes on a program</span></div>
 
-## Original Behavior Reference
+<div class="dlfm-groups">
+<section class="dlfm-group">
+  <h3>World data</h3>
+  <p>Cities, places, items, enemies, saints and formulae: the game's world as it ships on disk.</p>
+  <ul>
+    <li><a href="world-data/cities/">Cities</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="world-data/locations/">Locations</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="world-data/city-descriptions/">City descriptions</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="world-data/items/">Items</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="world-data/enemies/">Enemies</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="world-data/saints/">Saints</a><span class="drp-status high">Documented</span></li>
+    <li><a href="world-data/alchemy/">Alchemy</a><span class="drp-status high">Documented</span></li>
+    <li><a href="world-data/cfile-dat/">Battle loot work file</a><span class="drp-status high">Documented</span></li>
+  </ul>
+</section>
+<section class="dlfm-group">
+  <h3>Pictures and fonts</h3>
+  <p>Screens, sprites, palettes, the message boxes and the game's own fonts.</p>
+  <ul>
+    <li><a href="graphics/pic-files/">PIC images</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="graphics/imc-files/">IMC sprites</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="graphics/commonsp-img/">Common sprites</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="graphics/enemy-palettes/">Enemy palettes</a><span class="drp-status high">Documented</span></li>
+    <li><a href="graphics/font-sets/">Font sets</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="graphics/msg-files/">Message files</a><span class="drp-status partial">Partial</span></li>
+  </ul>
+</section>
+<section class="dlfm-group">
+  <h3>Animations and sound</h3>
+  <p>The opening animations, the startup banner and the digitised sounds.</p>
+  <ul>
+    <li><a href="presentation/pan-files/">PAN animations</a><span class="drp-status high">Documented</span></li>
+    <li><a href="presentation/banner-dat/">Startup banner</a><span class="drp-status high">Documented</span></li>
+    <li><a href="audio/dgt-files/">Digitised sound</a><span class="drp-status partial">Partial</span></li>
+  </ul>
+</section>
+<section class="dlfm-group">
+  <h3>Saves and the party</h3>
+  <p>What a save holds, the character record, and the work files the game writes as you play.</p>
+  <ul>
+    <li><a href="save-file/">Save file</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="structs/character/">Character record</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="temporary/cache-tmp/">Inn cache</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="temporary/locs-tmp/">Location cache</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="temporary/charactr-tmp/">Character cache</a><span class="drp-status partial">Partial</span></li>
+  </ul>
+</section>
+<section class="dlfm-group">
+  <h3>The map and the archives</h3>
+  <p>The wilderness map of the Empire, and the catalogue archives most files are packed in.</p>
+  <ul>
+    <li><a href="wilderness-map/">Wilderness map</a><span class="drp-status partial">Partial</span></li>
+    <li><a href="catalog-files/">Catalogue archives</a><span class="drp-status high">Documented</span></li>
+  </ul>
+</section>
+<section class="dlfm-group">
+  <h3>The programs</h3>
+  <p>The main program and the small helper programs that came with it.</p>
+  <ul>
+    <li><a href="main-executable/">DARKLAND.EXE</a><span class="drp-status ref">Reference</span></li>
+    <li><a href="auxiliary-executables/">Helper programs</a><span class="drp-status ref">Reference</span></li>
+  </ul>
+</section>
+</div>
 
 <a class="drp-bug-index-card" href="original-bugs-and-oddities/">
-  <span class="drp-bug-index-kicker">Synchronized restoration catalogue</span>
+  <span class="drp-bug-index-kicker">The original game's behaviour</span>
   <strong>Original Bugs &amp; Oddities</strong>
-  <p>Browse byte-confirmed defects and anomalies, dormant original branches, and versioned research leads—with evidence tiers kept clearly separate.</p>
-  <span class="drp-bug-index-action">Open the complete reference →</span>
+  <p>Every known bug and oddity of the 1992 game: what it does, where it comes from, and how sure we are of it.</p>
+  <span class="drp-bug-index-action">Open the catalogue →</span>
 </a>
 
-## On-Disk Formats
+## All formats at a glance
 
 <table class="drp-format-index">
 <thead>
@@ -197,13 +266,13 @@ All formats documented here are based on the original game files and are public 
   <td><span class="drp-status high">Documented</span></td>
 </tr>
 <tr>
-  <td><a href="world-data/cfile-dat/">Starter Bundle</a></td>
+  <td><a href="world-data/cfile-dat/">Battle Loot Work File</a></td>
   <td><code>CFILE.DAT</code></td>
   <td><code>DARKLAND\</code></td>
   <td>LE-16</td>
   <td>None</td>
-  <td>24 B (4 × 6)</td>
-  <td><span class="drp-status partial">Partial</span></td>
+  <td>Variable (n × 6)</td>
+  <td><span class="drp-status high">Documented</span></td>
 </tr>
 
 <tr class="drp-cat-sep"><td colspan="7">Save &amp; Runtime</td></tr>
@@ -288,6 +357,6 @@ All formats documented here are based on the original game files and are public 
 </table>
 
 <p style="font-size:0.8rem;color:var(--drp-muted);margin-top:0.25rem;line-height:1.65;">
-† <code>DARKLAND.CTY</code>: <code>city_contents</code> word is big-endian; all other fields are little-endian.<br>
+† <code>DARKLAND.CTY</code>: every field is little-endian, but the <code>city_contents</code> bit table is written with its two bytes swapped.<br>
 ‡ <code>DARKLAND.MAP</code>: dimension words at 0x00–0x03 are big-endian; row offsets and tile data are little-endian.
 </p>

@@ -1,9 +1,10 @@
 ---
 title: IMC Files (*.IMC)
+linkTitle: "IMC sprites"
 weight: 2
 ---
 
-Combat animation sprite files. Each IMC contains all animation frames for one character body type and animation type. IMC files are accessed through the [catalog system](../catalog-files) (e.g. `A00C.CAT` contains alchemist IMC files).
+Combat animation sprite files. Each IMC contains all animation frames for one character body type and animation type. IMC files are accessed through the [catalog system](/formats/catalog-files/) (e.g. `A00C.CAT` contains alchemist IMC files).
 
 {{< format-meta
   ext="<code>*.IMC</code>"

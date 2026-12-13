@@ -1,5 +1,6 @@
 ---
 title: BANNER.DAT
+linkTitle: "Startup banner"
 weight: 2
 ---
 

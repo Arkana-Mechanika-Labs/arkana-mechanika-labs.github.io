@@ -1,6 +1,7 @@
 ---
 title: Wilderness Map (DARKLAND.MAP)
-weight: 3
+linkTitle: "Wilderness map"
+weight: 9
 ---
 
 Contains the entire Darklands wilderness map. The map is rendered from tiles stored in two PIC files: `MAPICONS.PIC` and `MAPICON2.PIC`.

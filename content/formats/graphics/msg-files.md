@@ -1,5 +1,6 @@
 ---
 title: Message Files (*.MSG)
+linkTitle: "Message files"
 weight: 4
 ---
 
@@ -90,10 +91,8 @@ Offset 0x01:  card[n]  card_definitions
 | Offset | Size | Field | Description |
 |--------|------|-------|-------------|
 | +0x00 | 1 | `text_offs_y` | Top border of card text |
-| +0x01 | 1 | `text_offs_x` | Left border of card text |
-| +0x02 | 1 | *(unknown)* | Usually zero |
-| +0x03 | 1 | `text_max_x` | Right edge; column width = `text_max_x - text_offs_x` |
-| +0x04 | 1 | *(unknown)* | Usually zero; only a few stock cards differ |
+| +0x01 | 2 | `text_offs_x` | Left border of card text (a little-endian word; the high byte is usually zero) |
+| +0x03 | 2 | `text_max_x` | Right edge (a little-endian word; the high byte is usually zero, only a few stock cards differ); column width = `text_max_x - text_offs_x` |
 | +0x05 | varies | `contents` | Null-terminated text string (see encoding below) |
 
 One `.MSG` payload can contain multiple cards; this structure describes one card within that payload.

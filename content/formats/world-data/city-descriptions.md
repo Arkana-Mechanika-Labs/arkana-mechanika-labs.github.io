@@ -1,5 +1,6 @@
 ---
 title: City Descriptions (DARKLAND.DSC)
+linkTitle: "City descriptions"
 weight: 7
 ---
 

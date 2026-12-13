@@ -67,6 +67,8 @@ width: normal
 
 ### Changes from v3.0 to v4.0 - November 2026
 
+Every claim of version 3.0 that the game does not bear out is listed in [Version 3.0, Checked](../checked/).
+
 Version 4.0 was edited by Arkana Mechanika for the Darklands Restoration Project. The game's rules were checked against the original program, version 483.07, which the restoration has read routine by routine. The new questions are those the players asked most often on the Darklands mailing list, on Steam and on Discord. Every entry of version 3.0 is kept under its old number. Signed notes keep their authors' own words. Where one was wrong, a wrong figure or word was changed in place, and the correction follows the note. [The Classic FAQ, Checked](/classic-faq/) gives the evidence for the main corrections.
 
 **Throughout**

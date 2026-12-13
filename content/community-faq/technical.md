@@ -186,7 +186,7 @@ If an alchemist's brew is called off before it finishes, for example by changing
 
 It is an original bug: after the knight dies in his burning tower, the game sends you back to the tower instead of the map. [4.8](../quests/#48-raubritters) has the details.
 
-The [Bugs & Oddities](/formats/original-bugs-and-oddities/) page lists every original bug the restoration has found, about two hundred in all, each with its place in the program.
+The [Bugs & Oddities](/formats/original-bugs-and-oddities/) page lists every original bug the restoration has found, about three hundred in all, each with its place in the program.
 
 ## 2.3 What files are available for Darklands?
 
@@ -248,7 +248,7 @@ The main menu of version 483.07, after the opening. Screenshot of the Darklands 
 
 The GOG and Steam versions come set up to run in DOSBox. DOSBox itself runs on Windows, Mac and Linux. With a boxed or older copy, install DOSBox yourself, mount the game's folder as drive C and run `DARKLAND`. DOSBox supplies the expanded memory the game needs, and emulates its sound cards.
 
-The Darklands Restoration Project's version runs the game natively on Windows, without DOSBox, using the data files of your own copy; see the [project FAQ](/faq/).
+The Darklands Restoration Project's version runs the game natively on Windows and Linux (a build also meant for the Steam Deck), without DOSBox, using the data files of your own copy; see the [project FAQ](/faq/).
 
 ## 2.11 "Out of memory", "no EMS" or "not enough memory": what now?
 

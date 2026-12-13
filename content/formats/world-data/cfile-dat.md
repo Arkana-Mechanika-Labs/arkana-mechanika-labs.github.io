@@ -1,28 +1,23 @@
 ---
-title: CFILE.DAT — Starter Item Bundle
+title: CFILE.DAT — Battle Loot Work File
+linkTitle: "Battle loot work file"
 weight: 8
 ---
 
-Small static file shipped with the game. Contains exactly four `item` records using the same 6-byte structure found in save files. The file's consumer and exact gameplay purpose are not yet identified.
+A work file the game writes and removes during battles. It holds the items lying on the battlefield: what the fallen dropped and what the chests hold, as a plain list of the same 6-byte `item` records found in save files. It is not a fixed data file, and the game does not need it to start.
 
 {{< format-meta
   ext="<code>CFILE.DAT</code>"
-  location="<code>DARKLAND\</code>"
+  location="<code>DARKLAND\</code> (the game folder)"
   endian="Little-endian (16-bit)"
-  size="24 B fixed — 4 × 6-byte item structs, no header"
-  compression="None"
-  magic="None — no header; first word is item code 0x0073 (Essence o'Grace)"
-  status="partial"
-  source="RE — direct byte inspection + cross-reference with DARKLAND.LST (2026-04-19)"
+  size="Variable — a multiple of 6 bytes (one 6-byte item record each), no header; may be empty or absent"
+  compression="None on disk (packed inside a saved game's battle file)"
+  magic="None — no header"
+  status="high"
+  source="The restoration's code (battle loot and battle-file save/restore), checked against the original game"
 >}}
 
-{{< format-caution >}}
-**Partial.** The 4-item structural decode is confirmed (all type/weight bytes match DARKLAND.LST). The consumer routine and gameplay purpose are unresolved — the exact 24-byte sequence was not found in save files or cache files during the decode pass. It may be a starter inventory template, trade-helper bundle, or tool artifact.
-{{< /format-caution >}}
-
-*Reverse-engineered by direct byte inspection and cross-reference with `darkland.lst` and save-file structures (2026-04-19).*
-
-## Item struct (6 bytes)
+## Item record (6 bytes)
 
 | Offset | Size | Field | Description |
 |--------|------|-------|-------------|
@@ -32,9 +27,19 @@ Small static file shipped with the game. Contains exactly four `item` records us
 | `+0x04` | 1 | `quantity` | Stack count |
 | `+0x05` | 1 | `weight` | Item weight |
 
-This is the same `item` struct used in save files and `CHARACTR.TMP`.
+This is the same `item` struct used in save files and `CHARACTR.TMP`. The file is nothing but these records, one after another.
 
-## Decoded Contents
+## How the game uses it
+
+- **Blocks.** Each loot pile on the field (a fallen fighter's items) and each chest owns a block of consecutive records in the file. The battle keeps, in memory, each pile's byte offset into the file and its record count, and an offset for each of up to twenty chests. A pile with nothing to drop has no block.
+- **Adding.** New blocks are appended at the end of the file (it is opened for appending, so the first append creates it). When a dungeon level is prepared, the chests' contents are moved into the file this way.
+- **Taking.** When the party gathers loot, the chosen blocks are read, merged into the list shown on the loot screen (equal items of the same type and quality add up their counts), and cut out of the file; the rest of the file moves down over the gap, and the offsets kept for later piles and chests move down with it. A pile or chest whose block was taken is marked empty.
+- **Removing.** The file is removed when a new battlefield is set up, so it only ever holds the current battlefield's loot. A revisit of the same battlefield finds its piles and chests still in it.
+- **Saving.** When a game is saved, the battle file beside it (`SAVES\DKSAVEn.BSV`) stores a packed copy of `CFILE.DAT` together with `TERRAIN.FIL`, the other battle work file, if they exist in the game folder; loading the game writes them back or removes them. A game saved before any battle therefore still carries whatever work files an earlier session left in the folder.
+
+## A copy left in a game folder
+
+Because the file outlives the program, a game folder often holds the one the last battle left behind, and its contents differ from one installation to the next. One 24-byte example holds four records:
 
 | Record | Raw bytes | Code | Quality | Qty | Weight | Identified item |
 |--------|-----------|------|---------|-----|--------|-----------------|
@@ -43,22 +48,13 @@ This is the same `item` struct used in save files and `CHARACTR.TMP`.
 | 2 | `66 00 8B 2D 01 02` | `0x0066` | 45 | 1 | 2 | Thunderbolt |
 | 3 | `9B 00 9F 23 01 08` | `0x009B` | 35 | 1 | 8 | S.George GreatSwrd |
 
-Records 0–2 are alchemical potions; record 3 is a relic weapon (St. George's Great Sword). `type` and `weight` values for all four entries match the corresponding definitions in `DARKLAND.LST`.
+`type` and `weight` bytes agree with `DARKLAND.LST` for all four entries. This is simply loot that was not gathered in that battle, not a starting inventory.
 
-## Validation Notes
+## Oddities
 
-- `type` and `weight` bytes agree with `DARKLAND.LST` for all four entries.
-- The exact 24-byte sequence was not found verbatim in save files, `DEFAULT`, or temporary cache files during the decode pass — ruling out a straightforward save-data fragment.
-- The file does not match any known palette, text, map, or image format.
-
-## Open Questions
-
-- Which executable routine opens `CFILE.DAT`?
-- Is this a fixed starter inventory template, a trade helper bundle, or a tool artifact?
-- Is the file ever written at runtime, or is it read-only?
+- A block whose offset points past the end of the file makes the original's cut compute a negative length, and it then writes a 64 KB file.
+- Loot counts are added in a single byte when equal items are merged, so more than 255 of the same item wrap around and the excess is lost.
 
 ## Confidence
 
-High for the 4× item-record structural decode.
-
-Medium for the higher-level purpose — the consumer and gameplay role are unresolved.
+High. The record layout and the file's life cycle (append, take, removal, save and restore) are reimplemented in the restoration's code and checked against the original game.

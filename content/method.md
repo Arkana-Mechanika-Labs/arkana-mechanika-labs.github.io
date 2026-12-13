@@ -4,7 +4,7 @@ description: How the Darklands Restoration Project rebuilds the original game in
 toc: true
 ---
 
-The restoration rebuilds Darklands as a native C# program that plays exactly like the original. Everything starts from the original program, version 483.07, and comes back to it: the rules are rewritten from it and checked against it.
+The restoration rebuilds Darklands as a native C# program that, in its Original rules, plays exactly like the original. Everything starts from the original program, version 483.07, and comes back to it: the rules are rewritten from it and checked against it.
 
 ## The reconstruction process
 
@@ -20,11 +20,11 @@ The restoration rebuilds Darklands as a native C# program that plays exactly lik
 
 ## One core, any host
 
-The game logic — characters, money, the calendar, events, cards, battles, the generators — has no idea how it is shown. The screens draw into the original's 320×200 picture; sound comes from the game's own drivers running in a small emulated PC (AdLib, Sound Blaster, and an MT-32 through mt32emu). A host supplies the window, the input and the sound device. Version 0.9.0 ships an SDL host for Windows for practical reasons; others can be built on the same core.
+The game logic — characters, money, the calendar, events, cards, battles, the generators — has no idea how it is shown. The screens draw into the original's 320×200 picture; sound comes from the game's own drivers running in a small emulated PC (AdLib, Sound Blaster, and an MT-32 through mt32emu). A host supplies the window, the input and the sound device. The releases ship an SDL 3 host for Windows and one for Linux, also meant for the Steam Deck; others can be built on the same core.
 
-## Faithful by default
+## The faithful game is the reference
 
-The original's bugs are part of Darklands, so they are kept. Where a bug can be switched off, the option exists, but the faithful game is the default. Hidden branches the original never reaches are reproduced too, and marked as such.
+The original's bugs are part of Darklands, so the **Original** rules keep them, and they are checked against the original program in every release. Since version 1.2, **Fixed** is the default for new games: it mends the original's bugs, each fix a switch with the original's way beside it. **Restored** adds what the original holds but never lets you reach. Hidden branches the original never reaches are reproduced too, and marked as such.
 
 ## Open records
 

@@ -1,5 +1,6 @@
 ---
 title: Locations (DARKLAND.LOC)
+linkTitle: "Locations"
 weight: 1
 ---
 
@@ -13,11 +14,11 @@ All named locations on the Darklands wilderness map: cities, villages, castles, 
   compression="None"
   magic="None — num_locations word = 0x019E at 0x00"
   status="partial"
-  source="Wendigo — darkland.loc.xml; partially correlated against save file copies"
+  source="Wendigo — darkland.loc.xml; field names from the restoration's travel and card code, checked against save file copies"
 >}}
 
 {{< format-caution >}}
-**Partial.** Several fields in the 58-byte location record are unknown: +0x02 (non-zero for non-cities), +0x08 (1–10 range, possibly site strength), +0x0A (1–5; pagan altars = 0x63), +0x0E (usually 0x62; Raubritter castles use 0x92), +0x14 (ruins/destroyed markers), +0x1C (Nürnberg exception). Runtime fields (`local_rep`, `inn_cache_idx`) are zero in the static file and live in save copies.
+**Partial.** The restoration's code names nearly every field of the 58-byte record from how the game uses it. Still unnamed: +0x02 (non-zero for non-cities) and +0x10, which nothing in the game reads, and the trailing bytes +0x22–+0x25. The game's cards can read and set three local values, a mark and three recorded words per place, but what the game stores in them is not established. Runtime fields (`local_rep`, `inn_cache_idx`) are zero in the static file and live in save copies.
 {{< /format-caution >}}
 
 *Canonical source: `darkland.loc.xml` ([Wendigo's Darklands repo](https://github.com/vvendigo/Darklands))*
@@ -34,21 +35,21 @@ Offset 0x02:  location[414] locations
 | Offset | Size | Field | Description |
 |--------|------|-------|-------------|
 | +0x00 | 2 | `icon` | Map image type (see enum below) |
-| +0x02 | 2 | *(unknown)* | Zero for cities; other locations usually range from `0x08` to `0x0E` |
+| +0x02 | 2 | *(unknown)* | Zero for cities; other locations usually range from `0x08` to `0x0E`; not read by the game |
 | +0x04 | 4 | `coords` | Map coordinates (x word + y word) |
-| +0x08 | 2 | *(unknown)* | Ranges from 1–10; may relate to site state/strength |
-| +0x0a | 2 | *(unknown)* | Usually 1–5; pagan altars use `0x63` |
-| +0x0c | 2 | `menu` | Card/menu displayed on entering the location |
-| +0x0e | 2 | *(unknown)* | Usually `0x62`; castles occupied by Raubritters use `0x92` |
-| +0x10 | 1 | *(constant)* | Always `0xFF` |
-| +0x11 | 1 | `city_size` | City size: 3=small to 8=Köln; non-cities always 1 |
-| +0x12 | 2 | `local_rep` | Local reputation (0 in this file; non-zero in save copies) |
-| +0x14 | 1 | *(unknown)* | Zero for active sites; ruins/destroyed sites use other values such as `0x04`, `0x20`, or `0x24` |
-| +0x15 | 3 | *(constant)* | Always `19 19 19` |
-| +0x18 | 2 | `inn_cache_idx` | Inn item cache index (0xffff in this file; set in save) |
-| +0x1a | 2 | *(constant)* | Usually `0x0000` |
-| +0x1c | 2 | *(unknown)* | Zero for almost all sites; Nürnberg uses `0x00C0` |
-| +0x1e | 8 | *(constant)* | Zero-filled block |
+| +0x08 | 2 | `notice_range` | How far away (in map tiles) a travelling party notices the place; values 1–10 |
+| +0x0a | 2 | `danger` | Added to the weight of random encounters near the place; usually 1–5, pagan altars use `0x63` |
+| +0x0c | 2 | `menu` | Arrival card: the card/menu displayed on entering the location |
+| +0x0e | 2 | `encounter_card` | The place's own encounter card; usually `0x62`, castles occupied by Raubritters use `0x92` |
+| +0x10 | 1 | *(constant)* | Always `0xFF`; not read by the game |
+| +0x11 | 1 | `city_size` | City size: 3=small to 8=Köln; non-cities always 1 (the game counts up to 4 as small, 5–6 as moderate, more as large) |
+| +0x12 | 2 | `local_rep` | Local reputation, −99 to 99 (0 in this file; non-zero in save copies) |
+| +0x14 | 1 | `flags` | Bit flags: `0x04` destroyed (a destroyed place is never chosen as the nearest of its kind), `0x80` set after a city's uprising; zero for active sites, ruins use values such as `0x04`, `0x20`, or `0x24` |
+| +0x15 | 3 | `local_values[3]` | Three signed values the cards can read and set; `19 19 19` (25 each) in this file; meaning unknown |
+| +0x18 | 2 | `inn_cache_idx` | Inn item cache index (0xffff in this file = nothing stored; set in save) |
+| +0x1a | 2 | `mark` | A mark the cards can test; `0x0000` in this file; meaning unknown |
+| +0x1c | 6 | `recorded[3]` | Three words the cards can record and read back; zero for almost all sites, Nürnberg's first word is `0x00C0`; meaning unknown |
+| +0x22 | 4 | *(constant)* | Zero-filled block; not read |
 | +0x26 | 20 | `name` | Location name string |
 
 ## location_icon enum
@@ -83,14 +84,15 @@ Any unlisted icon values display as the standard castle-style image.
 
 ## Validation Notes
 
-- Raw `DARKLAND.LOC` bytes confirm the shifted tail-half layout used by the current KB parser
-- `0x15..0x17` is the constant byte sequence `19 19 19`
+- Raw `DARKLAND.LOC` bytes confirm the shifted tail-half layout used by the restoration's parser
+- `0x15..0x17` is `local_values`, `19 19 19` in every record of the file
 - `0x18..0x19` is `inn_cache_idx`
-- `0x1a..0x1b` is a constant zero word
-- `0x1c..0x1d` is an unknown word
-- `0x1e..0x25` is an 8-byte zero block
+- `0x1a..0x1b` is `mark`, zero in the file
+- `0x1c..0x21` is `recorded`, three words
+- `0x22..0x25` is a 4-byte zero block
 - `0x26..0x39` is the name string
+- record 373 (icon 5) lies at map row 931, one row below the map's last row; the party cannot step onto it, in the original as in the restoration
 
 ## Confidence
 
-Medium-high. Confirmed by `darkland.loc.xml`; partially correlated against save file copies.
+High for the named fields: the restoration's code uses them as the game does and round-trips the records through saved games. The meaning of `local_values`, `mark` and `recorded` is open.

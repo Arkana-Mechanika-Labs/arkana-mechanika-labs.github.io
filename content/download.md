@@ -1,27 +1,75 @@
 ---
 title: Download
-description: Download the Darklands Restoration Project for Windows, or for Linux and the Steam Deck (experimental). Requires your own copy of Darklands.
-toc: true
-width: normal
+description: Download the Darklands Restoration Project for Windows or Linux, also meant for the Steam Deck. Requires your own copy of Darklands.
+toc: false
+type: dlpage
 ---
 
-<div class="drp-hero-buttons">
-  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-win-x64.zip" class="drp-btn drp-btn-primary">Download 1.2.0 for Windows (45 MB)</a>
-  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-linux-x64.tar.gz" class="drp-btn drp-btn-outline">Linux and Steam Deck, experimental (45 MB)</a>
-  <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases" class="drp-btn drp-btn-outline" target="_blank" rel="noopener noreferrer">All releases ↗</a>
+<div class="dld-top">
+  <div class="dld-intro">
+    <div class="dl-kicker">Version 1.2.0 · December 9, 2026</div>
+    <p class="dlp-lead">Darklands as a native program for today's machines. Choose the rules you play, Original, Fixed or Restored, and switch a game you are already playing.</p>
+    <p class="dld-links"><a href="/news/1.2.0-released/">What's new in 1.2</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
+  </div>
+  <div class="dld-builds">
+    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-win-x64.zip">
+      <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
+      <span class="dld-os">Windows</span>
+      <span class="dld-file">DarklandsRP-1.2.0-win-x64.zip · 45 MB</span>
+      <span class="dld-get">Download for Windows</span>
+    </a>
+    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-linux-x64.tar.gz">
+      <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="3"/><rect x="7.5" y="9" width="9" height="6" rx=".8"/><path d="M4.5 12h1.5M5.25 11.25v1.5"/><circle cx="19" cy="11" r=".6"/><circle cx="19" cy="13.5" r=".6"/></svg>
+      <span class="dld-os">Linux and Steam Deck</span>
+      <span class="dld-file">DarklandsRP-1.2.0-linux-x64.tar.gz · 45 MB</span>
+      <span class="dld-get">Download for Linux</span>
+    </a>
+  </div>
 </div>
 
-**New in 1.2:** choose the rules you play (Original, Fixed or Restored), and switch a game you are already playing. [What's new](/news/1.2.0-released/).
+<div class="dld-need">
+  <img class="dld-need-art" src="/images/download/jean-mielot.jpg" alt="Jean Miélot, a 15th-century scribe, copying a book at his desk" title="Jean Miélot at his desk, Brussels, 15th century. Public domain, via Wikimedia Commons." loading="lazy">
+  <div class="dld-need-text">
+    <strong>You need your own copy of Darklands</strong>
+    <span>Version 483.07, for example the GOG or Steam release. Nothing from the game is included: the program reads your installation, and finds a GOG or Steam copy by itself.</span>
+  </div>
+  <div class="dld-stores">
+    <a class="dl-btn dl-btn-ghost" href="https://www.gog.com/en/game/darklands" target="_blank" rel="noopener noreferrer">GOG ↗</a>
+    <a class="dl-btn dl-btn-ghost" href="https://store.steampowered.com/app/327930/Darklands/" target="_blank" rel="noopener noreferrer">Steam ↗</a>
+  </div>
+</div>
 
-**You need your own copy of Darklands** (version 483.07, for example the GOG or Steam release). Nothing from the game is included: the program reads your installation.
+<h2 id="getting-started">Getting started</h2>
 
-## Getting started
+<div class="dld-steps">
+  <div class="dld-step">
+    <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg>
+    <h3>Unpack</h3>
+    <p>Unpack the zip into a folder of its own, or over your 1.1.x or 1.0 folder. No .NET installation is needed.</p>
+  </div>
+  <div class="dld-step">
+    <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+    <h3>Start the launcher</h3>
+    <p>Start <code>DarklandsRP Launcher.exe</code>. It finds your Darklands by itself (GOG, Steam, or a folder next to it). Check the game folder and the settings: display, picture filter with a preview, sound and packs.</p>
+  </div>
+  <div class="dld-step">
+    <span class="dld-num">3</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>
+    <h3>Play</h3>
+    <p>Press Play. It starts like the original: the banner, the opening, then the start screen. Later, <code>DarklandsRP.exe</code> starts the game directly.</p>
+  </div>
+</div>
 
-1. Download `DarklandsRP-1.2.0-win-x64.zip` and unpack it into a folder of its own, or over your 1.1.x or 1.0 folder. It holds `DarklandsRP.exe`, `DarklandsRP Launcher.exe`, `SDL3.dll`, `libmt32emu.dll`, an `MT32_ROMS` folder for your MT-32 ROM files, a `SOUNDFONT` folder for a SoundFont of your own, `mods` and `packs` folders (with the HD fonts pack, and room for language and sound packs), the licence, the third-party notices, the guides and the release notes.
-2. Start `DarklandsRP Launcher.exe`. The launcher finds your Darklands by itself (GOG, Steam, or a folder next to it); check the game folder and the settings (display, picture filter with a preview, sound, packs), then press Play. They are kept in `darklands.settings.json`. Later, `DarklandsRP.exe` starts the game directly; the launcher is there whenever you want to change something.
-3. Play. It starts like the original: the banner, the opening, then the start screen.
+<figure class="dld-shot">
+  <div class="dl-frame"><img src="/images/1.0.0-rc2/launcher.jpg" alt="The launcher, with the game folder, the display and sound settings and the Play button" loading="lazy"></div>
+  <figcaption>The launcher. Its settings are kept in <code>darklands.settings.json</code>.</figcaption>
+</figure>
 
-No .NET installation is needed.
+<details class="dld-older">
+<summary>What is in the zip</summary>
+
+`DarklandsRP.exe`, `DarklandsRP Launcher.exe`, `SDL3.dll`, `libmt32emu.dll`, an `MT32_ROMS` folder for your MT-32 ROM files, a `SOUNDFONT` folder for a SoundFont of your own, `mods` and `packs` folders (with the HD fonts pack, and room for language and sound packs), the licence, the third-party notices, the guides and the release notes.
+
+</details>
 
 ## Language packs
 
@@ -33,29 +81,58 @@ Language packs are made by players. Download one and put its folder in the game'
 
 Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ), and we will add it here.
 
-## Translating: the Darklands Workshop (beta)
+<div class="dld-workshop">
+  <div>
+    <div class="dl-kicker">Translating</div>
+    <h3 id="translating-the-darklands-workshop-beta">The Darklands Workshop (beta)</h3>
 
 The **Darklands Workshop** is the translators' editor. Use [Workshop 1.2.0-beta.3](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0), in the same release as the game 1.2.0 above: it needs that game, and has the Cards page. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
 
 To play in another language, put a language pack in `packs/languages` and choose it on the launcher's Advanced tab.
 
-### Linux and the Steam Deck (experimental)
+  </div>
+  <a class="dld-workshop-art dl-frame" href="/workshop/"><img src="/images/1.2.0/workshop-editor-card-text.png" alt="A card text in the Workshop, with the game's preview" loading="lazy"></a>
+</div>
 
-`DarklandsRP-1.2.0-linux-x64.tar.gz` runs on Linux x64 and on the Steam Deck, in desktop mode or added to Steam as a non-Steam game. Unpack it with `tar` so that `DarklandsRP` stays executable, then start `./DarklandsRP-Launcher` for the settings or `./DarklandsRP` for the game. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. This build has been tested by the automated builds only; if something does not work, please report it with your distribution and what you saw.
+## Linux and the Steam Deck {#linux-and-the-steam-deck-experimental}
 
-## Music and sound
+<figure class="dld-tux"><img src="/images/download/tux.png" alt="Tux, the Linux penguin" loading="lazy"><figcaption>Tux by Larry Ewing, made with The GIMP.</figcaption></figure>
+
+`DarklandsRP-1.2.0-linux-x64.tar.gz` runs on Linux x64 and on the Steam Deck, in desktop mode or added to Steam as a non-Steam game. Unpack it with `tar` so that `DarklandsRP` stays executable, then start `./DarklandsRP-Launcher` for the settings or `./DarklandsRP` for the game. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. It has been tested on desktop Linux; on a real Steam Deck it has had little testing so far, so if something does not work, please report it with your distribution or device and what you saw.
+
+## Good to know
+
+<div class="dld-facts">
+<div class="dld-fact">
+
+<svg class="dld-icon dld-fact-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
+
+### Music and sound
 
 The game's own sound drivers play, as on a 1992 PC: by default the card set up in your copy (usually a Roland MT-32 for music with a Sound Blaster for speech). For the MT-32, put your MT-32 or CM-32L ROM files in the `MT32_ROMS` folder. Without them the Sound Blaster Pro's FM music plays instead.
 
-## Saved games
+</div>
+<div class="dld-fact">
+
+<svg class="dld-icon dld-fact-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>
+
+### Saved games
 
 Saves go to the game's own `SAVES` folder, shared with the original game both ways. If that folder can't be written (a game installed under Program Files), they go to `%APPDATA%\DarklandsRestoration\SAVES`.
 
-## Settings and keys
+</div>
+<div class="dld-fact dld-fact-wide">
+
+<svg class="dld-icon dld-fact-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><path d="M6 10h1M9.5 10h1M13 10h1M16.5 10h1M6 14h12"/></svg>
+
+### Settings and keys
 
 `darklands.settings.json` is commented and shows every default: the game folder, the saves folder, the window size (`"scale": 2`, any `"resolution"`, or `"fullscreen": true`), the picture filter (Sharp, Even, Soft, Soft CRT, HQ, CRT, CRT+), the sound card, the MT-32 ROM folder, and skipping the banner or the opening.
 
 The keys and the mouse are the original's (Alt-S save, Alt-L load, Alt-P pause, F1–F5 character sheets, the menu bar on the right button or F10...). A few are new: **F12** saves a screenshot, **F11** opens a developer console, **Ctrl+F11** cycles the picture filters, and the mouse wheel moves the highlight in menus and lists (in a card's menu, ↑, ↓, the wheel and the number keys work wherever the pointer is).
+
+</div>
+</div>
 
 ## Release notes
 
@@ -66,6 +143,9 @@ The full notes of each release are on [GitHub](https://github.com/Arkana-Mechani
 Version 1.2 lets you choose the rules you play. **Fixed**, the new default for new games, is the 1992 game with its gameplay bugs mended, so that potions, saints, chances and rewards do what the game's own texts and the manual say. **Original** keeps the 1992 rules. **Restored** adds four things the 1992 game holds but never lets you reach ([the Restored page](/restored/)). The rules are kept in each saved game, and the new settings screen (**Alt+T**) switches a game you are already playing, keeping a copy of the save first; a game saved before 1.2 loads with the Original rules. The Comfort interface gains more keys and fixes, many from senner007's reports and pull requests; Chinese, Japanese and Korean packs get pixel fonts on a grid; and Workshop 1.2.0-beta.3, in the same release, has the Cards page. All 1,057 recorded battles and sessions agree with the original. Your saved games and settings carry over. [What's new](/news/1.2.0-released/).
 
 SHA-256 of the Windows zip: `5a98d1c930b371de66ab496f7dfdce79077e5891a5cbd645ee2072e99d4b33ed`; of the Linux archive: `11fc716f171e7fd3c561ab62a736db7b6ff867548fdbd6e52486f21df819ce7c`
+
+<details class="dld-older">
+<summary>The 1.1 releases <span>1.1.0 to 1.1.5</span></summary>
 
 ### 1.1.5 — November 26, 2026
 
@@ -102,6 +182,11 @@ SHA-256 of the Windows zip: `367d1ffa91c5578b9aa1a4e09c5561e56e3879ac89070c19894
 Darklands Restoration 1.1 makes Darklands translatable: language packs for the card texts, the screens, the names and the battle messages, in Latin, Greek and Cyrillic letters and in Chinese, Japanese and Korean, with pixel or TrueType fonts. HD fonts for English, and the Interface switch: Comfort (the default) walks on over the map with a double tap or Shift and a direction and has a clearer saved-games list; Classic keeps the 1992 map and saved-games screens. The character sheet's skill values now line up. The Darklands Workshop beta, the translators' editor, is a download of its own. The game's rules are those of 1.0: all 1,040 recorded battles and sessions agree with the original. Your saved games and settings carry over.
 
 SHA-256 of the Windows zip: `e6cebb49ed897c03665e3e4de1398682b6d03c3198748e29252b65d2335c6d8e`; of the Linux archive: `8c5197767e32b59d1fee60164b7f2d5d6c3edf4265422191a05d36ba1aaaac7c`
+
+</details>
+
+<details class="dld-older">
+<summary>The 1.0 releases and release candidates <span>1.0.0-rc1 to 1.0.0</span></summary>
 
 ### 1.0.0 — November 18, 2026
 
@@ -145,6 +230,11 @@ The first release candidate of 1.0. It is meant for playing and for checking: if
 
 SHA-256 of the Windows zip: `248700b2e4eb8276262a3fddd64826520b8ed4af5a44c6e1c8a175598f0fbe69`; of the Linux archive: `e46a1005c5e3966f7610c93f07146ce4c8f90a8ce4859108308aedfedbd517f2`
 
+</details>
+
+<details class="dld-older">
+<summary>The 0.9 test releases <span>0.9.0 to 0.9.6</span></summary>
+
 ### 0.9.6 — November 2, 2026
 
 A new release, with four additions around the game: an experimental Linux and Steam Deck build, sound packs (your own OGG or WAV music and effects, chosen in the launcher), data mods with a card registry, and a command layer for scripts. It also brings the game closer to the original again: drawing as the 1992 game draws it (the cleaner drawing of 0.9.5 is a setting, `display.cleanDrawing`), battle colours and the party panel, keys typed during the hourglass, hot-key boxes and menus, and a handful of rare cards and rules. Your saved games carry over.
@@ -183,6 +273,8 @@ The first release.
 - Every rule rewritten from the original program and checked against it; the known differences and the original bugs kept on purpose are listed in the repository's `docs/faithfulness`.
 
 SHA-256 of the zip: `5455c82c80939a7b74487fbd34041b10793c044470adc1c8d43acedd34b66e46`
+
+</details>
 
 ## Source code
 

@@ -8,7 +8,7 @@ width: normal
 
 ### Is it playable?
 
-Yes. Version 1.0 plays the whole game: character creation, cities, inns and shops, guilds, banks and churches, the world map and its encounters, real-time battles, camping, saints and alchemy, saving and loading. [Download it here](/download/). If you find something that plays differently from the original, please [report it](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/issues).
+Yes. Since version 1.0 it plays the whole game: character creation, cities, inns and shops, guilds, banks and churches, the world map and its encounters, real-time battles, camping, saints and alchemy, saving and loading. [Download it here](/download/). If you find something that plays differently from the original, please [report it](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/issues).
 
 ### Do I need the original game?
 
@@ -16,11 +16,11 @@ Yes, your own copy of Darklands 483.07, for example the GOG or Steam release. No
 
 ### What do I need to run it?
 
-Windows x64. No .NET installation and no DOSBox: unpack the zip and start `DarklandsRP Launcher.exe` (or `DarklandsRP.exe` to go straight to the game). An experimental build for Linux x64 and the Steam Deck is also available on the [download page](/download/); it needs the system's SDL 3.
+Windows x64 or Linux x64. No .NET installation and no DOSBox: on Windows, unpack the zip and start `DarklandsRP Launcher.exe` (or `DarklandsRP.exe` to go straight to the game). The Linux build, also meant for the Steam Deck, is on the [download page](/download/); SDL 3 comes with it.
 
 ### Does it play like the original?
 
-That is the point. Every rule is rewritten from the original program and checked against it, the screens, music and sound are the original's, and even the original's bugs are kept, because they are part of Darklands. What knowingly differs is listed openly, and the oddities are collected in [Bugs & Oddities](/formats/original-bugs-and-oddities/).
+That is the point. The game runs as a native program with every rule checked against the original program, and the screens, music and sound are the original's. You choose the rules: **Original** keeps even the original's bugs, because they are part of Darklands; **Fixed**, the default for new games, mends them, each fix a switch; **Restored** adds what the original holds but never lets you reach. You can switch a game you are already playing (Alt+T). What knowingly differs is listed openly, and the oddities are collected in [Bugs & Oddities](/formats/original-bugs-and-oddities/).
 
 ### Can I use my old saved games?
 
@@ -36,7 +36,7 @@ Yes: `darklands.settings.json`, created next to the program on the first run, se
 
 ### Is the old darklands.net FAQ still right?
 
-Mostly. [The Classic FAQ, Checked](/classic-faq/) goes through it section by section against the original program's rules, and gives the corrections and the exact figures.
+Mostly. [The Darklands FAQ 4.0](/community-faq/) continues it with the corrections and the exact figures, and its chapter [Version 3.0, Checked](/community-faq/checked/) goes through version 3.0 section by section against the original program's rules.
 
 ### Where do I report a bug?
 

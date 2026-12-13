@@ -1,5 +1,6 @@
 ---
 title: PIC Files (*.PIC)
+linkTitle: "PIC images"
 weight: 1
 ---
 

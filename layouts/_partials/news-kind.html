@@ -1,0 +1,6 @@
+{{- /* The kind of a news post, from its tags and title: Video, Release candidate, Release or Announcement. */ -}}
+{{- if in .Params.tags "video" -}}Video
+{{- else if and (in .Params.tags "release") (strings.Contains .Title "-rc") -}}Release candidate
+{{- else if in .Params.tags "release" -}}Release
+{{- else -}}Announcement
+{{- end -}}

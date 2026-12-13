@@ -1,5 +1,6 @@
 ---
 title: LOCS.TMP — Runtime Location Cache
+linkTitle: "Location cache"
 weight: 3
 ---
 

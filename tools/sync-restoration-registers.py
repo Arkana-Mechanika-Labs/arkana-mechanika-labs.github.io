@@ -93,6 +93,11 @@ def title_of(note: str) -> str:
     return first[:1].upper() + first[1:]
 
 
+def without_research_links(text: str) -> str:
+    """A carried-over text's markdown link to a research file of the code repository (not on the site) as plain words."""
+    return re.sub(r'(are )?linked in \[[^\]]*\]\((?!https?:)[^)]*\.md\)', 'are in the project\'s research notes', text)
+
+
 def plain_reason(decision: str) -> str:
     """A decision cell of the register as one plain sentence: the label, the dates and "the user's choice" taken off."""
     text = re.sub(r'^(keep|never|later|covered|fix):\s*(revisit later:\s*)?', '', decision.strip())
@@ -118,6 +123,25 @@ def fixed_entries(path: str):
     return found
 
 
+# Why a bug the game still reproduces in the Fixed rules is kept, read from the register's decision cell:
+#   original   kept on purpose ("never", "keep", or a display setting off unless chosen): the 1992 behaviour stays;
+#   planned    a fix is decided ("later", or a planned switch): planned_for names when, where the plan says it;
+#   undecided  no decision recorded yet.
+UNDECIDED_NOTE = 'Not decided yet: the remaining original bugs are reviewed during 1.3.'
+BATTLE_FIXES = '1.3, with the battle fixes'
+
+
+def kept_reason(row, kind, planned_switch):
+    """The kept/planned_for fields of a kept row (see the comment above)."""
+    if planned_switch or kind == 'later':
+        # The battle fixes (the battle rows marked "later") were moved into 1.3 with the battle seam (plan decision 14,
+        # 2026-12-10); the other "later" rows have no release named yet.
+        return {'kept': 'planned', 'planned_for': BATTLE_FIXES if row['area'] == 'battles' else 'a later version'}
+    if kind in ('never', 'keep', 'covered'):
+        return {'kept': 'original'}
+    return {'kept': 'undecided'}
+
+
 def status_of(row, switches, entries, repo_url):
     """How the 1.2 rules treat one bug of the register: fixed in Fixed and Restored, fixed in every rule set, or kept.
 
@@ -141,9 +165,16 @@ def status_of(row, switches, entries, repo_url):
         note = plain_reason(decision) if kind in ('keep', 'never') else ''
         if kind == 'later':
             note = 'An optional fixed rule is planned for a later version.'
-    if any('planned' == s['kind'] for s in switches if row['id'] in s['register'].split(';')):
-        status, note = 'kept', 'A fix is planned for a later version; Fixed does not have it in 1.2.'
+    planned_switch = any('planned' == s['kind'] for s in switches if row['id'] in s['register'].split(';'))
+    if planned_switch:
+        status, note = 'kept', 'A fix is planned for a later version; Fixed does not have it yet.'
     result = {'status': status}
+    if status == 'kept':
+        result.update(kept_reason(row, kind, planned_switch))
+        if not note and result['kept'] == 'undecided':
+            note = UNDECIDED_NOTE
+        if result.get('planned_for') == BATTLE_FIXES:
+            note = 'A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet.'
     if note:
         result['status_note'] = note
     if status != 'kept':
@@ -237,6 +268,8 @@ def main():
 
     def checked(entry, key):
         entry = {k: v for k, v in entry.items() if k != 'check'}
+        if isinstance(entry.get('summary'), str):
+            entry['summary'] = without_research_links(entry['summary'])
         v = verdicts.get(key)
         if v is None:
             raise SystemExit(f'no verdict for carried-over entry {key!r}')
@@ -278,6 +311,9 @@ def main():
             'fixed': sum(1 for b in reproduced if b['status'] == 'fixed'),
             'fixed_every_mode': sum(1 for b in reproduced if b['status'] == 'every'),
             'kept': sum(1 for b in reproduced if b['status'] == 'kept'),
+            'kept_original': sum(1 for b in reproduced if b.get('kept') == 'original'),
+            'kept_planned': sum(1 for b in reproduced if b.get('kept') == 'planned'),
+            'kept_undecided': sum(1 for b in reproduced if b.get('kept') == 'undecided'),
             'fixed_with_entry': sum(1 for b in reproduced if 'fixed_entry' in b),
             'fixed_player_changes': sum(1 for s in switches if s['kind'] == 'flag' and s['class'] == 'gameplay' and 'fixed' in s['presets']),
             'fixed_gameplay_rows': len({i for s in switches if s['kind'] == 'flag' and s['class'] == 'gameplay'

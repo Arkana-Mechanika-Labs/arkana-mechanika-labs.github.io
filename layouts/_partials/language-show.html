@@ -1,0 +1,24 @@
+{{- /*
+  Language slideshow: the same church card in each language a sample pack ships with.
+  Used on the home page and the Workshop page. Pure CSS: each slide fades in turn (drp.css, "Language slideshow").
+  To add a language: add a 960x600 JPEG in static/images/languages/ and a line below, then update the
+  timing in drp.css ("Language slideshow") for the new number of slides.
+*/ -}}
+{{- $slides := slice
+  (dict "src" "church-fr.jpg" "code" "fr" "en" "French" "lang" "Français" "font" "pixel font")
+  (dict "src" "church-es.jpg" "code" "es" "en" "Spanish" "lang" "Español" "font" "TrueType font")
+  (dict "src" "church-pl.jpg" "code" "pl" "en" "Polish" "lang" "Polski" "font" "pixel font")
+  (dict "src" "church-ru.jpg" "code" "ru" "en" "Russian" "lang" "Русский" "font" "TrueType font")
+  (dict "src" "church-el.jpg" "code" "el" "en" "Greek" "lang" "Ελληνικά" "font" "pixel font")
+  (dict "src" "church-zh.jpg" "code" "zh-Hans" "en" "Chinese" "lang" "简体中文" "font" "pixel font · pack by ycsqwan")
+  (dict "src" "church-ja.jpg" "code" "ja" "en" "Japanese" "lang" "日本語" "font" "font on the game's grid")
+  (dict "src" "church-ko.jpg" "code" "ko" "en" "Korean" "lang" "한국어" "font" "font on the game's grid")
+-}}
+<div class="dll-show dl-frame" role="img" aria-label="The city church card in eight languages: French, Spanish, Polish, Russian, Greek, Japanese and Korean from the sample packs, and Chinese from the pack by ycsqwan">
+  {{- range $i, $s := $slides }}
+  <div class="dll-slide" style="animation-delay: {{ mul $i 4 }}s">
+    <img src="/images/languages/{{ $s.src }}" alt="" loading="lazy" width="960" height="600">
+    <span class="dll-label"><strong>{{ $s.en }}</strong> <span class="dll-native" lang="{{ $s.code }}">{{ $s.lang }}</span> · {{ $s.font }}</span>
+  </div>
+  {{- end }}
+</div>

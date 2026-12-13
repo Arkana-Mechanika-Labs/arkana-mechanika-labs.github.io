@@ -1,5 +1,6 @@
 ---
 title: Items (DARKLAND.LST)
+linkTitle: "Items"
 weight: 3
 ---
 
@@ -114,11 +115,11 @@ Notes:
 
 Notes:
 - `is_unknown_1` is set on a small mixed group including certain hammers, leather armor, pure gold, and several mine-related materials
-- the KB’s best guess is that it may relate to mine chest contents, but that remains speculative
+- the best guess so far is that it may relate to mine chest contents, but that remains speculative
 
 ### flags_5 (rarity/category)
 
-This bitmask remains only partially understood in the KB:
+This bitmask remains only partially understood:
 
 | Bit | Flag |
 |-----|------|

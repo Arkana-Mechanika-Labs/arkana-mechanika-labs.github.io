@@ -1,5 +1,6 @@
 ---
 title: Main Executable (DARKLAND.EXE)
+linkTitle: "DARKLAND.EXE"
 weight: 11
 ---
 
@@ -13,14 +14,14 @@ Historical reference note for the main Darklands executable. Unlike the data-fil
   compression="None (unpacked)"
   magic="<code>4D 5A</code> (MZ) at 0x00"
   status="ref"
-  source="Wendigo — darkland.exe.xml (historical); live RE in RE\\reports\\darkland_exe_notes.md"
+  source="Wendigo — darkland.exe.xml (historical); current findings in the restoration's notes and code"
 >}}
 
 *Canonical source: `darkland.exe.xml` ([Wendigo's Darklands repo](https://github.com/vvendigo/Darklands))*
 
 ## Scope
 
-`DARKLAND.EXE` is the main game executable. The KB treats this note as a **historical cross-reference** rather than a primary source of live RE conclusions.
+`DARKLAND.EXE` is the main game executable. This page is a **historical cross-reference**, not the main source for current reverse-engineering conclusions.
 
 It contains:
 
@@ -33,9 +34,9 @@ It contains:
 
 Because this is compiled executable code rather than a pure data file, most of the content is only meaningful alongside disassembly and runtime tracing. Current executable RE notes should take precedence over this legacy XML-derived reference when they disagree.
 
-## Why The KB Keeps It
+## Why This Page Is Kept
 
-The current KB treats this note mainly as a historical cross-reference. It is still useful because it preserves:
+It is mainly a historical cross-reference, but it is still useful because it preserves:
 
 - several large segmented-pointer tables near `0x17d0b0`
 - string tables for months, occupations, reputations, skills, names, and card variables
@@ -55,7 +56,7 @@ The XML-derived reference still records a few especially useful executable-owned
 
 One of the most useful surviving tables is the executable variable-name list used by message cards.
 
-The KB currently notes that shipped `MSGFILES` makes live use of many city/runtime variables from this table, including:
+The shipped `MSGFILES` make live use of many city/runtime variables from this table, including:
 
 - `ChosenOneName`
 - `PlaceName`
@@ -72,7 +73,7 @@ The KB currently notes that shipped `MSGFILES` makes live use of many city/runti
 - `cathedral`
 - `cityChurch`
 
-The same KB note also calls out variables that are listed in the executable but are not referenced by shipped English or German `MSGFILES` payloads:
+Some variables are listed in the executable but are not referenced by shipped English or German `MSGFILES` payloads:
 
 - `imperialMint`
 - `CityLocation`
@@ -80,7 +81,7 @@ The same KB note also calls out variables that are listed in the executable but 
 - `warehouse`
 - `docks`
 
-That matters for interpreting some `DARKLAND.CTY` landmark slots: the German executable and German city data make `imperialMint` look like a strong candidate for the rare `Munzenplatz` / `Reichsmuenzstaette` slot, even though shipped message cards do not currently exercise that token.
+That matters for interpreting some `DARKLAND.CTY` landmark slots: the program's text-variable code reads `imperialMint` from the rare mint-name slot (`+0x18E`) of the city record (and `cityBarracks` from the gate/tower slot), even though shipped message cards do not exercise the `imperialMint` token.
 
 The German executable also appends additional grammar-sensitive variable tokens not present in the English one:
 
@@ -95,7 +96,7 @@ These are actively used by shipped German `MSGFILES` and support localized gramm
 
 ## Merged-Note Status
 
-The KB explicitly treats the imported file-format note as historical data-format documentation only. For live reverse-engineering conclusions, it now defers to the deeper executable RE material in `RE\reports\darkland_exe_notes.md` and the KB executable-RE notes.
+The imported file-format note is treated as historical data-format documentation only. For current reverse-engineering conclusions, the restoration's own notes on the executable and its reimplementation take precedence.
 
 ## Confidence
 

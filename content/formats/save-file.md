@@ -1,6 +1,7 @@
 ---
 title: Save File (dksave*.sav)
-weight: 2
+linkTitle: "Save file"
+weight: 6
 ---
 
 Each saved game consists of two files:
@@ -19,7 +20,7 @@ Each saved game consists of two files:
 >}}
 
 {{< format-caution >}}
-**Partial.** World state header has several undocumented blocks (notably 0x0C–0x14, 0x3E–0x62, 0x84–0x89). The 48-byte event record is only partially decoded — offsets for quest discriminator, dates, and location indices are established, but the remaining fields are unknown. Character records have gap bytes at the start (+0x00–+0x11) and scattered unknown fields.
+**Partial.** Every field of the world state header and of the 48-byte event record is now placed by the restoration's code, which reads and writes the original's saved games byte for byte; what an event's words mean still depends on the event's kind, and not every kind is fully described here. Character records keep a few unnamed bytes (see [Character Struct](../structs/character)).
 {{< /format-caution >}}
 
 *Canonical source: `dksaveXX.sav.xml` ([Wendigo's Darklands repo](https://github.com/vvendigo/Darklands))*
@@ -30,14 +31,10 @@ Each saved game consists of two files:
 
 | Offset | Size | Field | Description |
 |--------|------|-------|-------------|
-| 0x00 | 12 | `curr_location_name` | Current party location name |
-| 0x0c | 9 | *(unknown)* | Undocumented block between current location and save label |
-| 0x15 | 23 | `save_game_label` | Saved game label |
-| 0x2c | 18 | *(constant)* | Zero-filled block |
-| 0x3e | 55 | *(unknown)* | Large unknown block; a few words vary near dream-related state |
-| 0x63 | 1 | *(constant)* | Always `0x19` |
+| 0x00 | 21 | `curr_location_name` | Current party location name (zero-terminated; a fixed word when the party is in the wilderness) |
+| 0x15 | 79 | `save_game_label` | Saved game label (the comment typed in the save dialog), zero-terminated; the loader reads only the text up to the zero, and the bytes after it carry nothing it uses |
 | 0x64 | 2 | `city_contents_seed` | Seed for pseudo-RNG (saints/formulae/items per location) |
-| 0x66 | 2 | *(constant)* | Always `07 00` |
+| 0x66 | 2 | *(constant)* | Always `07 00`; a version word the loader skips |
 | 0x68 | 8 | `curr_date` | Current date (`date_reversed` struct) |
 | 0x70 | 6 | party money | Cash on hand (`money` struct) |
 | 0x76 | 4 | *(constant)* | Zero-filled block |
@@ -45,17 +42,24 @@ Each saved game consists of two files:
 | 0x7c | 2 | `curr_location` | Current location index (0xffff = wilderness) |
 | 0x7e | 4 | `curr_coords` | Current map coordinates (`coordinates` struct) |
 | 0x82 | 2 | `curr_menu` | Current menu/screen |
-| 0x84 | 6 | *(unknown)* | First word is usually `0`, `1`, or `2` |
+| 0x84 | 2 | `card_text_state` | Text state of the current card; usually `0`, `1`, or `2` |
+| 0x86 | 2 | `remembered_card` | A card remembered by the card scripts to return to later |
+| 0x88 | 2 | `remembered_card_2` | A second remembered card |
 | 0x8a | 2 | `prev_menu` | Previous menu/screen |
-| 0x8c | 2 | `bank_notes` | Bank notes in florins |
-| 0x8e | 4 | *(unknown)* | Undocumented block before philosopher's stone |
+| 0x8c | 6 | `bank_notes` | Bank notes held (`money` struct: florins, groschen, pfennigs) |
 | 0x92 | 2 | `philosopher_stone` | Quality of philosopher's stone |
-| 0x94 | 7 | *(unknown)* | Undocumented block before party order |
-| 0x9b | 5 | `party_order_indices` | Party walking order (5 bytes, 0-based indices) |
-| 0xa0 | 1 | *(unknown)* | Single unknown byte before party leader |
+| 0x94 | 2 | `hirelings` | Number of hirelings counted when one last joined the party |
+| 0x96 | 1 | `difficulty` | Difficulty setting; bit 7 (`0x80`) set when the game was saved during a battle |
+| 0x97 | 2 | `battle_location` | Location of the last battlefield (the one kept in the `.bsv` file) |
+| 0x99 | 2 | `cleared_levels` | Levels of that battlefield already cleared |
+| 0x9b | 6 | `party_order_indices` | Party walking order (6 bytes, 0-based indices) |
 | 0xa1 | 1 | `party_leader_index` | Party leader index (0-based) |
-| 0xa2 | 3 | *(unknown)* | Undocumented block after party leader |
-| 0xa5 | 74 | *(constant)* | Zero-filled tail block before the party roster |
+| 0xa2 | 1 | `music` | Music option (1 = on) |
+| 0xa3 | 1 | `sound` | Sound effects option (1 = on) |
+| 0xa4 | 2 | `map_leave_mode` | How the party last left the world map: 1 after waiting, 3 after travelling, 0 after any other card |
+| 0xa6 | 73 | *(constant)* | Zero-filled tail block before the party roster; the original writes zeros and its loader reads and discards these bytes |
+
+Saves written by the restoration may keep a little data of their own in the last 72 bytes of that block (each part marked by a two-letter tag); the original game ignores them, and when it saves again it writes zeros there.
 
 ### Party Roster (0xef–0x188)
 
@@ -137,25 +141,31 @@ The trailing cache block mirrors `CACHE.TMP`:
 Notes:
 - the offsets are relative to the cache payload area, not absolute file offsets
 - only a subset of the 0x62 offset slots are actually used
-- the KB documents an overflow/corruption hazard if inn storage is reused in unlucky ways
+- the restoration's notes record an overflow/corruption hazard if inn storage is reused in unlucky ways
 
 ## Event Record
 
-The KB still treats the 48-byte event structure as only partially decoded, but these anchors are established:
+Events are the game's memory of things that hold for a while: a quest under way, a city closed to the party, a temporary saintly boost, a fact about a city's politics, a brew in progress. Every field is a 16-bit word. What `type`, `value`, `extra` and the three data words mean depends on the event's `kind`.
 
 | Offset | Size | Field | Description |
 |--------|------|-------|-------------|
-| +0x00 | 2 | *(unknown)* | Quest/effect discriminator; for Raubritter quests this is tied to the quest giver while active |
+| +0x00 | 2 | `type` | Sub-type within the kind: a skill, a member, a fact number ... |
 | +0x02 | 8 | `create_date` | Creation date (`date`) |
-| +0x0a | 8 | *(unknown date)* | Usually identical to `create_date` |
-| +0x12 | 8 | `expire_date` | Expiration / trigger date (`date`) |
-| +0x1a | 2 | *(unknown)* | Often the quest-giver location until reward resolution |
-| +0x1c | 2 | *(unknown)* | For Raubritter quests, target location then return location |
-| +0x1e | 2 | *(unknown)* | Often the city that issued the quest |
-| +0x21 | 2 | *(unknown)* | Common values include `0x63`, `0x5f`, `0x32`, `0` |
-| +0x23 | 2 | *(unknown)* | Likely state variable; Raubritter quests move through `0x08` → `0x24` → `0x07` |
-| +0x25 | 10 | *(unknown)* | Mostly zero |
-| +0x2e | 2 | *(unknown)* | Usually the quest item code when an item is required |
+| +0x0a | 8 | `start_date` | From when the event holds (`date`); usually identical to `create_date`. The game's queries only see events that have started |
+| +0x12 | 8 | `expire_date` | Expiration / trigger date (`date`): the daily pass removes the event at or after it |
+| +0x1a | 2 | `owner` | Who the event belongs to: a member index, or −2 for the whole party |
+| +0x1c | 2 | `location` | The location it concerns (−1 = none); for Raubritter quests, target location then return location |
+| +0x1e | 2 | `value` | Its value: a boost size, a chance, a set of bits ... |
+| +0x20 | 2 | `extra` | A further number given on creation (potions brewed, a site kind ...) |
+| +0x22 | 2 | `kind` | What the event is about (quest, boost, city fact ...) |
+| +0x24 | 2 | `flags` | Bit 0: run the expiry handler when the event ends |
+| +0x26 | 2 | `expiry_handler` | Which routine runs when the event ends (an alchemy result, a city's daily politics, quests resolved, a hireling's term ending, a boost wearing off ...) |
+| +0x28 | 2 | `tag` | A group tag shared by related events (a quest number, a group of location facts) |
+| +0x2a | 2 | `data1` | First data word (a reputation change, a location ...) |
+| +0x2c | 2 | `data2` | Second data word (a reward size, a location ...) |
+| +0x2e | 2 | `data3` | Third data word (an item, a quest detail ...); usually the quest item code when an item is required |
+
+An event's dates are stored hour, day, month, year, unlike the header's own date, which is year first.
 
 ## Cache Structs
 

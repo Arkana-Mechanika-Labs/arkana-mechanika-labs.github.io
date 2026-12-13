@@ -1,6 +1,7 @@
 ---
 title: Catalog Files (*.CAT)
-weight: 1
+linkTitle: "Catalogue archives"
+weight: 10
 ---
 
 Darklands stores game assets in **catalog files** - simple archive containers, each holding a set of related files. There is no single monolithic pack file; assets are split across multiple named catalogs.

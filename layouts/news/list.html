@@ -1,0 +1,56 @@
+{{- /*
+  The news page. Built from the posts themselves, newest first, so a new post appears here on its
+  own: give it a date, a summary, its tags and, for the top of the page, a picture (params.images).
+
+  - The newest post is shown large, with its picture.
+  - The others follow, grouped by month, as one line each: date, kind, title and summary.
+  - The kind comes from the tags and the title: "video" → Video, "release" → Release (or
+    Release candidate when the title says -rc), anything else → Announcement.
+  - .Content (the intro in content/news/_index.md) is shown under the title.
+*/ -}}
+{{ define "main" }}
+{{- $posts := where .Pages "Draft" false }}
+{{- $posts = sort $posts "Date" "desc" }}
+<div class="dlh" id="content">
+  <section class="dlh-block dlp-page dln">
+    <div class="dlh-wrap">
+      <div class="dl-kicker">From the workshop</div>
+      <h1 class="dl-title dlp-h1">{{ .Title }}</h1>
+      <div class="content dln-intro">{{ .Content }}</div>
+
+      {{- with index $posts 0 }}
+      {{- $img := "/images/1.2.0/restored-physician-door-3-house.png" }}
+      {{- with .Params.images }}{{ $img = index . 0 }}{{ end }}
+      <a class="dln-lead" href="{{ .RelPermalink }}">
+        <figure><img src="{{ $img }}" alt="" loading="eager"></figure>
+        <div class="dln-lead-text">
+          <div class="dln-meta"><span class="dln-kind">Latest · {{ partial "news-kind.html" . }}</span><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></div>
+          <h2>{{ .Title }}</h2>
+          <p>{{ .Summary | plainify }}</p>
+          <span class="dl-btn dl-btn-primary">Read more →</span>
+        </div>
+      </a>
+      {{- end }}
+
+      <h2 class="dln-earlier">Earlier news</h2>
+      {{- range (after 1 $posts).GroupByDate "January 2006" }}
+      <div class="dln-month">
+        <h3>{{ .Key }}</h3>
+        <ol>
+          {{- range .Pages }}
+          <li><a href="{{ .RelPermalink }}">
+            <time datetime="{{ .Date.Format "2006-01-02" }}"><b>{{ .Date.Format "2" }}</b>{{ .Date.Format "Jan" }}</time>
+            <div>
+              <span class="dln-kind">{{ partial "news-kind.html" . }}</span>
+              <strong>{{ .Title }}</strong>
+              <span class="dln-sum">{{ .Summary | plainify }}</span>
+            </div>
+          </a></li>
+          {{- end }}
+        </ol>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+</div>
+{{ end }}

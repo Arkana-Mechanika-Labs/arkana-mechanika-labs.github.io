@@ -1,0 +1,134 @@
+{{- /*
+  The site's own header, in place of the Hextra theme's navbar.
+
+  It reads the main menu from hugo.toml:
+  - an item with children opens a panel; each child shows its name and, if set, params.description;
+  - the item with params.cta = true (Download) is drawn as the button on the right;
+  - the item with params.quiet = true (Arkana Mechanika) is drawn smaller, beside the search;
+  - the item with params.type = "search" places the theme's search box.
+  Below 900 px the menu folds into a panel opened by the menu button. The styles are in
+  assets/css/drp.css (section "header"); the small script at the end opens and closes the panels.
+*/ -}}
+{{- $page := . -}}
+
+{{- define "partials/dlnav-link.html" -}}
+  {{- /* The URL of a menu entry, whether it was given as url or pageRef. */ -}}
+  {{- $link := .URL -}}
+  {{- with .PageRef -}}{{- if hasPrefix . "/" -}}{{- $link = relLangURL (strings.TrimPrefix "/" .) -}}{{- end -}}{{- end -}}
+  {{- return $link -}}
+{{- end -}}
+
+{{- $cta := "" -}}
+{{- $quiet := slice -}}
+{{- $search := false -}}
+{{- $items := slice -}}
+{{- range .Site.Menus.main -}}
+  {{- if eq .Params.type "search" -}}{{- $search = . -}}
+  {{- else if .Params.cta -}}{{- $cta = . -}}
+  {{- else if .Params.quiet -}}{{- $quiet = $quiet | append . -}}
+  {{- else -}}{{- $items = $items | append . -}}
+  {{- end -}}
+{{- end -}}
+
+<header class="dlnav hx:print:hidden" data-open="false">
+  <div class="dlnav-bar">
+    <a class="dlnav-brand" href="{{ .Site.Home.RelPermalink }}" aria-label="Darklands Restoration, home">
+      <span class="dlnav-brand-name">Darklands</span><span class="dlnav-brand-sub">Restoration</span>
+    </a>
+
+    <nav class="dlnav-menu" id="dlnav-menu" aria-label="Main">
+      <ul class="dlnav-list">
+        {{- range $items -}}
+          {{- $link := partial "dlnav-link.html" . -}}
+          {{- $active := or ($page.HasMenuCurrent "main" .) ($page.IsMenuCurrent "main" .) (and $link (eq (strings.TrimSuffix "/" $page.RelPermalink) (strings.TrimSuffix "/" $link))) -}}
+          {{- if .HasChildren -}}
+            {{- $wide := gt (len .Children) 5 -}}
+            <li class="dlnav-item has-panel">
+              <button type="button" class="dlnav-top{{ if $active }} is-active{{ end }}" aria-expanded="false" aria-controls="dlnav-panel-{{ .Identifier }}">
+                {{ .Name }}<svg class="dlnav-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="dlnav-panel{{ if $wide }} is-wide{{ end }}" id="dlnav-panel-{{ .Identifier }}">
+                <ul>
+                  {{- range .Children -}}
+                    {{- $clink := partial "dlnav-link.html" . -}}
+                    {{- $external := strings.HasPrefix $clink "http" -}}
+                    <li><a href="{{ $clink }}"{{ if $external }} target="_blank" rel="noopener noreferrer"{{ end }}{{ if eq (strings.TrimSuffix "/" $page.RelPermalink) (strings.TrimSuffix "/" $clink) }} aria-current="page"{{ end }}>
+                      <span class="dlnav-entry">{{ strings.TrimSuffix " ↗" .Name }}{{ if $external }}<span class="dlnav-ext" aria-label="(opens another site)"> ↗</span>{{ end }}</span>
+                      {{- with .Params.description }}<span class="dlnav-desc">{{ . }}</span>{{ end -}}
+                    </a></li>
+                  {{- end -}}
+                </ul>
+              </div>
+            </li>
+          {{- else -}}
+            <li class="dlnav-item"><a class="dlnav-top{{ if $active }} is-active{{ end }}" href="{{ $link }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+          {{- end -}}
+        {{- end -}}
+      </ul>
+
+      <div class="dlnav-side">
+        {{- range $quiet -}}
+          {{- $link := partial "dlnav-link.html" . -}}
+          <a class="dlnav-quiet{{ if eq (strings.TrimSuffix "/" $page.RelPermalink) (strings.TrimSuffix "/" $link) }} is-active{{ end }}" href="{{ $link }}">{{ .Name }}</a>
+        {{- end -}}
+        {{- with $search -}}<div class="dlnav-search">{{- partial "search.html" (dict "params" .Params "location" "navbar") -}}</div>{{- end -}}
+        {{- with $cta -}}<a class="dlnav-cta" href="{{ partial "dlnav-link.html" . }}">{{ .Name }}</a>{{- end -}}
+      </div>
+    </nav>
+
+    <button type="button" class="dlnav-toggle" aria-expanded="false" aria-controls="dlnav-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<script>
+/* Header panels: a click (or Enter/Space) opens one panel and closes the others; Escape, a click
+   outside, or leaving the header on a wide screen closes them. Below 900 px the menu button opens
+   the whole menu, and panels open inside it. */
+(function () {
+  var header = document.querySelector(".dlnav");
+  if (!header) return;
+  var toggles = header.querySelectorAll(".has-panel > .dlnav-top");
+  var wide = window.matchMedia("(min-width: 900px)");
+  var closeTimer;
+  var hoverOpened = 0; // when the pointer last opened a panel: a click right after it must not close it again
+
+  function closeAll(except) {
+    toggles.forEach(function (t) { if (t !== except) t.setAttribute("aria-expanded", "false"); });
+  }
+  function open(t) { closeAll(t); t.setAttribute("aria-expanded", "true"); }
+
+  toggles.forEach(function (t) {
+    var item = t.parentElement;
+    t.addEventListener("click", function () {
+      var justHovered = Date.now() - hoverOpened < 500;
+      if (t.getAttribute("aria-expanded") === "true" && !justHovered) t.setAttribute("aria-expanded", "false"); else open(t);
+    });
+    item.addEventListener("mouseenter", function () {
+      if (!wide.matches) return;
+      clearTimeout(closeTimer);
+      if (t.getAttribute("aria-expanded") !== "true") { open(t); hoverOpened = Date.now(); }
+    });
+    item.addEventListener("mouseleave", function () {
+      if (wide.matches) closeTimer = setTimeout(function () { t.setAttribute("aria-expanded", "false"); }, 180);
+    });
+  });
+
+  document.addEventListener("click", function (e) { if (!header.contains(e.target)) { closeAll(); setMenu(false); } });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var openOne = header.querySelector('.has-panel > .dlnav-top[aria-expanded="true"]');
+    closeAll(); setMenu(false);
+    if (openOne) openOne.focus();
+  });
+
+  var menuButton = header.querySelector(".dlnav-toggle");
+  function setMenu(on) {
+    header.setAttribute("data-open", on ? "true" : "false");
+    menuButton.setAttribute("aria-expanded", on ? "true" : "false");
+  }
+  menuButton.addEventListener("click", function () { setMenu(header.getAttribute("data-open") !== "true"); });
+  wide.addEventListener("change", function () { setMenu(false); closeAll(); });
+})();
+</script>

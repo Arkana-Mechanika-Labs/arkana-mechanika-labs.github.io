@@ -1,5 +1,6 @@
 ---
 title: CHARACTR.TMP — Runtime Character Cache
+linkTitle: "Character cache"
 weight: 2
 ---
 

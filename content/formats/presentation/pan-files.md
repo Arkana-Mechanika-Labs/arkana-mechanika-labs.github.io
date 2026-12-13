@@ -1,5 +1,6 @@
 ---
 title: PAN Presentation Files (*.PAN)
+linkTitle: "PAN animations"
 weight: 1
 ---
 

@@ -4,13 +4,16 @@
   "source_commit": "269b9c499325d4f359c03c880f0f6c40b0c6fe13",
   "source_commit_date": "2026-12-09",
   "source_version": "v1.2.0",
-  "generated": "2026-12-09",
+  "generated": "2026-12-13",
   "counts": {
     "reproduced": 300,
     "reproduced_with_fix": 136,
     "fixed": 91,
     "fixed_every_mode": 46,
     "kept": 163,
+    "kept_original": 12,
+    "kept_planned": 16,
+    "kept_undecided": 135,
     "fixed_with_entry": 136,
     "fixed_player_changes": 72,
     "fixed_gameplay_rows": 90,
@@ -35,7 +38,9 @@
       "code": "src/Darklands.Core/Battles/Attacks.cs:338 (Attacks.HitDamage)",
       "fix": "",
       "summary": "the whole charm byte but bit 7 counts as armour: its high nibble (bits 4-6) is the fire charm that Firewall (+1 each), St.Polycarp, St.Charity and the other SetCharm saints set, so they give +16 to +112 armour that never wears off (the \"invulnerable after Polycarp and Firewall\" bug); only the low nibble is the potions' and saints' armour.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-2f5bf6",
@@ -45,7 +50,9 @@
       "code": "src/Darklands.Core/Battles/Attacks.cs:399 (Attacks.HitDamage)",
       "fix": "",
       "summary": "the weapon potions' bonus byte counts with any weapon the member strikes with (bows and fists too), where the manual and the potions' own descriptions limit Deadly Blade, Strongedge and Great Power to some kinds of weapon.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-0d81e6",
@@ -55,7 +62,9 @@
       "code": "src/Darklands.Core/Battles/Attacks.cs:405 (Attacks.HitDamage)",
       "fix": "",
       "summary": "the penetration wraps: (bonus + weapon) & 15, so Strongedge or Great Power on a weapon of high penetration gives almost none (\"after Great Power my bows only do 3-5 damage\").",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-08f8dd",
@@ -65,7 +74,9 @@
       "code": "src/Darklands.Core/Battles/Attacks.cs:468 (Attacks.QueueDamage)",
       "fix": "",
       "summary": "damage queued faster than it is applied (blows resolved at engagement time, applied at the end of each attacker's animation; traps) wraps past 127 to a negative queue, which damage-resolve's signed test (jle 42) lets through: the target gains Endurance (and Strength, for the second byte) instead of losing it.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-f19453",
@@ -75,7 +86,9 @@
       "code": "src/Darklands.Core/Battles/BattleEnd.cs:393 (BattleEnd.ImproveSkills)",
       "fix": "",
       "summary": "the missile skill is the missile weapon's at the battle's end: a member who threw his last javelin or axe has weapon -1 (spend-ammunition), whose category byte (R136+0x75AB, before the table) is 0, so Edged is practised instead of the thrown weapon's skill, beside the hand weapon's own (flail, spear ...).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-9d748e",
@@ -145,7 +158,9 @@
       "code": "src/Darklands.Core/Battles/Generation/CastleGenerator.Walls.cs:155 (CastleGenerator.OpenExitsAndDecorateWalls)",
       "fix": "",
       "summary": "a corridor's decoration spot can fall past its end: it is counted from the far end (o1, and o3 below) rather than from o0 (o2), so only a roll of 1 falls on the corridor; larger rolls test, and may mark, the cells past its end.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-8fdd39",
@@ -155,7 +170,9 @@
       "code": "src/Darklands.Core/Battles/Generation/CastleGenerator.Forces.cs:149 (CastleGenerator.PlaceParty)",
       "fix": "",
       "summary": "the original draws until the room differs from the gate room, which never happens when the only room it can draw is the gate room (the game then freezes; the emulated original does not return for seed 49955, lore 3, cleared 28, specs (46,4,2) (60,6,8) (41,5,3)).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-d7cb44",
@@ -165,7 +182,9 @@
       "code": "src/Darklands.Core/Battles/CombatantSetup.cs:108 (CombatantSetup.BackToMember)",
       "fix": "",
       "summary": "the record's +0x00 word is the roster's location of the character and the combatant's scrx: the battle's last frame leaves the member's screen x there (fighter-screen-position R014+0x99F6), which the inn's roster later reads as a location.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-fd2f1c",
@@ -175,7 +194,9 @@
       "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.Rules.cs:345 (EffectField.DropWornOut)",
       "fix": "",
       "summary": "items are consumed until none of that type and quality is left: the spares stacked with the worn piece (worn down with it by WearItem) are thrown away with it.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-71d98a",
@@ -230,7 +251,9 @@
       "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Effects.Rules.cs:368 (EffectField.WearItem)",
       "fix": "",
       "summary": "armour wear hits the whole stack: the stack loses the quality, not one piece, so identical spare pieces stacked with the worn armour wear down with it.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-ab0e37",
@@ -240,7 +263,9 @@
       "code": "src/Darklands.Core/Battles/Generation/FortressBattlefield.cs:765 (FortressBattlefield.Fortress.SetUpRoom14)",
       "fix": "",
       "summary": "the fortress relics are forced to quality 35: the three relics get quality 0x23 and type 0x9F whatever DARKLAND.LST gives them (the relic weapons have qualities 50..85 and weapon types).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-e080d4",
@@ -250,7 +275,9 @@
       "code": "src/Darklands.Core/Battles/Tactics/LootStore.cs:154 (LootStore.Merge)",
       "fix": "",
       "summary": "loot counts wrap at 255: the counts are added in a byte with no limit test, so equal items totalling more than 255 wrap and the excess is lost.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-219beb",
@@ -261,7 +288,9 @@
       "fix": "",
       "summary": "R009+0x2C98 opens the gap even when neither of the two sections the connection names was built (no level slot): the exit then leads to its own level, its own exit number and its own arrival spot, a ladder that puts the party back where it stood. Which shipped mines and floors have such a passage is not established here (a report from play puts one on a floor of the mine of the king's iron door, an exit to its own floor with the arrival beside itself). Reproduced as the original.",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-dbfb68",
@@ -286,7 +315,9 @@
       "code": "src/Darklands.Core/Battles/Generation/MineBuilder.Contents.cs:787 (MineBuilder.SetPiece)",
       "fix": "",
       "summary": "the relic of the deepest section of the dwarf, kobold and vulcan mines (R009+0x4E28..0x4E3B) is forced to quality 35: any relic 0x96..0xAB gets quality 0x23 and type 0x9F whatever DARKLAND.LST gives it, as the fortress relics (R011+0x096A).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-e1ca2c",
@@ -296,7 +327,9 @@
       "code": "src/Darklands.Core/Battles/Tactics/PathFinder.cs:115 (PathFinder.Find)",
       "fix": "",
       "summary": "R014+0x48CA leaves through the common exit (R014+0x4B36): R014+0x4B5A (for an enemy) puts every door that is no twin back to the open flags DS:E0C0 kept at the last enemy search that opened them, though this search opened none, and copies those flags back (DS:E0C0 to the level's +0x33D3): a door opened or shut since then is set back.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-43d98d",
@@ -306,7 +339,9 @@
       "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Engagement.cs:232 (TacticalBattle.Approach)",
       "fix": "",
       "summary": "the step queued above from the old route (DS:CA30) is kept through the re-path: fighter-step takes it first, from the new route's index 0, so a walker that re-plans makes one step of its old route and then goes on from the new route's second byte (when that step succeeds); and a walker blocked by somebody re-plans only when RepathAt comes (30..120 ticks after its last good step). Seen in the original (battle oracle fights city24, street, wild40, castle7c with route-hand-over R014+0x5D64 and fighter-step hooked: 8 of 27 re-paths took the old byte at index 0, 5 of them a byte other than the new route's first), the fights agree tick for tick with this code. Kept (not data-damaging).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-5eea75",
@@ -317,6 +352,7 @@
       "fix": "",
       "summary": "the order menu of a member is built from his place flags, which the place tests set from the level SHOWN (R014+0xDF28): after the battle ran with another level shown its door, chest and lock entries may belong to that level (harmless once the place actions use the member's own level). Kept as the original (party-split audit row 2).",
       "status": "kept",
+      "kept": "original",
       "status_note": "Harmless once a member's place actions use his own level"
     },
     {
@@ -342,7 +378,9 @@
       "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.EnemyTurn.cs:370 (TacticalBattle.Cast)",
       "fix": "",
       "summary": "the loop sets only the line's end (DS:E0A9/E0A7, R018+0x09D5/0x09DC) and relies on its start (DS:E0A5/E0A3, set to the caster at R018+0x0851); the area test it calls for the enemies (R014+0x469E, 0E76:469E) writes the start itself, from its first instruction on (0E76:46E5/46EC: the centre = the member), so after a member's count the next member's line starts at the previous member, not at the caster. Kept (found by f2witch2f: a member behind a wall counted as seen, the target chosen differed).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-7ac4d6",
@@ -353,7 +391,9 @@
       "fix": "",
       "summary": "the encounters of the party's level are checked at the places of every member (trigger-check R014+0x4442, only while DS:11CA == DS:C623): a lone member on another level, at the coordinates of an encounter's sight on the party's level, finds it. Kept as the original (party-split audit row 23).",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-dce381",
@@ -454,7 +494,9 @@
       "fix": "",
       "summary": "travelling together X sends out every able member, members on other levels too (R016+0x1242), and U every able member through the leader's record, a member gone through the exit too (R016+0x1182). Kept as the original (party-split audit row 11).",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-b189d0",
@@ -510,7 +552,9 @@
       "fix": "",
       "summary": "U has no status test of the leader (R016+0x014E, R016+0x1182): it moves a dead or unconscious leader's body through the stairs, or brings back a leader who left through the exit (an ordinary combatant again: nobody is stranded and the battle can still end). Kept as the original (party-split audit row 30).",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-4595d9",
@@ -521,7 +565,9 @@
       "fix": "",
       "summary": "when the last member's stairs bring the party together, the enemies fighting on the level he arrives on count as left behind with the level left (R023+0x17D2): those of a following kind freeze and come again at his arrival spot, the others vanish. Kept as the original (party-split audit row 12).",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-dd294a",
@@ -532,7 +578,9 @@
       "fix": "",
       "summary": "F (Flee, action 1) with no destination given to a member whose missile order stands comes here with the cursor target order mode took from the member: the hand weapon is readied and the return below leaves Action (missile), State and the target as they were, the missile weapon still at +0x22. The member goes on launching missiles with the hand weapon's speed, faster than an aimed shot, until the ammunition runs out, then stands (lockstep missile-prague-flee-60, missile-prague-flee-150; the players' \"rapid fire\", groups.io #9306). Reproduced as the original.",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-fd2ef4",
@@ -573,7 +621,9 @@
       "fix": "",
       "summary": "DS:CA99 follows the leader's place tests, so a member's Dissolve Lock order dissolves a door or a chest by the leader's last place, not his own (fighter-goto-action R014+0x2170 case 7). Kept as the original (party-split audit row 20).",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-92ec65",
@@ -584,6 +634,7 @@
       "fix": "",
       "summary": "with the party split every click on the view gives USE STAIRS (R014+0xC33C), and the walk refusal of command-mode-end (R014+0xBCA8, real combat only) cannot be reached with Walk greyed. Kept as the original (party-split audit row 26).",
       "status": "kept",
+      "kept": "original",
       "status_note": "The split mode's own controls, as designed"
     },
     {
@@ -610,7 +661,9 @@
       "fix": "",
       "summary": "the enemies open the unlocked doors of the level SHOWN that they walk into, from any level (party-place-table R014+0xDC14, the door-assign at R014+0xDDE1). Kept as the original (party-split audit row 24).",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-a0bf7c",
@@ -621,6 +674,7 @@
       "fix": "",
       "summary": "the picker DS:E1CA is whoever chose a place action last (R016+0x1590), so a Pick Lock order is rolled with the skill and lock picks of a member who chose another place action after it (R023+0x12C0). Kept as the original (party-split audit row 19c).",
       "status": "kept",
+      "kept": "original",
       "status_note": "Rare and harmless: only the skill rolled is another member's"
     },
     {
@@ -632,7 +686,9 @@
       "fix": "",
       "summary": "R023+0x12C0 (12F8..0309) takes the FIRST record of item 0x40 in the picker's pack and rolls with that record's quality, whatever the others hold: a better set of lock picks further down the pack is never used (chance = Pick Locks + quality - 25 + 1d10). Reproduced as the original.",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-6212cc",
@@ -643,7 +699,9 @@
       "fix": "",
       "summary": "a reinforcement wave (mode 1, after a kill) is placed on the level SHOWN from its .enm (R025+0x0000, DS:A6B4 = DS:11CA): with a lone member's level shown it lands on his level. Kept as the original (party-split audit row 8).",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-e9dc75",
@@ -683,7 +741,9 @@
       "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Commands.cs:485 (TacticalBattle.PlanGroupMove)",
       "fix": "",
       "summary": "a path of fewer than 2 steps (a lead whose first step meets its target gives the bare 0xFF) is read before its start: the previous combatant's path bytes 248, 249 (for combatant 0 the last loot pile record's +10, +11, 20A5:6236, which no code writes: 0 here).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-7b43c9",
@@ -694,6 +754,7 @@
       "fix": "",
       "summary": "with the party split Walk, Flee and Halt are greyed and Use Stairs is on anywhere (R014+0xDE12, R014+0xDF28): the way back of a member alone is his stairs-back record, by design. Kept as the original (party-split audit row 27).",
       "status": "kept",
+      "kept": "original",
       "status_note": "By design: Use Stairs is the way back of a member alone"
     },
     {
@@ -705,6 +766,7 @@
       "fix": "",
       "summary": "the path costs and the answer to an attacker have no floor test (R014+0xF438, R014+0x10232): a combatant can choose a target on another level, whose path is refused (R014+0x481A returns 2), and stands idle. Kept as the original (party-split audit row 25).",
       "status": "kept",
+      "kept": "original",
       "status_note": "Harmless: he stands idle until a target is on his level"
     },
     {
@@ -791,7 +853,9 @@
       "fix": "",
       "summary": "a member gone through the exit keeps status 1 with floor -99, so after one has left the members are never on one floor and Group / Single file stay greyed (R014+0x0F58, DS:D610). Kept as the original (party-split audit row 28).",
       "status": "kept",
-      "status_note": "An optional fixed rule is planned for a later version."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-6737a3",
@@ -802,6 +866,7 @@
       "fix": "",
       "summary": "the view follows the active member by his place in the last frame, which is set only for combatants on the level SHOWN (R014+0x99F6): once he is on a level not shown it stops following him. Kept as the original (party-split audit row 21).",
       "status": "kept",
+      "kept": "original",
       "status_note": "Display only: the view stops following him"
     },
     {
@@ -873,7 +938,9 @@
       "fix": "",
       "summary": "the order is carried out without a look at the pack: when the Eater-Water has been moved away since the order was given (given or dropped on the character sheet while the order waits), the lock opens all the same and the stack that now lies at the old slot pays for it (lockstep sessions dissolve-free-control / dissolve-free-moved: the stack that slid into the slot is used up, the chest opens). With its fix nothing is used up and the lock opens for free (fix.battle.dissolve-lock-without-eater-water, switches.csv).",
       "status": "kept",
-      "status_note": "A fix is planned for a later version; Fixed does not have it in 1.2."
+      "kept": "planned",
+      "planned_for": "1.3, with the battle fixes",
+      "status_note": "A fix is planned for 1.3, with the battle fixes; Fixed does not have it yet."
     },
     {
       "id": "B-dce22a",
@@ -898,7 +965,9 @@
       "code": "src/Darklands.Core/Battles/Tactics/TacticalBattle.Saving.cs:47 (TacticalBattle.WriteBattleFile)",
       "fix": "",
       "summary": "DS:9084 (Battle.LeaveAfterVictory, set when an enemy that ends the battle dies) is not among what is written (R003 never touches it): a castle battle saved after its lord fell and loaded again does not end with the victory, and leaving counts as fleeing.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-fa0f93",
@@ -908,7 +977,9 @@
       "code": "src/Darklands.Cards/Scripts/S071/AffairsElsewhere.cs:75 (AffairsElsewhere.Run)",
       "fix": "",
       "summary": "outside a city the news test misses a negation: unlike the branch above, this one tests the mine quest without it, so the \"nothing of interest\" text appears here only while the mine quest runs (and not the robber knight's).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-10641a",
@@ -963,7 +1034,9 @@
       "code": "src/Darklands.Cards/Scripts/S072/BeforeTheCityWalls.cs:172 (BeforeTheCityWalls.Disgrace)",
       "fix": "",
       "summary": "at −40 or below the original draws improvement-roll(v, −3, −9) and drops the result, so the standing stays as it is (the draw is still made).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-37826f",
@@ -974,6 +1047,7 @@
       "fix": "",
       "summary": "the card (R072+0x1494) never calls card-run: it only fills card-title and image-buffer (a negative remainder leaves image-buffer as the last card left it), so the screen keeps the previous card's picture and the option list (block 0) and the result texts are read from the previous card's message file (the boat landing's $Enter00, the initial test card's $Initi00, the sally port's $CityW03 or $CityW05), until the dawn wait's card-run-near, a member's sheet, the party information or a battle has $CityE00 loaded (see NameTheCard).",
       "status": "kept",
+      "kept": "original",
       "status_note": "Fixed and Restored have a display setting, off unless chosen, that mends it."
     },
     {
@@ -1014,7 +1088,9 @@
       "code": "src/Darklands.Cards/Scripts/S065/BowyersGuildAtNight.cs:85 (BowyersGuildAtNight.KnockToBuy)",
       "fix": "",
       "summary": "woken at night, the bowyers sell the smiths' goods: the night shop passes the smiths' categories (0xFF, 0x400) where the day shop passes the bowyers' (0x30, 0x83C).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-34e50b",
@@ -1024,7 +1100,9 @@
       "code": "src/Darklands.Cards/Scripts/S129/BurntOutKeep.cs:58 (BurntOutKeep.Run)",
       "fix": "",
       "summary": "text 1 ends with the party resuming its journey, but R129+0x12BC (text 1, pass-hours(1)) sets no following-card: the card comes back to its first page and the ruin can be searched again, as often as the party likes.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-ad9d9e",
@@ -1050,6 +1128,7 @@
       "fix": "",
       "summary": "neither the thing fetched is taken nor the reward event ended: the relic can be taken again and again.",
       "status": "kept",
+      "kept": "original",
       "status_note": "Unreachable with the shipped data (no cathedral keeps a relic or a patron saint); fixed with any row that gives cathedrals relics"
     },
     {
@@ -1061,6 +1140,7 @@
       "fix": "",
       "summary": "the errand is made for giver 0, the town's merchants, where the card's own tests (an errand open, one done: option 8) look for 3, the bishop: the merchants pay for it and the canon gives a new errand at every visit.",
       "status": "kept",
+      "kept": "original",
       "status_note": "Unreachable with the shipped data (no cathedral keeps a relic or a patron saint); fixed with any row that gives cathedrals relics"
     },
     {
@@ -1071,7 +1151,9 @@
       "code": "src/Darklands.Cards/Scripts/S130/CavernOfFireAndHail.cs:102 (CavernOfFireAndHail.CreepAcrossUnderArmour)",
       "fix": "",
       "summary": "the original adds rand(10)+8 Endurance and rand(6)+6 Strength although text 6 says everyone is hurt (the prayer's path subtracts the same kind of amounts); kept as the original does it (no OriginalBehaviour flag yet).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-d361c3",
@@ -1096,7 +1178,9 @@
       "code": "src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs:148 (CityChurchByDay.Confess)",
       "fix": "",
       "summary": "confession can take no time or negative time: standing / -10 + 11 hours is 0 at standing 110..119 and negative from 120 (reachable: a quest's resolution adds standing without a limit, R029+0x3E06); PassHours then turns the clock back, and the hour can become negative (R057+0x03CC).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-f30456",
@@ -1136,7 +1220,9 @@
       "code": "src/Darklands.Cards/Scripts/S057/CityChurchByDay.cs:39 (CityChurchByDay.Run)",
       "fix": "",
       "summary": "only the low word of the purse in pfennigs is tested (unsigned): a rich party whose low word is under 10 cannot give.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-418c61",
@@ -1146,7 +1232,9 @@
       "code": "src/Darklands.Cards/Scripts/S089/CityLordsReward.cs:97 (CityLordsReward.LearnTheFormula)",
       "fix": "",
       "summary": "see the summary; the formula table's byte is set to 7 (bits 0-2: the group's three formulas).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-ee49f7",
@@ -1156,7 +1244,9 @@
       "code": "src/Darklands.Cards/Scripts/S089/CityLordsReward.cs:35 (CityLordsReward.Run)",
       "fix": "",
       "summary": "the original looks for a saint nobody in the party knows, starting from the city's own, but has no return statement: AX holds the last member-flag-bit answer, 0 (checked against asm). So saint 0.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-8a4d61",
@@ -1166,7 +1256,9 @@
       "code": "src/Darklands.Cards/Scripts/S069/CityNews.cs:48 (CityNews.Run)",
       "fix": "",
       "summary": "this line (shown only with the politics quest here) sets following-card 0xAE like the gossip line (R069+0x15AE), the idle-news card; the politics talk of the city is card 0xBF.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-2eabd4",
@@ -1176,7 +1268,9 @@
       "code": "src/Darklands.Cards/Scripts/S091/CityPoliticsGossip.cs:26 (CityPoliticsGossip.Run)",
       "fix": "",
       "summary": "lines 1..9 are all offered: lines 5..8 are the menu text's unwritten lines \"5\" to \"8\" and do nothing, and \"government activities\" (3) and \"rebel activities\" (4) only show the menu again (the card oracle's run of the original, card 0xBF: menu [0111111111], the texts as its own expansion gives them). Kept. In play the card is not reached: the city news line meant for it goes to card 0xAE (CityNews), and it belongs to the politics season, which the original never starts (CityPolitics.SetUpCity)",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-83f56d",
@@ -1186,7 +1280,9 @@
       "code": "src/Darklands.Cards/Scripts/S055/CityWallSallyPort.cs:106 (CityWallSallyPort.BlastWithPotion)",
       "fix": "",
       "summary": "\"menu-choice-index = 2\" and \"param-plus-6 = 0x64\" overwrite the chosen potion and the chance (the parameter is volatile), a left-over test cheat; the failure branch can never run (the draw is 0..99 against 100) but still draws.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-0c78c7",
@@ -1196,7 +1292,9 @@
       "code": "src/Darklands.Cards/Scripts/S055/CityWallSallyPort.cs:77 (CityWallSallyPort.ForceChance)",
       "fix": "",
       "summary": "the original passes the highest Strength VALUE (DS:8DFC) where the member NUMBER belongs, both in the Strength lookup and as the member the hint is about; the Strength of that slot is what counts (almost always an empty slot here: 0).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-edab45",
@@ -1236,7 +1334,9 @@
       "code": "src/Darklands.Cards/Scripts/S068/ClimbingTheWallPastTheGuards.cs:45 (ClimbingTheWallPastTheGuards.Run)",
       "fix": "",
       "summary": "the rope line is greyed unless the last member carries a rope, whoever else has one.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-ba6123",
@@ -1246,7 +1346,9 @@
       "code": "src/Darklands.Cards/Scripts/S053/ClothmakersStreet_Cloth00.cs:370 (ClothmakersStreet_Cloth00.SneakIn)",
       "fix": "",
       "summary": "practices everybody (who −2) once per able member, as the original does.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-1eb8d6",
@@ -1256,7 +1358,9 @@
       "code": "src/Darklands.Cards/Scripts/S128/CollectorsCommission.cs:108 (CollectorsCommission.Run)",
       "fix": "",
       "summary": "debt notes name their holder by +0x2A % 2 (Medici, Fugger), but MerchantHouseOffices finds them in office +0x2A % 4, so the named office is often not the one that holds them.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-227a55",
@@ -1281,7 +1385,9 @@
       "code": "src/Darklands.Cards/Scripts/S054/CouncilHall.cs:456 (CouncilHall.CallUponASaint)",
       "fix": "",
       "summary": "unlike the audience (ReceiveACommission), the saint's way in never asks for a finished commission (resolved-quest-at-owner(3, 0x0A, location-now)): a party that prays its way in to be paid gets a new commission instead.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-68a3c2",
@@ -1306,7 +1412,9 @@
       "code": "src/Darklands.Cards/Scripts/S108/CryptUnderTheRuinedChurch.cs:188 (CryptUnderTheRuinedChurch.TakeTheItem)",
       "fix": "",
       "summary": "a victory has already left for the map (location-now -1), so the errand's thing is given only after a defeat. A retreat leaves the same way (R108+0x02B0: results 0, 1 and 2 set location-now to -1 before R039+0x1AB0 reads it), and a crypt cleared of every skeleton can only end as a retreat: the tombs (battlefield 0x5F, R011+0x1FB2) are persistent and none of their kinds ends the battle when killed (the original-byte corpus: combat flags 1 and byte +0x0C 0 in all 10 tomb cases), so the last skeleton's fall goes back to exploring and the stairs return 8, which the battle reports as 2. The party gets the thing only by losing.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-a73a8e",
@@ -1316,7 +1424,9 @@
       "code": "src/Darklands.Cards/Scripts/S051/Docks.cs:154 (Docks.PassageHint)",
       "fix": "",
       "summary": "the hint shows R136+0x8690+0x1E5F (\"You need a missile weapon\") where \"Not enough money\" was surely meant.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-5e7a72",
@@ -1326,7 +1436,9 @@
       "code": "src/Darklands.Cards/Scripts/S081/DragonBlightedLand.cs:148 (DragonBlightedLand.Run)",
       "fix": "",
       "summary": "the hint (R081+0x2280) shows a chance of (the leader's Charisma + Speak Latin) / 2, a pair no other check uses, and the action (R081+0x2278) never rolls it: hiding and following the dragon always succeeds, whatever the chance shown.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-a194c2",
@@ -1336,7 +1448,9 @@
       "code": "src/Darklands.Cards/Scripts/S101/DwarfKingsRedCap_MineB03.cs:29 (DwarfKingsRedCap_MineB03.Run)",
       "fix": "",
       "summary": "text 0 (\"It is $NamedOneName again, king of the dwarfs.\") reads the named slot, which this card never fills (no name call, unlike 0xE5, 0xE3, 0xEA, 0xEB with the quest's dwarf name) and which the saved game does not keep: reached first (sort 0 doors 0xDD..0xE2 and 0x153..0x156 of the mine's section 8, or a failed force of the stone box), it prints what the slot still holds, as in the original: \"It is again\" with no name in a program run that has had no naming card and no character creation (a load leaves the slot), else the name the last naming card or made-up-name left there (after a new game: the creation screen's last made-up name, \"It is Gregori Steutz again\")",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-676369",
@@ -1346,7 +1460,9 @@
       "code": "src/Darklands.Cards/Scripts/S133/FamineHorseman.cs:86 (FamineHorseman.Run)",
       "fix": "",
       "summary": "\"all money\" is DS:906B = 0 and DS:9072 = 0 (R133+0x04D3), only the florins words of the purse and of the bank notes: the groschen and pfennigs (DS:906D/DS:906F, DS:9074/DS:9076) stay.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-9ddbde",
@@ -1356,7 +1472,9 @@
       "code": "src/Darklands.Cards/Scripts/S053/Footpads.cs:296 (Footpads.Fight)",
       "fix": "",
       "summary": "the standing (and the battle's skill practice) is given before the thanks; a game saved at that text holds only this card (DS:A772 = 0x24), so loading it starts the card again (an hour, the ambush or the menu) with the gains kept, by day as by night: the fight can be repeated at will.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-556a53",
@@ -1412,6 +1530,8 @@
       "fix": "",
       "summary": "text 7 has the dwarf say that enemies beyond the door guard a stolen relic the party should win back, but this branch (R101+0x11F4) hands the leader a magic item (flag 0x1000) at once, before any fight, and makes the fact 7 of the place last to 9999 hours; a later visit by that door then shows text 8 (\"you have already despoiled their treasure, taken their relic\"). The item is not tied to a fight or a relic. Reproduced as the original.",
       "status": "kept",
+      "kept": "planned",
+      "planned_for": "a later version",
       "status_note": "An optional fixed rule is planned for a later version."
     },
     {
@@ -1467,7 +1587,9 @@
       "code": "src/Darklands.Cards/Scripts/S057/HandbillThugs_Polit01.cs:111 (HandbillThugs_Polit01.EatTheHandbills)",
       "fix": "",
       "summary": "R057+0x21DC..0x2230 never writes following-card (DS:E48A): after the truce the card is shown again and the line can be chosen again, each time injuring the party, lowering the standing and passing an hour.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-d962b2",
@@ -1477,7 +1599,9 @@
       "code": "src/Darklands.Cards/Scripts/S057/HandbillThugs_Polit01.cs:314 (HandbillThugs_Polit01.Fight)",
       "fix": "",
       "summary": "the case has no break; it fights the group of the main street and then, falling through, the group of the side street too, and only the second result counts.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-7bfead",
@@ -1502,7 +1626,9 @@
       "code": "src/Darklands.Cards/Scripts/S051/InnByDay.cs:178 (InnByDay.VisitTheStables)",
       "fix": "",
       "summary": "the two stable texts look swapped: a party all of whose present members have a mount gets text 1, and any other party text 7, the only one in which the stablemaster asks whether the party's mounts are for sale (R051+0x0EE0).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-0ea525",
@@ -1512,7 +1638,9 @@
       "code": "src/Darklands.Cards/Scripts/S081/InsideTheRobberKnightsTower.cs:108 (InsideTheRobberKnightsTower.Fight)",
       "fix": "",
       "summary": "here the quest is not resolved (open-quest-resolve is only called after a won battle): the knight is dead and the tower a ruin, but no patron ever pays for the quest (card oracle: result 1 with the target slain).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-a015b0",
@@ -1522,7 +1650,9 @@
       "code": "src/Darklands.Cards/Scripts/S081/InsideTheRobberKnightsTower.cs:175 (InsideTheRobberKnightsTower.SetTheTowerOnFire)",
       "fix": "",
       "summary": "the battle's next card (0x0C, the map, after the knight's death) is overwritten below: the party is back before the ruined tower (0x93) and can go in, fire it and kill the knight again, for his loot each time; the leader practises Artifice each time, though the chance was the best member's (card oracle, 0x94 option 1).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-751be8",
@@ -1532,7 +1662,9 @@
       "code": "src/Darklands.Cards/Scripts/S067/JewelersGuildAtNight.cs:224 (JewelersGuildAtNight.FailedToGetIn)",
       "fix": "",
       "summary": "the lowest Stealth (1..99) is the member number: exercise-skill always draws its chance, then member-ability and raise-skill-by address record DS:9C69 + n*0x80. Below 5 that is a party slot (a member, perhaps not the clumsy one, practises); 20 is the place actions of the last battle (RecordOverrun: its skill byte DS:A6CF is Place[11] of the .BSV's variables, written when slot 0 has a figure image, the message drawn below the screen and waited for); the others are program memory (RecordOverrun's DIVERGENCE). Not data-damaging: Place[11] is a finished battle's byte that a new battle sets to 0 for all 13 combatants (R002+0x19FA) before reading it, and the .SAV never changes (direct calls j_prac.py / j_call.py / j_bsv.py, local/batch/evid1o), so it is faithful in both behaviours.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-0818ac",
@@ -1542,7 +1674,9 @@
       "code": "src/Darklands.Cards/Scripts/S058/LeavingByTheGate.cs:293 (LeavingByTheGate.SettleStanding)",
       "fix": "",
       "summary": "a second fight at the gate does not lower the standing further: the standing is the one read when the card was entered (R058+0x0E24), and after a fight that keeps the party at the gate the menu runs again with it, so the second fight sets it to that value - 40 again (R058+0x17DA).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-77a46d",
@@ -1552,7 +1686,9 @@
       "code": "src/Darklands.Cards/Scripts/S058/LeavingByTheWall.cs:74 (LeavingByTheWall.Run)",
       "fix": "",
       "summary": "the line that is closed for lack of money is 1 (\"abandon the horses and crawl out through a sewer\"), not the bribe line 2; kept as in the original.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-ae3eba",
@@ -1562,7 +1698,9 @@
       "code": "src/Darklands.Cards/Scripts/S046/MainStreetAtNight.cs:93 (MainStreetAtNight.Walk)",
       "fix": "",
       "summary": "the night places are fixed card numbers (only the gate and the inn ask the time), no hour passes on the way (pass-hours(0) at most), and the night encounter keeps the night place to return to after its hours: going between the main street and the side streets at night stays in the night cards at any hour, with the encounters of the night (card oracle at 12:00: 0x08 -> 0x0A -> 0x24 -> 0x08 -> 0x19).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-4df3ba",
@@ -1573,6 +1711,7 @@
       "fix": "",
       "summary": "$Raubi01 (RobberKnightTaskRewarded) takes remembered-card-second as the quest giver, but this is the castle's location: the reward (tag 3, owner 0, tested above) is not found, the card reads and frees events[-1], and the reward stays to be claimed again.",
       "status": "kept",
+      "kept": "original",
       "status_note": "Dormant in Fixed (the politics season that would reach it is not restored); fixed in Restored when it is"
     },
     {
@@ -1598,7 +1737,9 @@
       "code": "src/Darklands.Cards/Scripts/S071/NightInTheGuildLeadersHouse.cs:92 (NightInTheGuildLeadersHouse.RaiseTheHouse)",
       "fix": "",
       "summary": "the original makes $ChosenOneName the least agile member's Agility value (party-stat-low's result), not the member; a value past the party names whatever lies there (from 25 on a piece of this card's .MSG file: TextVariables.OutsideName).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-03246c",
@@ -1623,7 +1764,9 @@
       "code": "src/Darklands.Cards/Scripts/S090/RebelMarch.cs:51 (RebelMarch.Run)",
       "fix": "",
       "summary": "the bribe line's flag is set from saints-available() (meant for line 2, the prayer, which stays enabled); it also overrides the 0 set just above for the far squads.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-45b1b4",
@@ -1633,7 +1776,9 @@
       "code": "src/Darklands.Cards/Scripts/S090/RebelsBeforeTheFortress.cs:59 (RebelsBeforeTheFortress.Run)",
       "fix": "",
       "summary": "as the original has it, carrying a rope (item 0x3B) greys out the climb with a rope; the test looks inverted.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-f4d25e",
@@ -1643,7 +1788,9 @@
       "code": "src/Darklands.Cards/Scripts/S090/RebelsRallyTheCrowd.cs:43 (RebelsRallyTheCrowd.Run)",
       "fix": "",
       "summary": "the texts of blocks 0 and 1 have no lines 2..5: they read \"2\" to \"5\", so the prayer line is offered there as the text \"2\" (the card oracle's run of the original, card 0xB8: menu 0 [1120001] over the block's \"2|3|4|5\" lines). Kept. In play the card is not reached: it belongs to the politics season, which the original never starts (CityPolitics.SetUpCity)",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-9a79dc",
@@ -1653,7 +1800,9 @@
       "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseAtNight.cs:192 (RevolutionHouseAtNight.KnockAtTheBackDoor)",
       "fix": "",
       "summary": "the standing rises by one on a failure too, as in the original.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-86d79f",
@@ -1663,7 +1812,9 @@
       "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseAtNight.cs:153 (RevolutionHouseAtNight.KnockChance)",
       "fix": "",
       "summary": "the original copies \"Success is assured.\" but returns 0 instead of -1, so the hint shows a chance of 0 (and the member is whatever the register held).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-82b312",
@@ -1673,7 +1824,9 @@
       "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseAtNight.cs:254 (RevolutionHouseAtNight.UseAPotion)",
       "fix": "",
       "summary": "the pop-up handler returns -1 as the \"chance\", and the draw (0..99) is never at most -1: the potion always fails (and, as twice the chance is below the draw, the party then goes to card 1).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-b4fddb",
@@ -1683,7 +1836,9 @@
       "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs:163 (RevolutionHouseByDay.GatherGossip)",
       "fix": "",
       "summary": "gossip at the second house shows text 2 twice: there is no else, so text 2 comes again after texts 2 and 12, as in the original.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-0d7783",
@@ -1693,7 +1848,9 @@
       "code": "src/Darklands.Cards/Scripts/S048/RevolutionHouseByDay.cs:316 (RevolutionHouseByDay.UseAPotion)",
       "fix": "",
       "summary": "the pop-up handler returns -1 as the \"chance\", and the draw (0..99) is never at most -1: the potion always fails, the success branch below never runs.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-7ec55a",
@@ -1718,7 +1875,9 @@
       "code": "src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs:50 (RobberKnightTaskRewarded.Run)",
       "fix": "",
       "summary": "text 6 (the Hanse guide leaves) or 7 is chosen by a coin toss, not by whether the guide came along; nobody is removed.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-166488",
@@ -1728,7 +1887,9 @@
       "code": "src/Darklands.Cards/Scripts/S080/RobberKnightTaskRewarded.cs:59 (RobberKnightTaskRewarded.Run)",
       "fix": "",
       "summary": "text 1 says the Schulz departs from the party whether or not he joined it (RobberKnightTaskOffered); no member is removed here: one who joined stays until his 90 days are up.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-881dd6",
@@ -1738,7 +1899,9 @@
       "code": "src/Darklands.Cards/Scripts/S081/RobberKnightsAudience.cs:98 (RobberKnightsAudience.Fight)",
       "fix": "",
       "summary": "the quest is not resolved on this path: the knight is dead, but no patron ever pays for the quest (card oracle: result 1 with the target slain).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-083b8c",
@@ -1749,6 +1912,8 @@
       "fix": "",
       "summary": "each such approach makes a new 270-day note (the event creator R029+0x2930 takes the first free slot and looks for no earlier note of the kind, R029+0x3144) although the first already says the party is known: a party that tries again and again at one tower leaves one note per try, and enough of them fill the 300 slots of the event table, after which every new event fails with \"EVENT Failure\" (see EventLog.Create). Reproduced as the original; the card's own repeat (the tower card comes round again after a kill) is another row.",
       "status": "kept",
+      "kept": "planned",
+      "planned_for": "a later version",
       "status_note": "An optional fixed rule is planned for a later version."
     },
     {
@@ -1759,7 +1924,9 @@
       "code": "src/Darklands.Cards/Scripts/S073/SallyPortInTheCityWall.cs:38 (SallyPortInTheCityWall.Run)",
       "fix": "",
       "summary": "the text's lines 1, 3 and 5 are \"abandon the horses and ...\" variants the script has no options for (MSGFILES): the lines are numbered in order, so from the second line on each runs another option (the second line climbs without ropes, the sewer-grate line prays, the alchemy line sneaks back), and the last three (pray, bribe, sneak back) do nothing.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-905fee",
@@ -1769,7 +1936,9 @@
       "code": "src/Darklands.Cards/Scripts/S087/SchratsMagicFruit.cs:66 (SchratsMagicFruit.EatTheFruit)",
       "fix": "",
       "summary": "the strength is given before the last text; a game saved at that text holds only the card (DS:A772 = 0xAF), so loading it runs this card again from its menu with the strength kept: the fruit can be eaten again and again (lockstep oracle: save at the text, load, eat: +4 then +8).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-bdd6a8",
@@ -1779,7 +1948,9 @@
       "code": "src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs:60 (SideStreetAtNight.Run)",
       "fix": "",
       "summary": "the main street is always the night one (0x08) and no hour passes: see MainStreetAtNight.Walk.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-ed73b9",
@@ -1789,7 +1960,9 @@
       "code": "src/Darklands.Cards/Scripts/S046/SideStreetAtNight.cs:101 (SideStreetAtNight.Run)",
       "fix": "",
       "summary": "by day, trouble on the way to the grove still leads back to the night grove: after the hour has passed the encounter always returns to card 0x22 (named OtherGateAtNight here), while the clear way and the day side street choose 0x21/0x22 by daylight.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-805211",
@@ -1799,7 +1972,9 @@
       "code": "src/Darklands.Cards/Scripts/S106/SmallCaveUnderTheLedge.cs:199 (SmallCaveUnderTheLedge.FightTheTatzelwurm)",
       "fix": "",
       "summary": "R029 2474 returns how many members were away, not who left: text-slot-chosen-one gets that count, so the text names party member [count], and the test against -1 always holds: the loss text and the Virtue practice come even when nobody was away.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-f40b26",
@@ -1809,7 +1984,9 @@
       "code": "src/Darklands.Cards/Scripts/S067/SneakingThroughTheHall.cs:21 (SneakingThroughTheHall.Run)",
       "fix": "",
       "summary": "the card (R067+0x1ECE) never calls card-run: it only fills card-title and image-buffer (\"common\"), so the screen keeps the previous card's picture and its blocks 6 and 0x0D, and those of every later text, are read from the previous card's message file (the guild's: $Black00, $Sword00 ...), until a member's sheet, the party information or a battle has the card loaded again (R043+0x1E82 and battle-driver's card-run load card-title's texts, \"$Sneak00\"); see NameTheCard.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-f2c259",
@@ -1819,7 +1996,9 @@
       "code": "src/Darklands.Cards/Scripts/S134/SpiderWarehousePoster.cs:149 (SpiderWarehousePoster.EnterTheWarehouse)",
       "fix": "",
       "summary": "the original adds rand(10) Endurance although text 9 says many were bitten; kept as it is (no OriginalBehaviour flag for it).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-72e8eb",
@@ -1829,7 +2008,9 @@
       "code": "src/Darklands.Cards/Scripts/S134/SpiderWarehousePoster.cs:64 (SpiderWarehousePoster.Run)",
       "fix": "",
       "summary": "text 5 has the man say \"I am $NamedOneName.\" and the locals' answer (text 3) names him as $NamedOneName too, but nothing on the way to this card sets that slot: it prints the name the last card or the creation's made-up name left there, and in a program that has made none \"I am .\" (the original's own text expansion in the card oracle, card 0x168); kept, the slot is program-wide here as there (DarklandsGame's card variables)",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-586670",
@@ -1839,7 +2020,9 @@
       "code": "src/Darklands.Cards/Scripts/S128/StrangerBringsAMob.cs:86 (StrangerBringsAMob.FightAWave)",
       "fix": "",
       "summary": "the offer's option lines are never switched on (R128+0x0806 cleared card-option-enabled[] and the menu loop that copies the flags has not run yet), so the box offers nothing to choose.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-5781dc",
@@ -1864,7 +2047,9 @@
       "code": "src/Darklands.Cards/Scripts/S118/TemplarWritingDesk.cs:98 (TemplarWritingDesk.LearnAFormula)",
       "fix": "",
       "summary": "the search tests known-recipes[m][n / 3] && 1 << n % 3 (logical, not bitwise): it skips any candidate whose group of three has any formula known, not just the candidate itself. If all groups do, the first is learnt.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-2fec94",
@@ -1889,7 +2074,9 @@
       "code": "src/Darklands.Cards/Scripts/S077/VillageSchulz.cs:133 (VillageSchulz.AskForHelp)",
       "fix": "",
       "summary": "a full party gets text 6 (\"Please accept this florin\") but no florin; the low-standing branch adds it.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-a36b44",
@@ -2014,7 +2201,9 @@
       "code": "src/Darklands.Core/Events/EventLog.cs:152 (EventLog.Create)",
       "fix": "",
       "summary": "\"forever\" events end on 31 December 1499: 9999 hours is the fixed end 23:00 31.12.1499, not an open end, so on 1 January 1500 every such event expires (a quest clears its facts) and one created later expires at the next expiry pass; the witches' sabbat quest and its planned sabbat end for good.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-65b0bf",
@@ -2025,6 +2214,7 @@
       "fix": "",
       "summary": "the table has 300 slots and only an event's end frees one; nothing limits how many notes a repeated action makes (the tower notes of RobberKnightsTower, R029+0x2930), so a long game can fill the table. With no free slot R029+0x3144 shows the message \"EVENT Failure\" and the creator is told -1: the new event is lost (a quest does not start, a fact is not recorded) and the caller goes on as if it had been made (for a few callers it then writes through the -1 slot; see DIVERGENCE_REVIEW). A full table is reproduced (the ev300 sessions).",
       "status": "kept",
+      "kept": "original",
       "status_note": "300 live events is not a realistic state without such a repeating source; the rows of the sources are the ones to fix"
     },
     {
@@ -2110,7 +2300,9 @@
       "code": "src/Darklands.Simulation/BarterSession.cs:100 (BarterSession.Purchase)",
       "fix": "",
       "summary": "a click lights any of the four shop rows (R032+0x0000: DS:8832 = (y - 0x55) >> 3), also one past a shorter list's end; P then buys DS:86A2[row], the code an earlier, longer listing of this run of the game left there (item 0 before any), at this shop's price and quality (local/batch/c2stale/barter_probe.py: with 1 item listed and row 3, R032+0x0F60 prices, rates and adds DS:86A2[3]).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-9d2829",
@@ -2150,7 +2342,9 @@
       "code": "src/Darklands.Core/Rules/Brewing.cs:170 (BrewingBench.TakeFromParty)",
       "fix": "",
       "summary": "the stack that slides into slot j is skipped (j still goes up), and whatever is still owed when the loop ends is forgotten: a batch whose ingredient is spread over several stacks costs only part of it.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-c0e7af",
@@ -2175,7 +2369,9 @@
       "code": "src/Darklands.Core/Rules/CampStay.cs:551 (CampStay.GrowRisk)",
       "fix": "",
       "summary": "the weapon-skill test reads +0x57, +0x5C, +0x59, +0x5A, +0x5B, +0x5D: Impact Weapons (+0x58) is not among them.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-630527",
@@ -2185,7 +2381,9 @@
       "code": "src/Darklands.Core/Rules/CampStay.cs:184 (CampStay.Teacher)",
       "fix": "",
       "summary": "event-search (R029+0x3B62, called at R036+0x156E and by key T and the day's cost) returns the lowest matching slot: with two teachers of one skill here (the alchemist and the university both teach Alchemy) the one in the lower slot always gives the lesson, its fee and its level, whichever row is chosen.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-459e15",
@@ -2210,7 +2408,9 @@
       "code": "src/Darklands.Core/Characters/Creation/CharacterCreation.cs:295 (CharacterCreation.Back)",
       "fix": "",
       "summary": "Esc from the childhood attributes goes back to the background list at age 15; a background row then serves the adult occupation of that number (Recruit..Knight), as in the original.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-af3f91",
@@ -2220,7 +2420,9 @@
       "code": "src/Darklands.Core/Rules/CityPolitics.cs:88 (CityPolitics.ConflictOutcome)",
       "fix": "",
       "summary": "open-quest-resolve (R029+0x3E06, called at R039+0x0F3E) clears the group's facts here, the pacts 0x24 and 0x25 included, before the branches test them (place-flag, R039+0x0F77 and after): with the politics quest under way the pact branches never run.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-ea8f8b",
@@ -2230,7 +2432,9 @@
       "code": "src/Darklands.Core/Rules/CityPolitics.cs:225 (CityPolitics.DailyPolitics)",
       "fix": "",
       "summary": "place-side-read/place-side-write and side-*-share work on location-now, not the event's city (kept).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-8bb85e",
@@ -2240,7 +2444,9 @@
       "code": "src/Darklands.Core/Rules/CityPolitics.cs:247 (CityPolitics.DailyPolitics)",
       "fix": "",
       "summary": "setup makes no fact 0 (the leaning); the scan (EventLog.Next) finds the politics quest, whose value is the city's number, so the leaning is that number: 1 is read as \"leaning 1\" for the city numbered 1, anything else but -1 and 1 as \"none\".",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-bcf989",
@@ -2250,7 +2456,9 @@
       "code": "src/Darklands.Core/Rules/CityPolitics.cs:274 (CityPolitics.DailyPolitics)",
       "fix": "",
       "summary": "the unrest (fact 0x15 or 0x16) lasts 0x1E0 = 480 hours (20 days); it is created again, as one more event, every seventh day its test holds, while an earlier one still runs; and it has no expiry handler (0): nothing settles it but a card the party meets in the city. Kept; never reached in the original's play (no politics season starts: SetUpCity).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-032561",
@@ -2260,7 +2468,9 @@
       "code": "src/Darklands.Core/Rules/CityPolitics.cs:176 (CityPolitics.SetUpCity)",
       "fix": "",
       "summary": "the facts made here are 0xC, 6, 7, 0x17, 0x14, 3, 5, 4, 9, 0xA, 0x23, 1 and 2 (R039+0x0558): none of type 8, the guild secret the guild cards (R062..R065) clear and read, so that fact never exists.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-ae5599",
@@ -2270,7 +2480,9 @@
       "code": "src/Darklands.Core/Rules/CityPolitics.cs:178 (CityPolitics.SetUpCity)",
       "fix": "",
       "summary": "fact 0x17 (the guild the agitators meet in, a bit 1 << d for the first d from a random one with place-query(loc, d + 3)) can be d = 0, the local merchants (place-query 3), whom no guild card asks for: the guild cards compare it with 2, 4, 8, 0x10, 0x20, 0x40, so in such a city no guild master leads the party to the agitators (kept).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-074e99",
@@ -2280,7 +2492,9 @@
       "code": "src/Darklands.Core/Rules/DayJobs.cs:65 (DayJobs.static)",
       "fix": "",
       "summary": "the second contents test is written `!otherContents & city.Contents`, so a job with OtherContents != 0 is never open.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-047d71",
@@ -2350,7 +2564,9 @@
       "code": "src/Darklands.Core/Rules/Inventory.cs:234 (Inventory.AddStack)",
       "fix": "",
       "summary": "a 65th stack is dropped without a word (quest items too): nothing tries another member, and the callers do not test the pack.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-b28ef4",
@@ -2435,7 +2651,9 @@
       "code": "src/Darklands.Core/Rules/LocationRules.cs:374 (LocationRules.FarOfType)",
       "fix": "",
       "summary": "only the icon is tested: a pagan altar the party has purged (its cards closed, 0x62: PaganAltarOnTheHill) is still chosen as an errand's site, which can then never be done; NearestOfType's flag-4 test does not catch it either.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-55afd6",
@@ -2475,7 +2693,9 @@
       "code": "src/Darklands.Core/Rules/LootSharing.cs:34 (LootSharing.ReplaceFallenLeader)",
       "fix": "",
       "summary": "the second test reads party[leader] instead of party[i] (as in the source; loot-split-entry is byte-matched): reproduced, no fix flag.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-a84745",
@@ -2650,7 +2870,9 @@
       "code": "src/Darklands.Core/Rules/PotionEffects.cs:86 (PotionEffects.Drink)",
       "fix": "",
       "summary": "Strongedge and Great Power record the pack index as the bonus event's type (Deadly Blade records the potion code).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-555b7a",
@@ -2720,7 +2942,9 @@
       "code": "src/Darklands.Core/Rules/Quests.cs:360 (Quests.StartQuest3)",
       "fix": "",
       "summary": "the givers pass the nearest castle not burnt (closest-place-of-kind R030+0x2842, icon 2, e.g. R050+0x2383..0x23C0); with every castle burnt it answers the party's own place (R030+0x28D4..0x28E9), so the task names a knight at the giver's own town, who cannot be found. The monthly rebuild (R029+0x281C, every third month one burnt castle) is the only way castles come back.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-2d0c3e",
@@ -2730,7 +2954,9 @@
       "code": "src/Darklands.Core/Rules/Quests.cs:370 (Quests.StartQuest3)",
       "fix": "",
       "summary": "a task already given about this castle (any giver: the find R039+0x10C7 passes -1 for owner and type) only raises that task's value and level; a second task is still created (R039+0x10E3..0x10FD), without value, level or detail, with its own 9998 hours: the same knight is asked for twice, with two deadlines.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-09130e",
@@ -2755,7 +2981,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:216 (SaintBook.PragueStanding)",
       "fix": "",
       "summary": "in Prague the standing goes to u, a local the function never sets (165C:42D4 pushes [bp-2]; its frame's other words are the what-table), not to Prague: Prague's own standing never changes by this saint.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-537f55",
@@ -2795,7 +3023,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:588 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) gives Endurance as \"healing only\"; the code raises it for a day (stat-temporary-boost), past its maximum when unhurt, and takes it back when the day ends (so do St.Agatha and St.Anthony).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-22d300",
@@ -2805,7 +3035,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:593 (SaintBook.new)",
       "fix": "",
       "summary": "Endurance \"healing only\" by the text (DARKLAND.SNT), a day's boost in the code (see St.Adrian).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-747355",
@@ -2830,7 +3062,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:628 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) heals \"a small amount of lost Strength and a fair amount of lost Endurance\"; the code raises both for a day (stat-temporary-boost), past their maxima when unhurt (see St.Adrian).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-defa50",
@@ -2840,7 +3074,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:633 (SaintBook.new)",
       "fix": "",
       "summary": "her text (DARKLAND.SNT) also \"prevents death from wounds for a period (strength never goes below 1)\": nothing records it, and damage-resolve (R014+0xAE1E, 18BF:098E) lets Strength fall to 0 (dead) in a real fight whoever prayed to her.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-315695",
@@ -2880,7 +3116,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:681 (SaintBook.new)",
       "fix": "",
       "summary": "the quality is raised for good and on metal armour too (the text, DARKLAND.SNT: \"all non-metal armor\"), with no event (MendArmor); worn pieces are matched to their pack stacks by type and quality (Inventory.Unequip), so a mended piece no longer matches its stack: taking that piece out of the pack (Inventory.TakeAt, RemoveStackAt) leaves the armour worn.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-44e795",
@@ -2890,7 +3128,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:694 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) also restores \"a small amount of Endurance\"; the code heals Strength only.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-5eb6aa",
@@ -2915,7 +3155,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:713 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"increases the party speed, but not the frequency of encounters\"; the code starts event 0x4F here for a week, the kind that spares the party an ambush (Footpads), as St.Genevieve's does: no speed.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-243faa",
@@ -2955,7 +3197,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:738 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"may improve edged weapons, hammers, maces, halberds, crossbows and handguns\"; the code touches no weapon (no quality, no skill).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-f32e0e",
@@ -2995,7 +3239,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:772 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"may add to local reputation in Poland and Austria\"; the code (case 8, R039+0x4B52..0x4B63) adds it only in Passau, Salzburg, Linz, Steyr, Wien and Graz: no Polish town (Breslau, Bromberg, Elbing ...) is in the list.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-3947bd",
@@ -3005,7 +3251,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:777 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) gives Endurance, Perception, Charisma, Speak Common and \"a very great increase to Virtue\", and may cost 10% of the cash; the code heals, adds Healing, Artifice and Woodwise as St.Thomas the Apostle's text does, and gives no Virtue and takes no money.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-f995af",
@@ -3015,7 +3263,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:788 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"may improve the quality of weapons and armor\"; the code changes no quality.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-ec67c9",
@@ -3025,7 +3275,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:792 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) also gives \"a modest increase to Charisma\"; the code gives none.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-f2531c",
@@ -3035,7 +3287,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:799 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) gives \"a small increase to Streetwise\" and \"a tremendous increase to Woodwise\", and money if needed; the code swaps them (Streetwise 50..89, Woodwise 5..9) and gives no money.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-41e624",
@@ -3045,7 +3299,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:815 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) also \"heals a modest amount of Strength and Endurance\"; the code heals nothing.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-7b1d83",
@@ -3055,7 +3311,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:825 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"sometimes your local reputation\" and visions near the Rhine; the code (case 8, R039+0x5932) only raises Perception (one R029+0x4C04 call), nothing touches reputation.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-2e94a4",
@@ -3065,7 +3323,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:839 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"causes a temporary loss of a small amount of Intelligence\"; the code lowers nothing (and heals Endurance and Strength, which the text does not give).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-cced91",
@@ -3075,7 +3335,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:855 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"enhances ALL skills\"; the code leaves out the seven weapon skills and Riding.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-64dd08",
@@ -3085,7 +3347,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:862 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) gives Charisma \"inside a city\"; the code gives it everywhere.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-48bb81",
@@ -3095,7 +3359,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:866 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) improves \"every skill by a modest amount\"; the code raises only the equipped weapons' skills (WeaponSkills) of the seven, and not Riding.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-7fe039",
@@ -3105,7 +3371,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:885 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"may increase the quality of one character's weapons\"; the code changes no quality.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-d7771e",
@@ -3115,7 +3383,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:893 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT): \"Sharing her ecstasies in prayer costs Endurance\"; the code raises Endurance for a day.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-38e50e",
@@ -3125,7 +3395,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:897 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) also improves \"the flame resistance of one person's armor\"; the code sets no charm.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-57b386",
@@ -3135,7 +3407,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:914 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) heals injuries \"provided the character is wearing some armor\"; the code (case 8, R039+0x70CC) heals Endurance and Strength with no look at the armour (no test before the two R029+0x08F2 calls).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-06bdba",
@@ -3145,7 +3419,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:922 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"may improve the quality of any edged weapons carried\"; the code changes no quality.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-723764",
@@ -3215,7 +3491,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:972 (SaintBook.new)",
       "fix": "",
       "summary": "the helps of the two Pauls are mixed up: St.Paul gets R039+0x7C6A, whose feast day (66) and help are those DARKLAND.SNT gives St.Paul the Simple; St.Paul the Simple (106) gets R039+0x7D0C, a copy of St.Thomas Aquinas's help (R039+0x8B58); the help described for St.Paul is R039+0x9578, which no saint number reaches (Z-9318d7).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-44772a",
@@ -3240,7 +3518,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:1009 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) also gives \"a modest increase to all other weapon skills\"; the code raises Bows only.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-b8a1ad",
@@ -3250,7 +3530,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:1013 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"can increase local reputation in Poland and Cracow\"; the code changes no standing.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-bf6543",
@@ -3290,7 +3572,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:1054 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"There is risk that the invoker will lose some Endurance\"; the code (case 8, R039+0x8E62..0x8EAB) raises Charisma and Agility and sets the event, and loses no Endurance.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-29f615",
@@ -3300,7 +3584,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:1062 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"may double party travel speed\"; the code starts event 0x4F here for a week, the kind that spares the party an ambush (see St.Drogo): no speed.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-e64add",
@@ -3310,7 +3596,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:1071 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"can enhance local reputation in northern Germany\"; the code changes no standing.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-61d9a9",
@@ -3320,7 +3608,9 @@
       "code": "src/Darklands.Core/Rules/SaintBook.cs:1075 (SaintBook.new)",
       "fix": "",
       "summary": "the text (DARKLAND.SNT) \"enhances local reputation in villages and with nobility\"; the code changes no standing.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-2ac4c7",
@@ -3331,6 +3621,8 @@
       "fix": "",
       "summary": "a prayer that does not choose a member (the saint's use bit for the screen's mode is clear, so the P line reads \"for the entire party\", R034+0x022C / R034+0x06E2; the target DS:89EA is set to -1 at R034+0x06AC) is helped for -1, which the saint routines read as the leader, while the divine favor is spent by the member who prayed, with his chance: a member who is not the leader prays and the leader gets the help (a boosted weapon skill, for instance). Reproduced as the original.",
       "status": "kept",
+      "kept": "planned",
+      "planned_for": "a later version",
       "status_note": "An optional fixed rule is planned for a later version."
     },
     {
@@ -3341,7 +3633,9 @@
       "code": "src/Darklands.Core/Rules/SaintPrayer.cs:69 (SaintPrayer.Listed)",
       "fix": "",
       "summary": "an unlisted slot gets a prayer screen: the last formula's name, a garbage feast day and picture (SaintPrayerScreen), \"Success: 99\", no Divine Favor offered, and P prays with the screen's font word as the chance (UnlistedChance).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-94efea",
@@ -3366,7 +3660,9 @@
       "code": "src/Darklands.Core/Rules/Storing.cs:26 (Storing.AddOne)",
       "fix": "",
       "summary": "the count has no limit: the 256th item of one kind makes it 0, and the stored items are lost.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-2cf199",
@@ -3376,7 +3672,9 @@
       "code": "src/Darklands.Core/Rules/Storing.cs:84 (Storing.Get)",
       "fix": "",
       "summary": "taking from an inn store into a full pack loses the item: the store entry gives it up whatever AddStack did, and with 64 stacks and none that the item joins, AddStack adds nothing.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-fd421f",
@@ -3386,7 +3684,9 @@
       "code": "src/Darklands.Core/Rules/Trading.cs:321 (Trading.Buy)",
       "fix": "",
       "summary": "buying into a full pack loses the money: the price is paid before the item is added and the screen does not test the pack, so with 64 stacks and none that the item joins, AddStack adds nothing and the money is not given back.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-700b91",
@@ -3412,6 +3712,7 @@
       "fix": "",
       "summary": "only the level SHOWN is drawn and has hot spots (R014+0x719E, R014+0x99F6): a member who is pending for order mode (DS:D6F1 / DS:D6ED) and has left the shown level opens order mode later, whenever he is drawn again (R014+0x0F58). Kept as the original (party-split audit row 22).",
       "status": "kept",
+      "kept": "original",
       "status_note": "Display only: his order mode opens when he is drawn again"
     },
     {
@@ -3437,7 +3738,9 @@
       "code": "src/Darklands.Presentation/Graphics/CardTextLayout.cs:175 (CardTextLayout.Lay)",
       "fix": "",
       "summary": "the 0x01 / 0x13 branches advance the cursor twice, so a text that ends right after a conditional marker has its zero skipped and the loop runs on past the text's end (reachable in play: card $situa00 block 4 ends with 0x13); what is drawn then is undefined memory (D-0d3a38), so the rewrite registers it and stops at the text's end.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-bdb8b5",
@@ -3522,7 +3825,9 @@
       "code": "src/Darklands.Presentation/DarklandsGame.cs:926 (DarklandsGame.FightTheBattle)",
       "fix": "",
       "summary": "party-member-erase-overlay-entry runs while the events are in events.tmp, so a member who died in the battle keeps the term and \"has left\" events (kinds 0x43/0x47) it would cancel: they come back with the table.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-14d327",
@@ -3638,6 +3943,8 @@
       "fix": "",
       "summary": "R030+0x01EB..0x0220: with x - 8 < 0 the marker x is 0x82 - (x - 8), one pixel per missing tile instead of 16, and the view column is 0; the party that leaves a place whose column is below 8 stands 2 to 5 tiles east of it (a column of 3 gives 8, a column of 6 gives 8 as well: 0x82 + 5 and 0x82 + 2 pixels read as tile 8) once the map runs (each pass of R030+0x0C44 takes the party's cell from the marker). In the shipped data the places are Nancy and Elberg (their exit points, DARKLAND.CTY, columns 6 and 6) and Valkenberg, Tongeren, Gemert, Helmond, Limberg, Spa and Briey (DARKLAND.LOC columns 5, 5, 5, 3, 6, 3, 3); a column of exactly 8 (Moresnet) is exact. Reproduced as the original.",
       "status": "kept",
+      "kept": "planned",
+      "planned_for": "a later version",
       "status_note": "An optional fixed rule is planned for a later version."
     },
     {
@@ -3648,7 +3955,9 @@
       "code": "src/Darklands.Presentation/OverlandScreen.cs:667 (OverlandScreen.Scroll)",
       "fix": "",
       "summary": "R030+0x1133..0x1154 sets DS:286E to the last 0x83 rows without reading them (no call of R030+0x1DD4 on this path): when the buffer's top was not already there (a top of 0x318 from world-map-start, the party walking south), the row buffer keeps the rows from the old top and the map drawn (and the cells read) from it are (height - 0x83 - old top) rows north of the view's registers until a scroll reads the rows again. Reproduced (map.Rows is left as it is).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-63df1f",
@@ -3703,7 +4012,9 @@
       "code": "src/Darklands.Simulation/Overland/CellBuffer.cs:111 (CellBuffer.CampWatch)",
       "fix": "",
       "summary": "the block is read through the buffer's flat layout with no bounds check (R030+0x261D..0x2639): a column past 18 is the next row's cell (col + i - 19 of row + j + 1: the west side of the window, one row down) and a row past 49 is the bytes after the buffer (zeros and the stale icons of Fill, then the party icon table). The marker's column is up to 16 and its row up to 47, so up to 9 columns wrap and up to 7 rows fall past the buffer. Reproduced: a settlement there changes the bonus; one in the true cells beyond is not seen.",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-c42c01",
@@ -3713,7 +4024,9 @@
       "code": "src/Darklands.Simulation/Overland/CellBuffer.cs:49 (CellBuffer.Fill)",
       "fix": "",
       "summary": "the icon loop's bounds are one row and one column too wide: an icon in column col + 18 is written at G[y - tope][19], which is G[y - tope + 1][0] (the next row's first cell, over its terrain, or past the buffer for the last row), and one in row tope + 50 at G[50][..], the bytes after the buffer, which no fill clears. Reproduced (the camp watch and the party drawing's masks read both).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-79b8e3",
@@ -3723,7 +4036,9 @@
       "code": "src/Darklands.Simulation/Overland/OverlandTravel.cs:167 (OverlandTravel.Step)",
       "fix": "",
       "summary": "the place entered is the first record by index inside the reach (R030+0x1471..0x14CA, no distance test), not the nearest: with the shipped DARKLAND.LOC three places can never be entered by stepping, 149 Simmern (147 Geldern is taken), 197 Lauf (178 Rammelsburg, four tiles off) and 297 Putten (127 Putten, two rows off).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     },
     {
       "id": "B-b69cb8",
@@ -3733,7 +4048,9 @@
       "code": "src/Darklands.Simulation/Overland/RowBuffer.cs:54 (RowBuffer.Load)",
       "fix": "",
       "summary": "scrolling up moves d slots, not 0x83 - d: slots 2d .. 0x82 keep the rows they held, d rows further down the map than their new place. With the scroll's d = 0x41 only slot 0x82 is stale; when the buffer's top is clamped to row 0 (old top 0x18 or 0x30 from world-map-start, d = old) the rows from slot 2d on are 0x18 / 0x30 rows off until the next scroll down reads them again. Reproduced: the map drawing (and the cell reads of the step and the camp) show those rows (checked by direct calls of 1dd4 in the original).",
-      "status": "kept"
+      "status": "kept",
+      "kept": "undecided",
+      "status_note": "Not decided yet: the remaining original bugs are reviewed during 1.3."
     }
   ],
   "dormant_counts": [
@@ -5729,7 +6046,7 @@
       "affected": "",
       "disposition": "",
       "original_units": "",
-      "summary": "Status: byte-confirmed behavior; possible original bug, defect classification pending. R25 owner `[0A84,0BE4)` (original EXE `[54DA4,54F04)`, SHA256 `70DDC4CBF52145D75ED347ACDD294CFE139CED4EFA6B49ACF38B226336C7AA02`) checks FILE+6 bit10 at0AC8, ignores fread's result after0AD7, and compares the partially overwritten fourteen-byte local record at0AE7. A mismatch loops back to the flag test; initially terminal FILE state skips read and compare. Close0AF4 precedes size reads atBP-12h/-10h/-0Eh and their ordered reservations. Thus absent or short unmatched TACANIM records can use inherited allocation size bytes, rather than returning a lookup failure. No failed-open/read owner result is inferred from this behavior.\n\nThis appears anomalous because resource absence can affect allocation sizes through unrelated stack history. An upstream guaranteed matching record or restricted resource contract may explain ordinary safety; neither licenses zeroing the inherited words. Rewrite disposition: replicate in isolated Lane-A research with explicit inherited scratch/FILE inputs; production unchanged. Unbound bytes stop at their first actual consumer, preserving close and any earlier reservation publication. Native open/read error-state continuation remains an explicit typed stop. The campaign's controlled original comparison and tests are linked in [the current report](research/COMBAT_READER_STARTUP_CLOSURE_CAMPAIGN.md). Controlled malformed-resource inputs do not establish natural reachability.",
+      "summary": "Status: byte-confirmed behavior; possible original bug, defect classification pending. R25 owner `[0A84,0BE4)` (original EXE `[54DA4,54F04)`, SHA256 `70DDC4CBF52145D75ED347ACDD294CFE139CED4EFA6B49ACF38B226336C7AA02`) checks FILE+6 bit10 at0AC8, ignores fread's result after0AD7, and compares the partially overwritten fourteen-byte local record at0AE7. A mismatch loops back to the flag test; initially terminal FILE state skips read and compare. Close0AF4 precedes size reads atBP-12h/-10h/-0Eh and their ordered reservations. Thus absent or short unmatched TACANIM records can use inherited allocation size bytes, rather than returning a lookup failure. No failed-open/read owner result is inferred from this behavior.\n\nThis appears anomalous because resource absence can affect allocation sizes through unrelated stack history. An upstream guaranteed matching record or restricted resource contract may explain ordinary safety; neither licenses zeroing the inherited words. Rewrite disposition: replicate in isolated Lane-A research with explicit inherited scratch/FILE inputs; production unchanged. Unbound bytes stop at their first actual consumer, preserving close and any earlier reservation publication. Native open/read error-state continuation remains an explicit typed stop. The campaign's controlled original comparison and tests are in the project's research notes. Controlled malformed-resource inputs do not establish natural reachability.",
       "check": {
         "verdict": "covered",
         "label": "In the registers",

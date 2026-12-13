@@ -1,9 +1,9 @@
 <dl class="drp-format-meta">
   {{ with .Get "ext"         }}<dt>Extension</dt><dd>{{ . | safeHTML }}</dd>{{ end }}
   {{ with .Get "location"    }}<dt>Location</dt><dd>{{ . | safeHTML }}</dd>{{ end }}
-  {{ with .Get "endian"      }}<dt>Byte order</dt><dd>{{ . }}</dd>{{ end }}
-  {{ with .Get "size"        }}<dt>Size</dt><dd>{{ . }}</dd>{{ end }}
-  {{ with .Get "compression" }}<dt>Compression</dt><dd>{{ . }}</dd>{{ end }}
+  {{ with .Get "endian"      }}<dt>Byte order</dt><dd>{{ . | safeHTML }}</dd>{{ end }}
+  {{ with .Get "size"        }}<dt>Size</dt><dd>{{ . | safeHTML }}</dd>{{ end }}
+  {{ with .Get "compression" }}<dt>Compression</dt><dd>{{ . | safeHTML }}</dd>{{ end }}
   {{ with .Get "magic"       }}<dt>Magic</dt><dd>{{ . | safeHTML }}</dd>{{ end }}
   {{ with .Get "status"      }}
   <dt>Status</dt><dd>

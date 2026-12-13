@@ -1,0 +1,32 @@
+{{- /*
+  The chapters of the Darklands FAQ as a grid of cards, for the FAQ's front page.
+  Each card: a picture, the chapter number, its title, its description (front matter)
+  and the number of entries (the h3 headings of the chapter).
+  The pictures are listed here by chapter file name; a chapter without one gets none.
+*/ -}}
+{{- $art := dict
+  "background" "s1-nuremberg-1493.jpg"
+  "technical" "s2-main-menu.png"
+  "general" "s3-city-square.png"
+  "quests" "s4-dragon.png"
+  "miscellany" "s5-church.png"
+  "hint-book" "s6-templar.png"
+  "revisions" "s1-inkwell.png"
+  "checked" "s2-book.png"
+-}}
+<div class="dlq-chapters">
+{{- range .Page.Pages.ByWeight }}
+  {{- $num := "" }}{{ $title := .Title }}
+  {{- with findRESubmatch `^(\d+)\s+(.*)$` .Title 1 }}{{ $num = index (index . 0) 1 }}{{ $title = index (index . 0) 2 }}{{ end }}
+  {{- $n := 0 }}{{ range .Fragments.Headings }}{{ range .Headings }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+  <a class="dlq-chapter" href="{{ .RelPermalink }}">
+    {{- with index $art .File.ContentBaseName }}<img src="/images/faq/{{ . }}" alt="" loading="lazy">{{ end }}
+    <span class="dlq-body">
+      <span class="dlq-num">{{ with $num }}Chapter {{ . }}{{ else }}Appendix{{ end }}</span>
+      <strong>{{ $title }}</strong>
+      <span class="dlq-desc">{{ .Description }}</span>
+      {{- if gt $n 0 }}<span class="dlq-count">{{ $n }} entries</span>{{ end }}
+    </span>
+  </a>
+{{- end }}
+</div>

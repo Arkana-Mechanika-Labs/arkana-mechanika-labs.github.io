@@ -16,7 +16,7 @@ type: dlpage
     <div class="dl-kicker">A restoration</div>
     <h2 class="dl-title">Covert Action</h2>
     <p>Sid Meier's Covert Action (1990) rewritten in C# as a native Windows program, faithful to the original. Bring your own copy of the game.</p>
-    <span class="dlp-go">Version 1.3.1 on GitHub ↗</span>
+    <span class="dlp-go">Version 1.4.0 on GitHub ↗</span>
   </a>
   <a class="dlp-project" href="https://assetstore.unity.com/packages/slug/397892" target="_blank" rel="noopener noreferrer">
     <img class="dlp-thumb" src="/images/projects/rpg-combat-toolkit.jpg" alt="The RPG Combat Toolkit logo" width="160" height="120" loading="lazy">
