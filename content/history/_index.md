@@ -118,7 +118,50 @@ type: dlpage
       <p class="dlp-soon"><a href="https://youtu.be/DM8PyCmnhZY" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a> · The sources, pictures and music are listed under the video.</p>
     </div>
   </article>
+  <article class="dlp-episode">
+    <div class="dlh-player dl-frame" data-yt="stD6Q8fK1L8" data-title="A History of Darklands, Part 6: After MicroProse" role="button" tabindex="0" aria-label="Play part 6 (loads YouTube)">
+      <img class="smooth" src="/images/history/part6-portcullis.png" alt="" loading="lazy">
+      <button type="button" aria-hidden="true" tabindex="-1">▶</button>
+      <span class="note">Plays from YouTube once you click</span>
+    </div>
+    <div>
+      <div class="dl-kicker">Part 6 · 8 minutes · out now</div>
+      <h2 class="dl-title">After MicroProse</h2>
+      <p>Seventeen years, 1993 to 2010, in which nobody sold Darklands, few could run it, and its players would not let it go: the takeover of MicroProse by Spectrum HoloByte, the CD-ROM without its copy-protection symbols, the owners who passed the rights along, the players’ talks with Hasbro, the abandonware quarrel, the long fight with DOS memory before DOSBox, the designer’s first interview, and a box nobody knew about.</p>
+      <ol class="dlp-chapters">
+        <li><a href="https://youtu.be/stD6Q8fK1L8?t=51" target="_blank" rel="noopener noreferrer">The takeover</a> <span class="dlp-time">0:51</span></li>
+        <li><a href="https://youtu.be/stD6Q8fK1L8?t=137" target="_blank" rel="noopener noreferrer">The disc without the symbols</a> <span class="dlp-time">2:17</span></li>
+        <li><a href="https://youtu.be/stD6Q8fK1L8?t=182" target="_blank" rel="noopener noreferrer">A game nobody sold</a> <span class="dlp-time">3:02</span></li>
+        <li><a href="https://youtu.be/stD6Q8fK1L8?t=254" target="_blank" rel="noopener noreferrer">Abandonware</a> <span class="dlp-time">4:14</span></li>
+        <li><a href="https://youtu.be/stD6Q8fK1L8?t=333" target="_blank" rel="noopener noreferrer">Running it at all</a> <span class="dlp-time">5:33</span></li>
+        <li><a href="https://youtu.be/stD6Q8fK1L8?t=384" target="_blank" rel="noopener noreferrer">The designer reappears</a> <span class="dlp-time">6:24</span></li>
+        <li><a href="https://youtu.be/stD6Q8fK1L8?t=427" target="_blank" rel="noopener noreferrer">The box nobody knew about</a> <span class="dlp-time">7:07</span></li>
+      </ol>
+      <p class="dlp-soon"><a href="https://youtu.be/stD6Q8fK1L8" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a> · The sources, pictures and music are listed under the video.</p>
+    </div>
+  </article>
+  <article class="dlp-episode">
+    <div class="dlh-player dl-frame" data-yt="4hfuNTC0jcM" data-title="A History of Darklands, Part 7: The Players Keep It Alive" role="button" tabindex="0" aria-label="Play part 7 (loads YouTube)">
+      <img class="smooth" src="/images/history/part7-townswoman.png" alt="" loading="lazy">
+      <button type="button" aria-hidden="true" tabindex="-1">▶</button>
+      <span class="note">Plays from YouTube once you click</span>
+    </div>
+    <div>
+      <div class="dl-kicker">Part 7 · 8 minutes · out now</div>
+      <h2 class="dl-title">The Players Keep It Alive</h2>
+      <p>The players who kept the game going for twenty years, from the first Usenet posts to a mailing list that is still running: the FAQ of 1995, Matt Wirkkala’s darklands.net, the list and its thousands of messages, the players who took the game’s files apart without its source code, the remakes that blazed and fizzled, the quiet years, and the move to groups.io in 2019. In memory of Marc “Merle” Wallace (1971–2013).</p>
+      <ol class="dlp-chapters">
+        <li><a href="https://youtu.be/4hfuNTC0jcM?t=50" target="_blank" rel="noopener noreferrer">The FAQ</a> <span class="dlp-time">0:50</span></li>
+        <li><a href="https://youtu.be/4hfuNTC0jcM?t=138" target="_blank" rel="noopener noreferrer">darklands.net</a> <span class="dlp-time">2:18</span></li>
+        <li><a href="https://youtu.be/4hfuNTC0jcM?t=183" target="_blank" rel="noopener noreferrer">The list</a> <span class="dlp-time">3:03</span></li>
+        <li><a href="https://youtu.be/4hfuNTC0jcM?t=252" target="_blank" rel="noopener noreferrer">Taking it apart</a> <span class="dlp-time">4:12</span></li>
+        <li><a href="https://youtu.be/4hfuNTC0jcM?t=338" target="_blank" rel="noopener noreferrer">Remakes that fizzled</a> <span class="dlp-time">5:38</span></li>
+        <li><a href="https://youtu.be/4hfuNTC0jcM?t=387" target="_blank" rel="noopener noreferrer">The quiet years</a> <span class="dlp-time">6:27</span></li>
+      </ol>
+      <p class="dlp-soon"><a href="https://youtu.be/4hfuNTC0jcM" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a> · The sources, pictures and music are listed under the video.</p>
+    </div>
+  </article>
   <article class="dlp-episode dlp-later">
-    <div><div class="dl-kicker">Later parts</div><p>Part 6, <em>After MicroProse</em>, comes next: the takeover, the CD-ROM, a game that nobody sold, and the players who kept it running anyway.</p></div>
+    <div><div class="dl-kicker">Later parts</div><p>Part 8, <em>The Designers Return</em>, comes next: Darklands back on sale, and the people who made it talking to its players again.</p></div>
   </article>
 </div>
