@@ -1,6 +1,6 @@
 ---
 title: Walpurgis
-description: MicroProse's 1992 role-playing game Darklands, rebuilt in C# to run on today's Windows and to play exactly like the original. Version 1.2 is out.
+description: Walpurgis is an unofficial fan-made engine for playing Darklands on Windows and Linux. It requires your own copy of Darklands 483.07.
 toc: false
 width: wide
 params:

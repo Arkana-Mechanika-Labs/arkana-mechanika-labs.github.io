@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="ams-neon" x2=".25" y2="1">
+<stop stop-color="#0b0f2c"/>
+<stop offset=".45" stop-color="#513385"/>
+<stop offset=".78" stop-color="#ec588d"/>
+<stop offset="1" stop-color="#f89768"/>
+</linearGradient>
+<pattern id="ams-stars" width="104" height="73" patternUnits="userSpaceOnUse">
+<g fill="#e1fff6">
+<circle cx="11" cy="6" r=".75"/>
+<circle cx="77" cy="23" r=".8"/>
+<circle cx="38" cy="54" r=".9"/>
+<circle cx="7" cy="60" r="1.2"/>
+<path d="m60 31 1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/>
+</g>
+</pattern>
+<linearGradient id="ams-satellite" x1=".85" x2=".1" y2=".85">
+<stop stop-color="#f5a1b3"/>
+<stop offset=".24" stop-color="#884d96"/>
+<stop offset=".86" stop-color="#252046"/>
+</linearGradient>
+<g id="ams-highrise">
+<path fill="#151637" d="M0 0v-130l6-8v-24h3v-28h2v43h8v9l12 6V0Z"/>
+<path fill="#382554" d="M22-134l9 3V0h-9Z"/>
+<path fill="#ff7cc3" d="M-2-123h24v3H-2zm1 8h23v2H-1zm5 18h4v41H4zm10 8h2v9h-2z"/>
+<path fill="#60c5e0" d="M22-128h2v81h-2zM3-40h14v2H3zM2-31h18v2H2z"/>
+</g>
+</defs>
+<path fill="url(#ams-neon)" d="M0 0h600v300H0z"/>
+<path fill="url(#ams-stars)" d="M0 0h600v200H0z"/>
+<circle cx="396" cy="113" r="90" fill="url(#ams-satellite)" stroke="#ff9ace" stroke-width="2"/>
+<path d="M342 77q35-29 95-32m-108 50q75-32 147 1m-101 39q57 1 93 16" stroke="#ffc7db" opacity=".16" fill="none" stroke-width="8"/>
+<path d="M324 116C181 206 248 209 424 127S576 24 472 66" fill="none" stroke="#faaadc" stroke-width="5"/>
+<path d="M308 117C140 218 264 224 468 110S564 25 469 56" fill="none" stroke="#ffc4f3"/>
+<path fill="#181632" d="M0 0h91l-6 49-18 32 118 36 30 18-123-22 22 187H0zm600 0h-40l-17 78-36 12 33 4-39 165v41h99Z"/>
+<path d="m0 65 217 67 83 52 300 18M0 108l199 41 85 51 316 19" fill="none" stroke="#ee60b2" stroke-width="3"/>
+<use href="#ams-highrise" transform="translate(87 259) scale(1.25)"/>
+<use href="#ams-highrise" transform="translate(136 265) scale(.89)"/>
+<use href="#ams-highrise" transform="translate(179 260) scale(.61)"/>
+<use href="#ams-highrise" transform="translate(227 270) scale(.67)"/>
+<use href="#ams-highrise" transform="translate(377 260) scale(.44)"/>
+<use href="#ams-highrise" transform="translate(430 267) scale(.7)"/>
+<use href="#ams-highrise" transform="translate(466 278) scale(.97)"/>
+<use href="#ams-highrise" transform="translate(518 279) scale(1.6)"/>
+<path d="M0 171q174 93 320 65t280-15v79H0Z" fill="#111126"/>
+<path d="M0 186q160 65 329 58t271-18" fill="none" stroke="#3b7d9a" stroke-width="2"/>
+<path fill="#0e1b31" d="m215 89 50-5 11 2 20 8-45-3-7 5z"/>
+<path stroke="#6ffcfb" stroke-width="3" d="m217 91-50-6"/>
+</svg>

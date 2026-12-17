@@ -1,0 +1,203 @@
+/* The directory is deliberately neutral. Each project defines its own palette and hero. */
+.eyebrow {
+  font: 650 .77rem/1.45 var(--sans);
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.directory { padding-block: clamp(1.5rem, 3vw, 2.5rem) 4rem; }
+.directory h1 {
+  display: flex;
+  gap: 1.3rem;
+  align-items: center;
+  margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
+  font: 500 clamp(2.2rem, 4.6vw, 3.6rem)/1.05 Georgia, serif;
+  letter-spacing: -.04em;
+}
+.directory h1::after { content: ""; flex: 1; height: 1px; background: #424348; }
+.directory h2 { color: #cacacc; margin: 2rem 0 1rem; }
+.toolkit-banner {
+  display: grid;
+  gap: .4rem;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(1.35rem, 2.7vw, 2.2rem);
+  background: linear-gradient(112deg, #0d2731, #081321 72%);
+  color: #64e7da;
+  text-decoration: none;
+}
+.toolkit-banner img {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 49%;
+  height: 100%;
+  object-fit: cover;
+  mask-image: linear-gradient(to right, transparent, #000 48%);
+  z-index: -1;
+}
+.toolkit-banner strong { font: 750 clamp(1.5rem, 3.5vw, 2.8rem)/1.12 var(--sans); letter-spacing: -.045em; color: #f3f9ff; }
+.toolkit-banner span { font-size: .95rem; font-weight: 600; }
+.game-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.7rem 2vw; }
+@media (min-width: 781px) {
+  .game-list:has(> :nth-child(5)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.game-link { text-decoration: none; }
+.game-art { display: block; overflow: hidden; aspect-ratio: 2.85; background: #27262b; }
+.game-art img { width: 100%; height: 100%; object-fit: cover; }
+.art-covert { image-rendering: pixelated; object-position: 50% 18%; }
+.art-dark-sun { object-position: center 38%; }
+.art-hardwar { object-position: center 34%; }
+.game-link strong {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-top: .65rem;
+  font: 600 clamp(.98rem, 1.4vw, 1.18rem)/1.35 var(--sans);
+  letter-spacing: -.02em;
+}
+.game-link strong::after { content: "→"; font-weight: 400; color: #c6c6c8; }
+.game-link:hover strong, .toolkit-banner:hover span { text-decoration: underline; }
+@media (prefers-reduced-motion: no-preference) {
+  .game-art img { transition: transform .24s; }
+  .game-link:hover img { transform: scale(1.04); }
+}
+@media (max-width: 780px) {
+  .game-list { gap: 1.3rem 1rem; }
+}
+@media (max-width: 540px) {
+  .game-list { grid-template-columns: 1fr; gap: 0; }
+  .game-link { display: grid; grid-template-columns: 29% 1fr; gap: .9rem; align-items: center; padding-block: .8rem; border-top: 1px solid #3a3b3e; }
+  .game-art { aspect-ratio: 1.55; }
+  .game-link strong { margin: 0; }
+  .toolkit-banner img { opacity: .38; }
+}
+
+/* Shared reading layout. No Walpurgis styles or scripts are needed here. */
+.presentation { background: var(--paper); color: var(--ink); }
+.hero { position: relative; isolation: isolate; overflow: hidden; }
+.hero .wrap { display: flex; align-items: center; min-height: clamp(20rem, 38vw, 34rem); padding-block: clamp(2rem, 4.5vw, 4rem); }
+.hero-art { position: absolute; inset: 0; z-index: -2; }
+.hero-art img { width: 100%; height: 100%; object-fit: cover; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; }
+.hero h1 { font-size: clamp(2.5rem, 6vw, 5.5rem); line-height: 1.04; letter-spacing: -.04em; }
+.hero h1 span, .hero h1 small { display: block; }
+.lead { font: 400 clamp(1.05rem, 1.8vw, 1.4rem)/1.55 var(--sans); margin-top: 1.1rem; max-width: 44ch; }
+.split .wrap { display: grid; grid-template-columns: 1fr 1.08fr; gap: 5%; padding-block: clamp(2.5rem, 6vw, 6rem); }
+.split .hero-art { position: relative; }
+.split img { height: auto; }
+.split .eyebrow { margin-bottom: 1.4rem; }
+.story {
+  max-width: 48rem;
+  padding-block: clamp(2rem, 4vw, 4rem) clamp(3rem, 6vw, 6rem);
+  font-size: clamp(1.05rem, 1.55vw, 1.2rem);
+  line-height: 1.65;
+}
+.story h2 { color: var(--accent); margin: 1.55em 0 .45em; font-size: 1.52em; line-height: 1.24; letter-spacing: -.025em; }
+.story h2:first-child { margin-top: 0; }
+.story p + p { margin-top: .95em; }
+.story .subheading-anchor { display: none; }
+.resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.75rem;
+  align-items: center;
+  border-top: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font: 600 .95rem/1.4 var(--sans);
+}
+.resources a { padding-block: .8rem; color: var(--accent); }
+.resources a:hover { color: var(--ink); }
+
+/* Developer product */
+.design-toolkit { --paper: #08121c; --ink: #ebf9ff; --accent: #52e0cc; }
+.design-toolkit .hero { background: radial-gradient(circle at 70% 20%, #193042, transparent 58%), linear-gradient(125deg,#0a242b,#060f1b); }
+.design-toolkit h1 { font-weight: 800; letter-spacing: -.055em; }
+.design-toolkit .eyebrow { color: var(--accent); }
+.design-toolkit .hero-art img { border-radius: .55rem; border: 1px solid #5b787d; box-shadow: 0 14px 40px #0007; }
+.site-link { display: inline-block; border-radius: 2rem; background: linear-gradient(110deg, #48e6c6, #67c6f7); color: #07141a; font-weight: 700; padding: .85rem 1.25rem; margin-top: 1.6rem; text-decoration: none; }
+.site-link:hover { text-decoration: underline; }
+.site-link:focus-visible { outline-color: #52e0cc; }
+
+/* Field briefing */
+.design-covert { --paper: #e6dec9; --ink: #252722; --accent: #952e1e; }
+.design-covert .presentation { background-image: linear-gradient(#6349260b 1px, transparent 1px), linear-gradient(90deg, #6349260b 1px, transparent 1px); background-size: 30px 30px; }
+.design-covert .hero .wrap { border-bottom: 2px solid #3d3b34; grid-template-columns: 1.3fr 1fr; }
+.design-covert .hero-art { background: #fffcf0; padding: .65rem; transform: rotate(3deg); box-shadow: 2px 6px 13px #322c2350; }
+.design-covert .hero-art::before { content: ""; position: absolute; top: -.65rem; left: 34%; width: 30%; height: 1.8rem; transform: rotate(-5deg); background: #d9c594ac; }
+.design-covert .hero-art img { image-rendering: pixelated; }
+.design-covert .eyebrow { display: inline-block; padding: .3rem .6rem; border: 2px solid; transform: rotate(-2deg); font-family: "Courier New", monospace; color: var(--accent); }
+.design-covert h1 { font: 900 clamp(2.4rem, 6vw, 5.4rem)/.97 "Arial Black", var(--sans); letter-spacing: -.065em; text-transform: uppercase; }
+.design-covert h1 span { font: 800 .47em/1.25 "Courier New", monospace; letter-spacing: .05em; color: var(--accent); margin-top: .3rem; }
+.design-covert h2 { font: 700 1.3rem/1.3 "Courier New", monospace; text-transform: uppercase; }
+
+/* Arcane sky */
+.design-wizards { --paper: #091d24; --ink: #c5dcd5; --accent: #eed398; }
+.design-wizards .hero .wrap { justify-content: center; align-items: flex-start; min-height: clamp(21rem, 44vw, 42rem); padding-top: clamp(1.55rem, 3vw, 3.1rem); }
+.design-wizards .hero { border-bottom: 1px solid #978664; }
+.design-wizards .hero::before { background: linear-gradient(#061324ec, transparent 42%); }
+.design-wizards h1 { font: 500 clamp(1.6rem, 4.8vw, 4.7rem)/1.15 Georgia, serif; text-align: center; text-shadow: 0 3px 8px #000; color: #ffe5a7; }
+.design-wizards h1 span { font-size: .41em; line-height: 1.8; letter-spacing: .34em; text-transform: uppercase; }
+.design-wizards h2 { font-family: Georgia, serif; font-weight: 400; }
+
+/* Athas */
+.design-dark-sun { --paper: #f4c27e; --ink: #351718; --accent: #782517; }
+.design-dark-sun .hero::before { background: linear-gradient(90deg, #351311e0, transparent 71%); }
+.design-dark-sun h1 { font: 900 clamp(2.4rem, 7.6vw, 7rem)/1 Georgia, serif; letter-spacing: -.065em; text-transform: uppercase; color: #fff4cd; }
+.design-dark-sun h1 span { font-size: .4em; letter-spacing: .05em; margin: .25em 0 .5em; }
+.design-dark-sun h1 small { font: 700 .96rem/1.4 var(--sans); letter-spacing: .3em; }
+.design-dark-sun h2 { font-family: Georgia, serif; }
+
+/* Storybook */
+.design-faery { --paper: #f6eed5; --ink: #303c25; --accent: #7a4021; }
+.design-faery .presentation { font-family: Georgia, serif; }
+.design-faery .hero .wrap { display: block; padding-bottom: .65rem; min-height: auto; }
+.design-faery h1 { font: italic 500 clamp(2rem, 5.4vw, 5.25rem)/1.15 Georgia, serif; text-align: center; }
+.design-faery h1 span { margin-top: .85rem; font: 600 .86rem/1.45 var(--sans); letter-spacing: .26em; text-transform: uppercase; color: var(--accent); }
+.design-faery .hero-art { position: relative; height: clamp(13rem, 28vw, 23rem); margin-top: 2rem; outline: 1px solid #998354; outline-offset: 5px; border-radius: 48% 48% 0 0 / 22% 22% 0 0; overflow: hidden; }
+.design-faery h2 { font-style: italic; font-weight: 400; }
+
+/* Neon skyline */
+.design-anachronox { --paper: #0f1126; --ink: #e0e7f8; --accent: #8ceefd; }
+.design-anachronox .hero .wrap { align-items: flex-end; }
+.design-anachronox .hero { border-bottom: 1px solid #915bcf; }
+.design-anachronox h1 { font: italic 900 clamp(1.7rem, 8.6vw, 8rem)/1.1 "Arial Black", var(--sans); text-transform: uppercase; color: #fff; letter-spacing: -.065em; text-shadow: -3px 3px #822b69, 2px 0 #13eeff; }
+.design-anachronox .eyebrow { color: #78edf3; background: #171531; padding: .4rem .7rem; width: fit-content; font-family: Consolas, monospace; }
+.design-anachronox h2 { font-style: italic; }
+
+/* Dungeon */
+.design-black-crypt { --paper: #0c1012; --ink: #d6d3c5; --accent: #a6d8d1; }
+.design-black-crypt .hero .wrap { align-items: flex-end; justify-content: center; padding-bottom: 1.2rem; }
+.design-black-crypt h1 { font: 700 clamp(1.55rem, 6vw, 6rem)/1.2 Georgia, serif; text-transform: uppercase; letter-spacing: .09em; text-align: center; text-shadow: 0 3px 4px #000, 0 0 22px #000; }
+.design-black-crypt .hero { border-bottom: 1px solid #4e6361; }
+.design-black-crypt .presentation { background: linear-gradient(#142122, var(--paper)); }
+.design-black-crypt h2 { font: 400 1.13rem/1.4 Georgia, serif; text-transform: uppercase; letter-spacing: .14em; }
+
+/* Haunted mansion */
+.design-legacy { --paper: #170f19; --ink: #e3d6c9; --accent: #ecad9f; }
+.design-legacy .presentation { font-family: Georgia, serif; }
+.design-legacy .hero::before { background: linear-gradient(90deg, #110d19ea, transparent 62%), linear-gradient(0deg, #170f19, transparent 30%); }
+.design-legacy h1 { font: italic 500 clamp(2.3rem, 7vw, 6.7rem)/1.15 Georgia, serif; letter-spacing: -.065em; text-shadow: 0 3px 5px #000; }
+.design-legacy h1 span { font: 500 .31em/2 Georgia, serif; color: #ffaea1; letter-spacing: .15em; text-transform: uppercase; }
+.design-legacy h2 { font-weight: 400; }
+
+/* Evidence workstation */
+.design-spycraft { --paper: #031819; --ink: #cce9df; --accent: #87e8b3; }
+.design-spycraft .hero::before { background: linear-gradient(90deg,#031819de,transparent 80%), repeating-linear-gradient(transparent 0 3px,#00222366 3px 4px); }
+.design-spycraft h1 { font: 700 clamp(2rem, 6vw, 5rem)/1.1 "Courier New", monospace; letter-spacing: .04em; text-transform: uppercase; text-shadow: 0 2px 6px #031819; }
+.design-spycraft h1 span { font-size: .38em; letter-spacing: .38em; color: #8bf9c6; margin-top: .7rem; }
+.design-spycraft h2 { font: 600 1.1rem/1.3 "Courier New", monospace; letter-spacing: .1em; text-transform: uppercase; }
+.design-spycraft .hero { border-bottom: 1px dashed #56988c; }
+
+@media (max-width: 760px) {
+  .split .wrap, .design-covert .hero .wrap { grid-template-columns: 1fr; gap: 2rem; }
+  .design-covert .hero-art { width: min(80%, 22rem); justify-self: center; }
+  .design-dark-sun .hero .wrap, .design-legacy .hero .wrap, .design-spycraft .hero .wrap { align-items: flex-end; }
+  .design-dark-sun .hero-art img, .design-legacy .hero-art img { object-position: 75% center; }
+  .design-dark-sun .hero::before { background: linear-gradient(0deg, #39100bf0, transparent 82%); }
+  .design-spycraft .hero::before { background: linear-gradient(25deg, #031819 10%, #031819c9 32%, transparent 60%); }
+  .design-spycraft .hero-art { height: 88%; }
+  .design-black-crypt .hero .wrap { min-height: clamp(15rem, 74vw, 20rem); }
+  .design-legacy .hero::before { background: linear-gradient(0deg, #170f19, transparent 52%); }
+  .design-anachronox h1 { font-size: 10vw; }
+}

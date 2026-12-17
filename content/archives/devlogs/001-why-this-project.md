@@ -2,8 +2,8 @@
 title: "Devlog #001 - Why Are We Doing This?"
 date: 2026-03-10
 tags: ["darklands", "spice86", "reverse-engineering"]
-description: "Darklands deserves better than a coma. Why I'm reverse engineering a 1992 DOS RPG and what I plan to do with it."
-summary: "Darklands deserves better than a coma. Why I'm reverse engineering a 1992 DOS RPG and what I plan to do with it."
+description: "Why I returned to Darklands in 2026 and what I hoped a native engine could make possible."
+summary: "Why I returned to Darklands in 2026 and what I hoped a native engine could make possible."
 aliases: ["/posts/001-why-this-project/"]
 ---
 

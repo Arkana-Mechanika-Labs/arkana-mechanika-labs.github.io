@@ -1,0 +1,17 @@
+<article class="guide">
+  <div class="mast">
+    <div class="wrap">
+      <a class="label" href="{{ .Parent.RelPermalink }}">← Hardwar+</a>
+      <h1>{{ .LinkTitle }}</h1>
+      <p>{{ .Description }}</p>
+    </div>
+  </div>
+  <div class="wrap prose">
+    {{ .Content }}
+    {{ range .Params.questions }}
+      <h2 id="{{ .question | anchorize }}">{{ .question }}</h2>
+      <p>{{ .answer }}</p>
+    {{ end }}
+    <a class="return" href="{{ .Parent.RelPermalink }}">← Back to Hardwar+</a>
+  </div>
+</article>

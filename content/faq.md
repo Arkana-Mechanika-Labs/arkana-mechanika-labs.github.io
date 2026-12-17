@@ -12,7 +12,7 @@ Yes. Since version 1.0 it plays the whole game: character creation, cities, inns
 
 ### Do I need the original game?
 
-Yes, your own copy of Darklands 483.07, for example the GOG or Steam release. Nothing from the game is included: the program reads your installation, and finds a GOG or Steam copy by itself.
+Yes. The Walpurgis download requires a separate installation of Darklands 483.07. Walpurgis can find your GOG or Steam installation automatically.
 
 ### What do I need to run it?
 
@@ -20,7 +20,7 @@ Windows x64 or Linux x64. No .NET installation and no DOSBox: on Windows, unpack
 
 ### Does it play like the original?
 
-That is the point. The game runs as a native program with every rule checked against the original program, and the screens, music and sound are the original's. You choose the rules: **Original** keeps even the original's bugs, because they are part of Darklands; **Fixed**, the default for new games, mends them, each fix a switch; **Restored** adds what the original holds but never lets you reach. You can switch a game you are already playing (Alt+T). What knowingly differs is listed openly, and the oddities are collected in [Bugs & Oddities](/formats/original-bugs-and-oddities/).
+**Original** follows Darklands 483.07, with a few fixes for save problems, crashes and display glitches. **Fixed**, the default for new games, adds selected gameplay fixes. **Restored** builds on Fixed and makes four additional encounters or choices available in version 1.2. You can change the rules with **Alt+T** outside battle when the game can be saved. See the [rules guide](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/v1.2.0/docs/ORIGINAL-VS-FIXED.md) and [Bugs & Oddities](/formats/original-bugs-and-oddities/).
 
 ### Can I use my old saved games?
 
@@ -40,7 +40,7 @@ Mostly. [The Darklands FAQ 4.0](/community-faq/) continues it with the correctio
 
 ### Where do I report a bug?
 
-On the [Discord](https://discord.gg/HjzWvmHhqZ), or as an issue on [GitHub](https://github.com/Arkana-Mechanika-Studios/walpurgis).
+On [Discord](https://discord.gg/HjzWvmHhqZ) or [GitHub](https://github.com/Arkana-Mechanika-Studios/walpurgis/issues). If you use Ctrl+F12, [check the report before sharing it](/community/#play-and-report).
 
 ## The project
 
@@ -50,15 +50,15 @@ Neither. It is a reimplementation: the original's game logic rewritten in C#, ru
 
 ### How do you know it is faithful?
 
-The original program's own functions run in an emulated processor, from your copy of the game, next to the C# on the same inputs — tens of thousands of cases — and every card of the game runs against its original. Every deliberate difference, every original bug kept, and every open question is listed with its reason. [How it is made](/method/) explains more.
+We run functions from Darklands 483.07 in an emulated processor and give the C# code the same inputs. We also replay recorded battles and game sessions. [How it is made](/method/) explains the tests, known differences and open questions.
 
 ### Is the source code available?
 
-Yes, on GitHub: [Arkana-Mechanika-Studios/walpurgis](https://github.com/Arkana-Mechanika-Studios/walpurgis). The game logic is kept apart from graphics, sound and input, so other hosts can be built on the same core; each piece of code cites the place in the original program it reproduces.
+The [source code](https://github.com/Arkana-Mechanika-Studios/walpurgis) is public. The project’s own Walpurgis code is available under [GNU GPL version 3 or later](https://github.com/Arkana-Mechanika-Studios/walpurgis#license). [Third-party components](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/THIRD_PARTY_NOTICES.md) have their own licences. The game logic is kept apart from graphics, sound and input, so other hosts can use the same core.
 
 ### Is this an official Darklands release?
 
-No. Darklands is a trademark of its respective owner. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by the rights holder. Darklands is available on [GOG](https://www.gog.com/en/game/darklands) and [Steam](https://store.steampowered.com/app/327930/Darklands/), and you need your own copy to play: the code of Walpurgis is free software, while the game's pictures, music, sound and text remain the rights holder's and are read from your copy.
+No. Darklands is a trademark of its respective owner. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by the rights holder. Darklands is available on [GOG](https://www.gog.com/en/game/darklands) and [Steam](https://store.steampowered.com/app/327930/Darklands/). The Walpurgis download requires a separate installation of Darklands 483.07. Walpurgis reads the pictures, music, sounds and text from your installation.
 
 ### Why C#?
 
@@ -66,7 +66,7 @@ The goal is a readable, testable rewrite of the original's behaviour that runs n
 
 ### How is AI used?
 
-AI assistance helped read the original program, write the C#, and build the checks. Nothing is taken on trust: what the C# does is compared with what the original program does, and the open questions are listed rather than guessed.
+AI assistance helped read the original program, write the C# and build the checks. We compare the results with the DOS program and record open questions in the [test records](/method/#open-records).
 
 ### Didn't the community already document Darklands?
 

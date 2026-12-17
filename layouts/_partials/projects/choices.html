@@ -1,0 +1,7 @@
+<div class="{{ if .descriptions }}options{{ else }}switch{{ end }}" role="group" aria-label="{{ .label }}" data-switch="{{ .id }}">
+  {{ range $i, $option := .options }}
+    <button value="{{ $i }}" aria-controls="{{ $.id }}" aria-pressed="{{ .selected | default false }}">
+      {{ if $.descriptions }}<span>{{ .label }}</span>{{ .text }}{{ else }}{{ .label }}{{ end }}
+    </button>
+  {{ end }}
+</div>

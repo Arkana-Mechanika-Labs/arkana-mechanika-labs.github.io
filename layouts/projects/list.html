@@ -1,0 +1,27 @@
+{{ define "main" }}
+  {{ if .Parent.IsHome }}
+    <section class="directory wrap">
+      <h1>{{ .Title }}</h1>
+      {{ range where .Sections.ByWeight "Params.audience" "developers" }}
+        <a class="toolkit-banner" href="{{ .RelPermalink }}">
+          <img alt="" src="{{ .Params.art }}">
+          <div class="eyebrow">For Unity developers</div>
+          <strong>{{ .Title }}</strong>
+          <span>Explore the toolkit →</span>
+        </a>
+      {{ end }}
+      <h2 class="eyebrow">Game projects</h2>
+      <div class="game-list">
+        {{ $games := where .Sections.ByWeight "Params.audience" "ne" "developers" }}
+        {{ range where $games "Params.hidefromdirectory" "ne" true }}
+          <a class="game-link" href="{{ .RelPermalink }}">
+            <span class="game-art"><img alt="" src="{{ .Params.thumbnail | default .Params.art }}" class="art-{{ .Params.design }}"></span>
+            <strong>{{ .Title }}</strong>
+          </a>
+        {{ end }}
+      </div>
+    </section>
+  {{ else }}
+    {{ partial "projects/presentation.html" . }}
+  {{ end }}
+{{ end }}

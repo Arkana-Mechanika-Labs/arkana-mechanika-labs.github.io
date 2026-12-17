@@ -1,0 +1,9 @@
+{{- $image := page.Resources.Get (printf "%s.png" .image) -}}
+<a class="shot{{ if .crop }} magnify{{ end }}" href="{{ $image.RelPermalink }}" data-enlarge
+   aria-label="Enlarge screenshot, {{ .alt }}">
+  <img {{ with .id }}id="{{ . }}"{{ end }} src="{{ $image.RelPermalink }}" alt="{{ .alt }}"
+       width="{{ $image.Width }}" height="{{ $image.Height }}"
+       {{ if .priority }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}
+       {{ if not .smooth }}class="pixel{{ if eq $image.Width 320 }} native{{ end }}"{{ end }}>
+  {{ if not .portrait }}<span class="max"><svg aria-hidden="true"><use href="#zoom"/></svg></span>{{ end }}
+</a>

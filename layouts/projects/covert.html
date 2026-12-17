@@ -1,0 +1,267 @@
+{{ define "header" }}
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13M6 9l6 6 6-6M3 15v6h18v-6"/></symbol>
+      <symbol id="open" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+      <symbol id="zoom" viewBox="0 0 24 24"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></symbol>
+    </defs>
+  </svg>
+  <div class="top" id="start">
+    <header class="wrap">
+      <a class="brand" href="{{ .Parent.RelPermalink }}" aria-label="Arkana Mechanika Studios, other projects">
+        <img src="/images/projects/studio.png" width="36" height="36" alt="">
+        <span>ARKANA MECHANIKA<small>STUDIOS</small></span>
+      </a>
+      <nav id="nav" aria-label="Page sections">
+        <a href="#changes">Features</a>
+        <a href="#launcher">Launcher</a>
+        <a href="#amiga">Amiga</a>
+        <a href="#restored">Cut content</a>
+      </nav>
+      <a href="#get" class="jump">Download <svg><use href="#download"/></svg></a>
+      <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><b></b><b></b><b></b></button>
+    </header>
+  </div>
+{{ end }}
+
+{{ define "main" }}
+  {{ $first := index .Params.gallery 0 }}
+  <section class="hero">
+    <div class="stripes"></div>
+    <div class="wrap feature">
+      <div class="intro">
+        <h1 aria-label="{{ .Title }}"><span>Covert</span><span>Action</span><em>Enhanced</em></h1>
+        {{ .Content }}
+        <div class="buttons">
+          <a class="button" href="#get"><svg><use href="#download"/></svg>Download v{{ .Params.version }}</a>
+          <a class="git" href="{{ .Params.repository }}">GitHub <svg><use href="#open"/></svg></a>
+        </div>
+        <p class="req">Original game required.
+          <a href="{{ .Params.gog }}">GOG <svg><use href="#open"/></svg></a>
+          <a href="{{ .Params.steam }}">Steam <svg><use href="#open"/></svg></a>
+        </p>
+      </div>
+      <div class="exhibit" role="group" aria-label="Game screenshots">
+        <div class="scope">
+          {{ partial "covert/shot.html" (dict "image" $first.image "alt" $first.alt "id" "leadimg" "priority" true) }}
+        </div>
+        <div class="caption">
+          <button id="back" aria-label="Previous screenshot"><svg><use href="#arrow"/></svg></button>
+          <span id="screenname" aria-live="polite">{{ $first.title }}</span>
+          <span id="count">01 / {{ printf "%02d" (len .Params.gallery) }}</span>
+          <button id="forward" aria-label="Next screenshot"><svg><use href="#arrow"/></svg></button>
+        </div>
+        <div class="film" role="group" aria-label="Choose a screenshot">
+          {{ range $i, $entry := .Params.gallery }}
+            {{ $image := $.Resources.Get (printf "%s.png" $entry.image) }}
+            <a href="{{ $image.RelPermalink }}" data-name="{{ .title }}" aria-label="Show {{ .title }}"
+               role="button" aria-pressed="{{ eq $i 0 }}">
+              <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" class="pixel" alt="{{ .alt }}">
+            </a>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper changes" id="changes">
+    <div class="wrap">
+      <div class="kicker"><b>01</b> Quality of life</div>
+      <div class="pair textpair">
+        <div class="copy">
+          <h2>HD fonts</h2>
+          <p class="lede">Sharper menus, messages and briefings with the original pixel art intact.</p>
+        </div>
+        <figure class="lens">
+          <div class="toggle" role="group" aria-label="Compare text rendering">
+            <a href="{{ (.Resources.Get "training-original.png").RelPermalink }}" role="button" data-font="dos"
+               data-alt="Training screen with original lettering" aria-pressed="false">Original lettering</a>
+            <a href="{{ (.Resources.Get "training-hd.png").RelPermalink }}" role="button" data-font="hd"
+               data-alt="Training screen with optional HD fonts" aria-pressed="true">HD fonts</a>
+          </div>
+          {{ partial "covert/shot.html" (dict "image" "training-hd" "alt" "Training screen with optional HD fonts" "id" "textsample" "crop" true "smooth" true) }}
+          <figcaption><span>Training menu</span><span>Same scene · 1,920 × 1,440</span></figcaption>
+        </figure>
+      </div>
+      <div class="rule"></div>
+      <div class="keyintro">
+        <h3>Mouse, keyboard &amp; gamepad</h3>
+        <p>Remappable keys and gamepad buttons, with full support for the original controls.</p>
+      </div>
+      <div class="triplet">
+        {{ range .Params.controls }}
+          <article>
+            {{ partial "covert/shot.html" (dict "image" .image "alt" .title) }}
+            <h4>{{ .title }}</h4>
+            <p>{{ .caption }}</p>
+          </article>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="console" id="launcher">
+    <div class="wrap">
+      <div class="kicker"><b>02</b> The launcher</div>
+      <div class="headrow">
+        <h2>Game settings</h2>
+        <p>Hold <kbd>Shift</kbd> at startup to open the launcher.</p>
+      </div>
+      <div class="tabs" role="group" aria-label="Launcher screenshots">
+        {{ range $i, $tab := .Params.launcher }}
+          {{ $screen := $.Resources.Get (printf "launcher-%s.png" .id) }}
+          <a href="{{ $screen.RelPermalink }}" role="button" data-tab="{{ .id }}"
+             data-alt="{{ .label }} tab of the {{ $.Params.version }} launcher"
+             aria-controls="panel-{{ .id }}" aria-pressed="{{ eq $i 0 }}">{{ .label }}</a>
+        {{ end }}
+      </div>
+      <div class="launcherbody">
+        <div class="display">
+          {{ partial "covert/shot.html" (dict "image" "launcher-general" "alt" (printf "General tab of the %s launcher" .Params.version) "id" "launchimg" "smooth" true) }}
+        </div>
+        <div class="explain" aria-live="polite">
+          {{ range $i, $tab := .Params.launcher }}
+            <div id="panel-{{ .id }}" data-panel="{{ .id }}" {{ if $i }}hidden{{ end }}>
+              <h3>{{ .heading }}</h3>
+              <ul>{{ range .items }}<li>{{ . }}</li>{{ end }}</ul>
+              {{ with .note }}<p class="aside">{{ . }}</p>{{ end }}
+              {{ if eq .id "cut" }}<a href="#restored">View restorations ↓</a>{{ end }}
+            </div>
+          {{ end }}
+        </div>
+      </div>
+
+      <div class="extras" id="amiga">
+        <div class="copy">
+          <h3>Amiga graphics &amp; sound</h3>
+          <p>Optional Amiga artwork, eleven animations, music and sound effects.</p>
+          <p class="aside">Requires your own Amiga files.</p>
+        </div>
+        <div class="duo">
+          <figure>
+            {{ partial "covert/shot.html" (dict "image" "agents-dos" "alt" "Agent selection with DOS artwork") }}
+            <figcaption>DOS artwork</figcaption>
+          </figure>
+          <figure>
+            {{ partial "covert/shot.html" (dict "image" "agents-amiga" "alt" "Agent selection with Amiga artwork") }}
+            <figcaption>Amiga artwork</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper vault" id="restored">
+    <div class="wrap">
+      <div class="kicker"><b>03</b> Cut content</div>
+      <div class="discovery">
+        <div class="doss">
+          <div class="under"></div>
+          <figure class="polaroid first">
+            {{ partial "covert/shot.html" (dict "image" "dossier-man" "alt" "First photograph from the capture animation" "portrait" true) }}
+          </figure>
+          <figure class="polaroid second">
+            {{ partial "covert/shot.html" (dict "image" "dossier-woman" "alt" "Second photograph with the red Captured stamp" "portrait" true) }}
+          </figure>
+        </div>
+        <div class="copy">
+          <h2>Captured dossier</h2>
+          <p class="lede">The unused arrest animation, with both original photographs.</p>
+          <p>One of six optional restorations in the launcher’s <a href="#launcher" data-launch="cut">Cut content</a> tab.</p>
+        </div>
+      </div>
+      <div class="rule"></div>
+      <div class="recover">
+        <div class="copy">
+          <h3>Free Chase</h3>
+          <p>A new practice option with a random street map, fifteen destinations and no campaign required.</p>
+        </div>
+        <div class="duo">
+          <figure>
+            {{ partial "covert/shot.html" (dict "image" "practice-menu" "alt" "Free Chase selected as the fifth practice option") }}
+            <figcaption>The new practice entry</figcaption>
+          </figure>
+          <figure>
+            {{ partial "covert/shot.html" (dict "image" "free-chase" "alt" "Free Chase map with numbered destinations") }}
+            <figcaption>A map generated for Free Chase</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="remaining">
+        <figure>
+          {{ partial "covert/shot.html" (dict "image" "fourth-circuit" "alt" "Electronics workbench at the fourth difficulty") }}
+          <figcaption>The fourth circuit board</figcaption>
+        </figure>
+        <div>
+          <h3>Hardest circuit board</h3>
+          <p>A fourth difficulty level for the electronics workbench.</p>
+          <div class="more">
+            <b>Also restored</b>
+            <ul>
+              <li>Four unused lines in coded messages</li>
+              <li>Four extra city block designs for car chases</li>
+              <li>Kitchens and bedrooms in building raids</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{ $repo := .Params.repository }}
+  {{ $version := .Params.version }}
+  {{ $package := printf "%s/releases/download/v%s/CovertAction-%s" $repo $version $version }}
+  <section id="get" class="tech install">
+    <div class="wrap">
+      <div class="kicker"><b>04</b> Downloads</div>
+      <div class="getgrid">
+        <div>
+          <h2>{{ .Title }}</h2>
+          <p>Free port · Version {{ $version }}</p>
+          <div class="getlinks">
+            <a href="{{ $package }}-win-x64.zip"><svg><use href="#download"/></svg><strong>Windows x64</strong><small>ZIP</small></a>
+            <a href="{{ $package }}-linux-x64.tar.gz"><svg><use href="#download"/></svg><strong>Linux x64 · Experimental</strong><small>TAR.GZ</small></a>
+          </div>
+          <div class="refs">
+            <a href="{{ $repo }}">GitHub <svg><use href="#open"/></svg></a>
+            <a href="{{ $repo }}/releases/tag/v{{ $version }}">Release notes <svg><use href="#open"/></svg></a>
+          </div>
+        </div>
+        <div class="original">
+          <h3>Original game required</h3>
+          <p>You need your own DOS copy of Sid Meier’s <i>Covert Action</i>. The port includes no original game files.</p>
+          <div class="stores">
+            <a href="{{ .Params.gog }}">Buy on GOG <svg><use href="#open"/></svg></a>
+            <a href="{{ .Params.steam }}">Buy on Steam <svg><use href="#open"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}
+
+{{ define "footer" }}
+  <footer>
+    <div class="wrap">
+      <div>
+        <strong>Arkana Mechanika Studios</strong>
+        <span>·</span> <a href="{{ .Parent.RelPermalink }}">Other projects</a>
+        <span>·</span> <a href="{{ .Params.repository }}/issues">Report a problem ↗</a>
+      </div>
+      <p><strong>Disclaimer</strong> &nbsp; Sid Meier’s <i>Covert Action</i> © 1990 MicroProse Software, Inc. Covert Action Enhanced is an unofficial fan project. It is not affiliated with, endorsed or supported by MicroProse or the game’s rights holders.</p>
+      <a class="toplink" href="#start">Back to top ↑</a>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-label="Screenshot viewer">
+    <div class="toolbar">
+      <span id="photoTitle"></span>
+      <button id="size">Actual size</button>
+      <button id="dismiss" aria-label="Close screenshot" autofocus>Close ×</button>
+    </div>
+    <div class="scroll"><img alt="" id="big"></div>
+  </dialog>
+  {{ with resources.Get "js/covert.js" | minify | fingerprint }}
+    <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{ end }}
+{{ end }}

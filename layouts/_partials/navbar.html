@@ -6,7 +6,7 @@
   - the item with params.cta = true (Download) is drawn as the button on the right;
   - the item with params.quiet = true (Arkana Mechanika) is drawn smaller, beside the search;
   - the item with params.type = "search" places the theme's search box.
-  Below 900 px the menu folds into a panel opened by the menu button. The styles are in
+  Below 1024 px the menu folds into a panel opened by the menu button. The styles are in
   assets/css/drp.css (section "header"); the small script at the end opens and closes the panels.
 */ -}}
 {{- $page := . -}}
@@ -84,13 +84,13 @@
 
 <script>
 /* Header panels: a click (or Enter/Space) opens one panel and closes the others; Escape, a click
-   outside, or leaving the header on a wide screen closes them. Below 900 px the menu button opens
+   outside, or leaving the header on a wide screen closes them. Below 1024 px the menu button opens
    the whole menu, and panels open inside it. */
 (function () {
   var header = document.querySelector(".dlnav");
   if (!header) return;
   var toggles = header.querySelectorAll(".has-panel > .dlnav-top");
-  var wide = window.matchMedia("(min-width: 900px)");
+  var wide = window.matchMedia("(min-width: 1024px)");
   var closeTimer;
   var hoverOpened = 0; // when the pointer last opened a panel: a click right after it must not close it again
 
@@ -117,10 +117,17 @@
 
   document.addEventListener("click", function (e) { if (!header.contains(e.target)) { closeAll(); setMenu(false); } });
   document.addEventListener("keydown", function (e) {
+    // Reveal the field before Hextra handles its search shortcuts.
+    if (!wide.matches && (e.key === "/" || (e.key === "k" && (e.metaKey || e.ctrlKey))) &&
+        !e.target.isContentEditable && !e.target.matches("input, textarea, select, button")) {
+      setMenu(true);
+    }
     if (e.key !== "Escape") return;
     var openOne = header.querySelector('.has-panel > .dlnav-top[aria-expanded="true"]');
+    var menuOpen = header.getAttribute("data-open") === "true";
     closeAll(); setMenu(false);
-    if (openOne) openOne.focus();
+    if (menuOpen) menuButton.focus();
+    else if (openOne) openOne.focus();
   });
 
   var menuButton = header.querySelector(".dlnav-toggle");

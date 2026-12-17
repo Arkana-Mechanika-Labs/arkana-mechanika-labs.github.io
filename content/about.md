@@ -45,8 +45,8 @@ type: dlpage
   <div class="dla-text">
     <div class="dl-kicker">The method</div>
     <h2>How it is checked</h2>
-    <p>Much of the work, reading the original program and writing the C#, was done with AI-assisted tools. What makes the result trustworthy is not the tools but the checks: the rewritten rules run side by side with the original program's own code, from the player's copy of the game, on tens of thousands of cases, and every deliberate difference and open question is listed with its reason. <a href="/method/">How it is made</a> describes the method in full.</p>
-    <p>Walpurgis includes no part of the original game. You need your own copy of Darklands, from GOG or Steam, and the program reads the pictures, music and sound from it. Darklands is a trademark of its respective owner. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by the rights holder, and it claims no rights to the game. The code of Walpurgis is free software under the GPL-3.0, and the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis" target="_blank" rel="noopener noreferrer">source</a> is public.</p>
+    <p>Much of the work, reading the original program and writing the C#, was done with AI-assisted tools. We run the rewritten rules alongside functions from the DOS program with the same inputs. <a href="/method/">How it is made</a> describes these checks and links to the records of differences and open questions.</p>
+    <p>The project’s own Walpurgis code is available under GNU GPL version 3 or later. Darklands is sold separately. Walpurgis reads the game data from your installation. The <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis" target="_blank" rel="noopener noreferrer">source</a> is public. Darklands is a trademark of its respective owner. This is an unofficial, non-commercial fan project, not affiliated with or endorsed by the rights holder, and it claims no rights to the game.</p>
   </div>
 </section>
 
@@ -55,7 +55,7 @@ type: dlpage
     <img class="dla-card-art" src="/images/about/game-archaeology.jpg" alt="An excavation trench holding a stone tablet of code, a floppy disk and a pixel-art map fragment, with a trowel and a brush" loading="lazy">
     <div class="dl-kicker">Why I do this</div>
     <h2>Digging into old games</h2>
-    <p>In archaeology you never dig to take things away. You dig to understand, and to leave a record good enough for others to follow. That is how I came to old games. Under the pictures and the music, the original program still holds every rule its makers wrote, every idea they had, every corner they cut to meet a deadline. Finding those again, one by one, is the most exciting work I know.</p>
+    <p>In archaeology you never dig to take things away. You dig to understand, and to leave a record good enough for others to follow. That is how I came to old games. Under the pictures and the music, the original program still holds clues to the decisions and compromises behind the game. Finding those again, one by one, is the most exciting work I know.</p>
     <p>And the rule is the same as on a dig: you don't improve what you find. You clean it, you record it, and you show it as it was. The people who made these games deserve that much.</p>
     <p class="dla-aside">Arkana Mechanika also makes tools for game developers: see <a href="/projects/">our other projects</a>.</p>
   </div>

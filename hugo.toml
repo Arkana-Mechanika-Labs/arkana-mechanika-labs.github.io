@@ -15,7 +15,7 @@ enableRobotsTXT = true
     noClasses = false
 
 [params]
-  description = "MicroProse's Darklands (1992) running as a native program on today's machines, every rule checked against the original. Play the Original, Fixed or Restored rules."
+  description = "Walpurgis is an unofficial fan-made engine for playing Darklands on Windows and Linux. It requires your own copy of Darklands 483.07."
   images = ["/images/0.9.0/city.png"]
 
   [params.theme]
@@ -98,7 +98,7 @@ enableRobotsTXT = true
     parent = "project"
     weight = 20
     [menu.main.params]
-      description = "The method, and how every rule is checked"
+      description = "How we compare Walpurgis with the original game"
   [[menu.main]]
     name = "Restoration FAQ"
     url = "/faq/"
@@ -153,12 +153,9 @@ enableRobotsTXT = true
     [menu.main.params]
       description = "Source code and problem reports"
   [[menu.main]]
-    name = "Our Other Projects"
+    name = "Other projects"
     url = "/projects/"
-    parent = "community"
-    weight = 40
-    [menu.main.params]
-      description = "The RPG Combat Toolkit, and more"
+    weight = 47
   [[menu.main]]
     name = "About"
     url = "/about/"

@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <article class="story wrap">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    <a href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a>
+  </article>
+{{ end }}

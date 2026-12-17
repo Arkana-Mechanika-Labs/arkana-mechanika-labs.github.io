@@ -1,0 +1,56 @@
+{{ define "header" }}
+  {{ $home := site.GetPage "/projects/hardwar" }}
+  {{ partial "hardwar/icons.html" . }}
+  <header id="top">
+    <div class="wrap bar">
+      <a class="studio" href="{{ $home.Parent.RelPermalink }}" aria-label="Arkana Mechanika Studios, other projects">
+        <img src="/images/projects/studio.png" width="42" height="42" alt="">
+        <span>Arkana Mechanika<small>Studios</small></span>
+      </a>
+      <nav id="nav" aria-label="Hardwar+">
+        {{ if .IsSection }}
+          <a href="#ship">Silver Y</a>
+          <a href="#bay">Hangars</a>
+          <a href="#titan">Titan</a>
+          <a href="#terminal">Dock computer</a>
+          <a href="#setup">Setup</a>
+        {{ else }}
+          <a href="{{ $home.RelPermalink }}">Hardwar+</a>
+          {{ range $home.RegularPages.ByWeight }}
+            <a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a>
+          {{ end }}
+        {{ end }}
+      </nav>
+      <a class="other" href="{{ $home.Parent.RelPermalink }}"><svg aria-hidden="true"><use href="#back"/></svg>Other projects</a>
+      {{ if .IsSection }}
+        <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
+      {{ end }}
+    </div>
+  </header>
+{{ end }}
+
+{{ define "main" }}
+  {{ if .IsSection }}
+    {{ partial "hardwar/overview.html" . }}
+  {{ else }}
+    {{ partial "hardwar/page.html" . }}
+  {{ end }}
+{{ end }}
+
+{{ define "footer" }}
+  {{ partial "hardwar/footer.html" . }}
+  {{ if .IsSection }}
+    {{ partial "projects/viewer.html" . }}
+    <dialog id="cinema" aria-labelledby="film-title" aria-describedby="film-description">
+      <form class="tools" method="dialog">
+        <span id="film-title"></span>
+        <button aria-label="Close film" autofocus>×</button>
+      </form>
+      <p class="sr-only" id="film-description"></p>
+      <video controls playsinline preload="none" aria-label="Silent gameplay footage"></video>
+    </dialog>
+    {{ with resources.Get "js/hardwar.js" | minify | fingerprint }}
+      <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+    {{ end }}
+  {{ end }}
+{{ end }}

@@ -1,0 +1,242 @@
+{{ define "header" }}
+  {{ partial "dark-sun/icons.html" . }}
+  <header id="top">
+    <div class="wrap bar">
+      <a class="brand" href="{{ .Parent.RelPermalink }}" aria-label="Arkana Mechanika Studios, other projects">
+        <img src="/images/projects/studio.png" width="43" height="43" alt="">
+        <span>Arkana Mechanika<small>Studios</small></span>
+      </a>
+      <nav id="nav" aria-label="Page sections">
+        <a href="#modes">Classic &amp; Fixed</a>
+        <a href="#display">Display</a>
+        <a href="#party">Controls</a>
+        <a href="#launcher">Launcher</a>
+        <a href="#music">Music</a>
+      </nav>
+      <a class="jump" href="#download">Download <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+      <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </header>
+{{ end }}
+
+{{ define "main" }}
+  {{ $repo := .Params.repository }}
+  {{ $version := .Params.version }}
+  {{ $source := printf "%s/tree/v%s" $repo $version }}
+  {{ $docs := printf "%s/blob/v%s/docs" $repo $version }}
+  {{ $package := printf "%s/releases/download/v%s/DarkSunShatteredLandsEnhanced-%s" $repo $version $version }}
+  <section class="hero">
+    <div class="landscape">
+      {{ $art := .Resources.Get "athas.webp" }}
+      <div class="painting" style="--art: url('{{ $art.RelPermalink }}')"></div>
+      <div class="wrap">
+        <div class="intro">
+          <div class="emblem" aria-hidden="true">
+            <svg><use href="#wing"/></svg>
+            <svg class="solar"><use href="#sun"/></svg>
+            <svg><use href="#wing"/></svg>
+          </div>
+          <h1 aria-label="{{ .Title }}">
+            <span class="game-title">{{ .Params.headline }}</span>
+            <span class="part">{{ .Params.subtitle }}</span>
+            <span class="edition">{{ .Params.edition }}</span>
+          </h1>
+          <p class="promise">Play natively without DOSBox. Load your DOS saves or start a new game with {{ .Params.fixes }} optional bug fixes.</p>
+          <p class="platform">Windows <span aria-hidden="true">◆</span> Linux <em>(experimental)</em></p>
+          <div class="actions">
+            <a class="btn" href="#download"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Download {{ $version }}</a>
+            <a class="btn ghost" href="{{ $repo }}">GitHub <b aria-hidden="true">↗</b></a>
+          </div>
+          <div class="need">Original game required <a href="{{ .Params.gog }}">GOG ↗</a><a href="{{ .Params.steam }}">Steam ↗</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="gallery" role="group" aria-label="Game screenshots" data-gallery>
+        {{ range .Params.gallery }}
+          {{ partial "projects/shot.html" . }}
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter sand" id="modes">
+    <div class="wrap">
+      <h2>Classic or Fixed?</h2>
+      <p class="lead">Classic preserves the original game’s behaviour. Fixed corrects {{ .Params.fixes }} bugs. Choose a mode in the launcher when you start a game. Each save keeps its own mode.</p>
+      <table aria-label="Examples of differences between Classic and Fixed">
+        <thead>
+          <tr>
+            <th scope="col">In play</th>
+            <th scope="col">Classic <small>Default</small></th>
+            <th scope="col">Fixed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><svg aria-hidden="true"><use href="#ward"/></svg><span>Energy Containment</span></th>
+            <td>Energy Containment can block healing spells and blessings.</td>
+            <td>It stops fire, cold and lightning. Healing and blessings get through.</td>
+          </tr>
+          <tr>
+            <th scope="row"><svg aria-hidden="true"><use href="#bow"/></svg><span>Archery</span></th>
+            <td>With only a few arrows left, a kill can end an archer’s turn too soon.</td>
+            <td>The archer can fire again if they still have shots and arrows left.</td>
+          </tr>
+          <tr>
+            <th scope="row"><svg aria-hidden="true"><use href="#spark"/></svg><span>Psionic points</span></th>
+            <td>When a character levels up, the game uses the selected party member’s Wisdom for the bonus.</td>
+            <td>The bonus uses the Wisdom of the character who gained the level.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="center">
+        <a class="textlink" href="{{ $docs }}/ORIGINAL_BUGS.md#corrected-in-the-fixed-mode">See all {{ .Params.fixes }} fixes on GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter dark" id="display">
+    <div class="wrap split">
+      <div class="copy">
+        <p class="kicker">Display options</p>
+        <h2>The original pixels</h2>
+        <p>Keep the square pixels of the 320 × 200 image or see it in the 4:3 proportions of a CRT monitor. Try both on the same scene.</p>
+        <fieldset class="control">
+          <legend>Aspect ratio</legend>
+          <div class="choices">
+            <label><input type="radio" name="aspect" value="raw" checked>Square pixels</label>
+            <label><input type="radio" name="aspect" value="crt" id="crt">4:3 monitor</label>
+          </div>
+        </fieldset>
+        <fieldset class="control">
+          <legend>Picture filter</legend>
+          <div class="choices">
+            <label><input type="radio" name="filter" value="sharp" checked>Sharp</label>
+            <label><input type="radio" name="filter" value="smooth" id="smooth">Smooth</label>
+          </div>
+        </fieldset>
+        <p class="fine">Choose a window size up to 8× or press <kbd>Alt</kbd> + <kbd>Enter</kbd> for full screen. Integer scaling keeps each pixel the same size.</p>
+      </div>
+      <div class="viewer">
+        {{ $scenes := dict "id" "screen" "label" "Preview scene" "options" .Params.scenes }}
+        <div class="stage">{{ partial "projects/comparison.html" $scenes }}</div>
+        {{ partial "projects/choices.html" $scenes }}
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter sand" id="party">
+    <div class="wrap">
+      <h2>Party shortcuts</h2>
+      <p class="lead">Press <kbd>1</kbd> to <kbd>4</kbd> to switch characters, even with an inventory or character sheet open.</p>
+      <div class="pair" data-gallery>
+        <figure>
+          {{ partial "projects/shot.html" (dict "image" "inventory.png" "caption" "Inventory") }}
+          <figcaption><kbd>I</kbd> Open the inventory</figcaption>
+        </figure>
+        <figure>
+          {{ partial "projects/shot.html" (dict "image" "character-sheet.png" "caption" "Character sheet") }}
+          <figcaption><kbd>V</kbd> View the character sheet</figcaption>
+        </figure>
+      </div>
+      <div class="keys">
+        <span><kbd>M</kbd> Region map</span>
+        <span><kbd>C</kbd> Centre on character</span>
+        <span><kbd>Tab</kbd> Command bar</span>
+        <span><kbd>F1</kbd> Save</span>
+        <span><kbd>F2</kbd> Load</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter dark" id="launcher">
+    <div class="wrap">
+      <h2>The launcher</h2>
+      <p class="lead">Point the launcher at your game folder and press Play. Your settings, saves and mods stay separate from the original installation.</p>
+      <div class="launcher-grid">
+        {{ $launcher := dict "id" "setup" "label" "Launcher screenshots" "options" .Params.launcher "descriptions" true }}
+        {{ partial "projects/choices.html" $launcher }}
+        {{ partial "projects/comparison.html" $launcher }}
+      </div>
+      <div class="modnote">
+        <h3>GFF mods</h3>
+        <p>Install new artwork, translations or scripts in their own folders. A mod can replace a single image or line of text while the game reads the rest from your copy. <a href="{{ $docs }}/SETTINGS.md#mods">Mod guide ↗</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter sand" id="music">
+    <div class="wrap">
+      <h2>Three ways to hear the score</h2>
+      <p class="lead">Choose a music device in the launcher. The original Sound Blaster effects play alongside all three, straight from your game files.</p>
+      <div class="soundset">
+        <article>
+          <svg class="device" viewBox="0 0 200 104" aria-hidden="true"><use href="#opl"/></svg>
+          <h3>AdLib &amp; Sound Blaster</h3>
+          <p>Hear the original FM instruments through an emulated Yamaha OPL2 chip. Works on Windows and Linux.</p>
+        </article>
+        <article>
+          <svg class="device" viewBox="0 0 200 104" aria-hidden="true"><use href="#midi"/></svg>
+          <h3>General MIDI</h3>
+          <p>Play the General MIDI score through the Windows synthesizer or your preferred Windows MIDI device.</p>
+        </article>
+        <article>
+          <svg class="device" viewBox="0 0 200 104" aria-hidden="true"><use href="#mt32"/></svg>
+          <h3>Roland MT-32</h3>
+          <p>Play the MT-32 arrangements through Munt with your own MT-32 or CM-32L control and PCM ROMs.</p>
+        </article>
+      </div>
+      <div class="record">
+        <h3>Checked against the DOS original</h3>
+        <p>We compared the C# engine with recorded DOS sessions across 33 regions, 55 fights and 250 scripts. Manual playtesting is still in progress.</p>
+        <a class="textlink" href="{{ $source }}#status">Testing notes ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter dark" id="download">
+    <div class="wrap">
+      <h2>Download {{ $version }}</h2>
+      <p class="lead">Choose your platform. The download includes the .NET runtime.</p>
+      <div class="actions">
+        <a class="btn" href="{{ $package }}-win-x64.zip"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Windows x64 <small>ZIP</small></a>
+        <a class="btn" href="{{ $package }}-linux-x64.tar.gz"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Linux x64 <small>Experimental · TAR.GZ</small></a>
+      </div>
+      <div class="original">
+        <strong>Original game required</strong>
+        <p><em>Dark Sun: Shattered Lands</em> is included in the <em>Dungeons &amp; Dragons Dark Sun Series</em> bundle.</p>
+        <div><a href="{{ .Params.gog }}">Buy on GOG ↗</a><a href="{{ .Params.steam }}">Buy on Steam ↗</a></div>
+      </div>
+      <div class="details">
+        <div>
+          <h3>First launch</h3>
+          <p>Unpack the download and run <code>DarkSun Launcher.exe</code> on Windows or <code>./DarkSun-Launcher</code> on Linux. Select the DOS 1.10 folder containing <code>DSUN.EXE</code> and the game’s GFF files. Press <strong>Play</strong>.</p>
+        </div>
+        <div>
+          <h3>Bring your saves</h3>
+          <p>Copy your DOS <code>.SAV</code> files into the <a href="{{ $source }}#getting-started">saves folder</a> to continue in Classic. When moving a Fixed save, copy its <code>.MODE</code> file as well.</p>
+        </div>
+      </div>
+      <div class="refs">
+        <a href="{{ $repo }}">GitHub ↗</a>
+        <a href="{{ $repo }}/releases/tag/v{{ $version }}">Release notes ↗</a>
+        <a href="{{ $repo }}/issues">Report an issue ↗</a>
+      </div>
+    </div>
+  </section>
+{{ end }}
+
+{{ define "footer" }}
+  <footer>
+    <div class="wrap">
+      <div>
+        <strong>Arkana Mechanika Studios</strong>
+        <a href="{{ .Parent.RelPermalink }}">Other projects</a>
+        <a class="toplink" href="#top">Back to top ↑</a>
+      </div>
+      <p><strong>Disclaimer</strong> &nbsp; <em>Dark Sun: Shattered Lands</em> © 1993 SSI / TSR. Dark Sun Enhanced is an independent, unofficial fan project. It is not affiliated with or endorsed by the game’s rights holders. All trademarks belong to their respective owners. No original game files are included in the download.</p>
+    </div>
+  </footer>
+  {{ partial "projects/viewer.html" . }}
+{{ end }}

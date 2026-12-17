@@ -1,0 +1,17 @@
+{{ $home := site.GetPage "/projects/hardwar" }}
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Arkana Mechanika Studios</strong>
+      <a href="{{ $home.RelPermalink }}">Hardwar+</a>
+      {{ range $home.RegularPages.ByWeight }}
+        <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+      {{ end }}
+      <a href="{{ $home.Parent.RelPermalink }}">Other projects</a>
+      <a href="mailto:arkana.mechanika.studios@gmail.com">Contact</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+    <p>Hardwar+ is an independent, unofficial fan project. It is not affiliated with or endorsed by the owners of Hardwar. All trademarks belong to their respective owners. Hardwar+ requires your own copy of the game and includes no original game files.</p>
+    <p>© {{ now.Year }} Arkana Mechanika Studios · Hardwar+ · GPL-3.0-or-later</p>
+  </div>
+</footer>
