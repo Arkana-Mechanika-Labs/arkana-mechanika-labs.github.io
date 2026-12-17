@@ -80,7 +80,7 @@ Darklands 483.07 as a native program for today's machines, every rule checked ag
 <div class="drm-body">
 <h3 id="13-the-battle-fixes-and-mods-in-the-works">The battle fixes and mods</h3>
 
-[1.3.0-rc1](/news/1.3.0-rc1-released/) is out, the first release under the name Walpurgis, with mods, travel maps in picture packs and 19 more fixes. If nothing serious turns up in about a week, the same build is named 1.3.0. The plan for 1.3:
+[1.3.0-rc1](/news/1.3.0-rc1-released/) is out, the first release under the name Walpurgis, with mods, travel maps in picture packs and 26 more bug fixes. If nothing serious turns up in about a week, the same build is named 1.3.0. The plan for 1.3:
 
 - the battle engine restructured, checked against the original after every change, and then the battle fixes;
 - the remaining sets of fixes of the original's bugs, set by set, and fixes for the problems players report;
