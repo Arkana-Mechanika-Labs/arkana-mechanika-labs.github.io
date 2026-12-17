@@ -232,7 +232,7 @@ holds: nothing here is promised, and nothing has a date.
   <div class="drs-teaser"><span class="drs-state">Being researched</span><strong>Passages by river</strong><span>The riverboat landing lists passages on the Vistula, the Danube and the Maas, with nowhere for them to go.</span></div>
   <div class="drs-teaser"><span class="drs-state">Being researched</span><strong>The merchants' commissions</strong><span>A foreign merchant's dangerous errand, and the merchants' rewards for a great service: a masterwork piece, a relic, a white stallion. The rewards are there; the words of the offer are not.</span></div>
   <div class="drs-teaser"><span class="drs-state">Being researched</span><strong>The first mines</strong><span>Scenes of the earliest releases that later ones took out: a blessing at a stone crucifix, a dwarves' ambush, and a peaceful way past the dwarf in the pit.</span></div>
-  <a class="drs-teaser drs-teaser-more" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/faithfulness/RESTORATION.md"><span class="drs-state">And more</span><strong>More…</strong><span>The jewellers' guild, companions who lose patience, a fifth port at the docks, quest notices never posted, horses spent after the dragon, and dozens more. Every item is in the restoration register, with its sources.</span><span class="drs-go">Read the register →</span></a>
+  <a class="drs-teaser drs-teaser-more" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/faithfulness/RESTORATION.md"><span class="drs-state">And more</span><strong>More…</strong><span>The jewellers' guild, companions who lose patience, a fifth port at the docks, quest notices never posted, horses spent after the dragon, and dozens more. Every item is in the restoration register, with its sources.</span><span class="drs-go">Read the register →</span></a>
 </div>
 
 <p class="drs-note">Some of what the designers spoke of, such as battles on horseback, left little or nothing in the game's files. Those cannot be restored from the game itself, and are not on this list.</p>
@@ -242,12 +242,12 @@ holds: nothing here is promised, and nothing has a date.
 <h2 id="more">More</h2>
 
 - Each item's full page, with every screenshot and where it comes from:
-  [what Restored adds](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/RESTORED.md),
-  [the physician's second door](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/restored/physician-door.md),
-  [weapons training with the city guard](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/restored/guard-training.md),
-  [the clothmakers' guild by day](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/restored/cloth-guild-by-day.md)
-  and [the prison rescue](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/restored/prison-rescue.md).
-- [The restoration register](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/faithfulness/RESTORATION.md):
+  [what Restored adds](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/RESTORED.md),
+  [the physician's second door](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/physician-door.md),
+  [weapons training with the city guard](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/guard-training.md),
+  [the clothmakers' guild by day](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/cloth-guild-by-day.md)
+  and [the prison rescue](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/prison-rescue.md).
+- [The restoration register](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/faithfulness/RESTORATION.md):
   every item considered, its sources, and the ones set aside and why.
 - [The roadmap](/roadmap/): what comes next.
 - Try it: [Download](/download/).

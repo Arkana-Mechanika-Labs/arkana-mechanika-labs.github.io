@@ -28,7 +28,7 @@ The next release reworks the engine once instead of piece by piece: the Fixed ga
 
 When the engine is ready, the mod format is fixed and the tools follow: mods for pictures, sounds, texts, cards and quests, items, rules, battles, the map and the screens, and editors for each in the Darklands Workshop, showing every change in the running game.
 
-**The mod specification is open for review now.** Read the [draft](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/modding/SPEC-DRAFT.md) and tell us on the [Discord](https://discord.gg/HjzWvmHhqZ) what you would want to make and what is missing.
+**The mod specification is open for review now.** Read the [draft](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/modding/SPEC-DRAFT.md) and tell us on the [Discord](https://discord.gg/HjzWvmHhqZ) what you would want to make and what is missing.
 
 ## How you can help
 

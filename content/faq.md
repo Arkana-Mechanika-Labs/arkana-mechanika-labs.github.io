@@ -8,7 +8,7 @@ width: normal
 
 ### Is it playable?
 
-Yes. Since version 1.0 it plays the whole game: character creation, cities, inns and shops, guilds, banks and churches, the world map and its encounters, real-time battles, camping, saints and alchemy, saving and loading. [Download it here](/download/). If you find something that plays differently from the original, please [report it](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/issues).
+Yes. Since version 1.0 it plays the whole game: character creation, cities, inns and shops, guilds, banks and churches, the world map and its encounters, real-time battles, camping, saints and alchemy, saving and loading. [Download it here](/download/). If you find something that plays differently from the original, please [report it](https://github.com/Arkana-Mechanika-Studios/walpurgis/issues).
 
 ### Do I need the original game?
 
@@ -40,7 +40,7 @@ Mostly. [The Darklands FAQ 4.0](/community-faq/) continues it with the correctio
 
 ### Where do I report a bug?
 
-On the [Discord](https://discord.gg/HjzWvmHhqZ), or as an issue on [GitHub](https://github.com/Arkana-Mechanika-Studios/darklands-restoration).
+On the [Discord](https://discord.gg/HjzWvmHhqZ), or as an issue on [GitHub](https://github.com/Arkana-Mechanika-Studios/walpurgis).
 
 ## The project
 
@@ -54,7 +54,7 @@ The original program's own functions run in an emulated processor, from your cop
 
 ### Is the source code available?
 
-Yes, on GitHub: [Arkana-Mechanika-Studios/darklands-restoration](https://github.com/Arkana-Mechanika-Studios/darklands-restoration). The game logic is kept apart from graphics, sound and input, so other hosts can be built on the same core; each piece of code cites the place in the original program it reproduces.
+Yes, on GitHub: [Arkana-Mechanika-Studios/walpurgis](https://github.com/Arkana-Mechanika-Studios/walpurgis). The game logic is kept apart from graphics, sound and input, so other hosts can be built on the same core; each piece of code cites the place in the original program it reproduces.
 
 ### Is this an official Darklands release?
 

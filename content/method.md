@@ -28,7 +28,7 @@ The original's bugs are part of Darklands, so the **Original** rules keep them, 
 
 ## Open records
 
-The source code is public: [Arkana-Mechanika-Studios/darklands-restoration](https://github.com/Arkana-Mechanika-Studios/darklands-restoration). In it:
+The source code is public: [Arkana-Mechanika-Studios/walpurgis](https://github.com/Arkana-Mechanika-Studios/walpurgis). In it:
 
 - `docs/TRACEABILITY.md` explains how each piece of code cites the original program;
 - `docs/faithfulness` holds the registers of differences, kept bugs and open questions, and the reports of the checks;

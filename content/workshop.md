@@ -15,13 +15,13 @@ toc: false
     <p class="dld-links"><a href="#install">How to install</a> · <a href="#the-cards-page">The Cards page</a> · <a href="#mods-preview">Mods: a preview</a> · <a href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">Video tutorial ↗</a></p>
   </div>
   <div class="dld-builds">
-    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsWorkshop-1.2.0-beta.3-win-x64.zip">
+    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.2.0/DarklandsWorkshop-1.2.0-beta.3-win-x64.zip">
       <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>
       <span class="dld-os">Windows</span>
       <span class="dld-file">DarklandsWorkshop-1.2.0-beta.3-win-x64.zip · 93 MB</span>
       <span class="dld-get">Download the Workshop</span>
     </a>
-    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsWorkshop-1.2.0-beta.3-linux-x64.tar.gz">
+    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.2.0/DarklandsWorkshop-1.2.0-beta.3-linux-x64.tar.gz">
       <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 9l3 3-3 3M12 15h5"/></svg>
       <span class="dld-os">Linux <em>experimental</em></span>
       <span class="dld-file">DarklandsWorkshop-1.2.0-beta.3-linux-x64.tar.gz · 91 MB</span>
@@ -145,7 +145,7 @@ toc: false
   <div class="dld-step">
     <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
     <h3>Update the game</h3>
-    <p>You need <strong>Walpurgis 1.2.0</strong>: get it from the <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0">same release</a> or the <a href="/download/">Download page</a> and unzip it over your game (your saved games and settings stay). The Workshop plays your translation with the game beside it, and an older game cannot start the way the Workshop asks it to. With an older game, the Workshop says so and tells you which release to get; the editor still works until then.</p>
+    <p>You need <strong>Walpurgis 1.2.0</strong>: get it from the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.2.0">same release</a> or the <a href="/download/">Download page</a> and unzip it over your game (your saved games and settings stay). The Workshop plays your translation with the game beside it, and an older game cannot start the way the Workshop asks it to. With an older game, the Workshop says so and tells you which release to get; the editor still works until then.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h6l2 2h10V19H3z"/><path d="M12 11.5v5M9.5 14l2.5 2.5 2.5-2.5"/></svg>
@@ -185,13 +185,13 @@ toc: false
       <strong>Sample packs</strong>
       <span>The start page lists short excerpts of the game's opening in French, Spanish, Polish, Russian, Greek, Japanese and Korean. Play one in the game, or start your own pack from it.</span>
     </div>
-    <a class="dlw-guide" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/TRANSLATING.md" target="_blank" rel="noopener noreferrer">
+    <a class="dlw-guide" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/TRANSLATING.md" target="_blank" rel="noopener noreferrer">
       <strong>The translator's guide ↗</strong>
       <span>Step by step. It comes with the Workshop (its <code>docs</code> folder, and the start page's link).</span>
     </a>
     <div class="dlw-guide">
       <strong>The reference</strong>
-      <span>Language packs, their files and fonts: <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/LOCALISATION.md" target="_blank" rel="noopener noreferrer">LOCALISATION.md ↗</a>. The Cards page's technical detail: <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/blob/master/docs/CARD-MAP.md" target="_blank" rel="noopener noreferrer">CARD-MAP.md ↗</a>.</span>
+      <span>Language packs, their files and fonts: <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/LOCALISATION.md" target="_blank" rel="noopener noreferrer">LOCALISATION.md ↗</a>. The Cards page's technical detail: <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/CARD-MAP.md" target="_blank" rel="noopener noreferrer">CARD-MAP.md ↗</a>.</span>
     </div>
   </div>
 </div>
@@ -239,6 +239,6 @@ toc: false
   <p class="dla-aside">Problems with the Workshop go in a report: its <strong>…</strong> menu, <strong>Report a problem…</strong>, makes a zip to attach to the GitHub form (nothing is sent by itself).</p>
   <div class="dla-actions">
     <a class="dl-btn dl-btn-primary" href="https://discord.gg/HjzWvmHhqZ" target="_blank" rel="noopener noreferrer">Join the Discord ↗</a>
-    <a class="dl-btn dl-btn-ghost" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/issues/new/choose" target="_blank" rel="noopener noreferrer">Report a problem ↗</a>
+    <a class="dl-btn dl-btn-ghost" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/issues/new/choose" target="_blank" rel="noopener noreferrer">Report a problem ↗</a>
   </div>
 </div>

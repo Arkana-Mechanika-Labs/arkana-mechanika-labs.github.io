@@ -16,7 +16,7 @@ params:
     <div class="drp-hero-buttons">
       <a href="/download/" class="drp-btn drp-btn-primary">Download 1.2</a>
       <a href="https://discord.gg/HjzWvmHhqZ" class="drp-btn drp-btn-outline" target="_blank" rel="noopener noreferrer">Join the Discord ↗</a>
-      <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration" class="drp-btn drp-btn-outline" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+      <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis" class="drp-btn drp-btn-outline" target="_blank" rel="noopener noreferrer">Source code ↗</a>
     </div>
   </div>
   <div class="drp-hero-art">

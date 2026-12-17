@@ -9,16 +9,16 @@ type: dlpage
   <div class="dld-intro">
     <div class="dl-kicker">Version 1.2.0 · December 9, 2026</div>
     <p class="dlp-lead">Darklands as a native program for today's machines. Choose the rules you play, Original, Fixed or Restored, and switch a game you are already playing.</p>
-    <p class="dld-links"><a href="/news/1.2.0-released/">What's new in 1.2</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
+    <p class="dld-links"><a href="/news/1.2.0-released/">What's new in 1.2</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
   </div>
   <div class="dld-builds">
-    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-win-x64.zip">
+    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.2.0/DarklandsRP-1.2.0-win-x64.zip">
       <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
       <span class="dld-os">Windows</span>
       <span class="dld-file">DarklandsRP-1.2.0-win-x64.zip · 45 MB</span>
       <span class="dld-get">Download for Windows</span>
     </a>
-    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/download/v1.2.0/DarklandsRP-1.2.0-linux-x64.tar.gz">
+    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.2.0/DarklandsRP-1.2.0-linux-x64.tar.gz">
       <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="3"/><rect x="7.5" y="9" width="9" height="6" rx=".8"/><path d="M4.5 12h1.5M5.25 11.25v1.5"/><circle cx="19" cy="11" r=".6"/><circle cx="19" cy="13.5" r=".6"/></svg>
       <span class="dld-os">Linux and Steam Deck</span>
       <span class="dld-file">DarklandsRP-1.2.0-linux-x64.tar.gz · 45 MB</span>
@@ -86,7 +86,7 @@ Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ)
     <div class="dl-kicker">Translating</div>
     <h3 id="translating-the-darklands-workshop-beta">The Walpurgis Workshop (beta)</h3>
 
-The **Walpurgis Workshop** is the translators' editor. Use [Workshop 1.2.0-beta.3](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases/tag/v1.2.0), in the same release as the game 1.2.0 above: it needs that game, and has the Cards page. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
+The **Walpurgis Workshop** is the translators' editor. Use [Workshop 1.2.0-beta.3](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.2.0), in the same release as the game 1.2.0 above: it needs that game, and has the Cards page. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
 
 To play in another language, put a language pack in `packs/languages` and choose it on the launcher's Advanced tab.
 
@@ -136,7 +136,7 @@ The keys and the mouse are the original's (Alt-S save, Alt-L load, Alt-P pause, 
 
 ## Release notes
 
-The full notes of each release are on [GitHub](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/releases).
+The full notes of each release are on [GitHub](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases).
 
 ### 1.2.0 — December 9, 2026
 
@@ -208,7 +208,7 @@ SHA-256 of the Windows zip: `8c98cce8801627e34a1808df7b2f6fa9ce3604e231afe0f7b9a
 
 ### 1.0.0-rc4 — November 12, 2026
 
-The fourth release candidate of 1.0. It fixes what goes wrong when you split the party over several floors of a castle, a mine or another dungeon, from a player's report ([issue #3](https://github.com/Arkana-Mechanika-Studios/darklands-restoration/issues/3)). Use Stairs and U bring members back by their own stairs. Doors, chests, traps, alarms, enemies and missiles act only on their own floor. Nobody is lost as "Away", stuck in a wall or left outside the map by a split. These are bugs of the 1992 game: the testers' faithful mode keeps them. Everything else plays as in rc3; all 1,017 recorded battles and sessions agree with the original. Your saved games and settings carry over.
+The fourth release candidate of 1.0. It fixes what goes wrong when you split the party over several floors of a castle, a mine or another dungeon, from a player's report ([issue #3](https://github.com/Arkana-Mechanika-Studios/walpurgis/issues/3)). Use Stairs and U bring members back by their own stairs. Doors, chests, traps, alarms, enemies and missiles act only on their own floor. Nobody is lost as "Away", stuck in a wall or left outside the map by a split. These are bugs of the 1992 game: the testers' faithful mode keeps them. Everything else plays as in rc3; all 1,017 recorded battles and sessions agree with the original. Your saved games and settings carry over.
 
 SHA-256 of the Windows zip: `e005e465a31b294926f435efcef293af50595ded27fe6fcbc1ed024b4aefe8f2`; of the Linux archive: `09a080abeef8bf214dd709f97b739fddba3f22e23685a5f1abeafcad01b0137a`
 
@@ -278,4 +278,4 @@ SHA-256 of the zip: `5455c82c80939a7b74487fbd34041b10793c044470adc1c8d43acedd34b
 
 ## Source code
 
-The source code is on GitHub: [Arkana-Mechanika-Studios/darklands-restoration](https://github.com/Arkana-Mechanika-Studios/darklands-restoration). Its README explains how to build it and how it is organized.
+The source code is on GitHub: [Arkana-Mechanika-Studios/walpurgis](https://github.com/Arkana-Mechanika-Studios/walpurgis). Its README explains how to build it and how it is organized.
