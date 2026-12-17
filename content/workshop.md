@@ -1,13 +1,13 @@
 ---
 title: The Walpurgis Workshop
-description: "The Walpurgis Workshop (beta): a free editor for translating the whole of Darklands into your language, with fonts for your alphabet and a Cards page that shows how the game's cards fit together. Beta 1.2.0-beta.3, with the game's 1.2.0. Mods come next, with the game's 1.3."
+description: "The Walpurgis Workshop (beta): a free editor for translating the whole of Darklands into your language, with fonts for your alphabet and a Cards page that shows how the game's cards fit together. Beta 1.3.0-beta.1, with the game's 1.3.0-rc1, and five example mods."
 type: dlpage
 toc: false
 ---
 
 <div class="dld-top">
   <div class="dld-intro">
-    <div class="dl-kicker">Beta 1.2.0-beta.3 · for the game 1.2.0</div>
+    <div class="dl-kicker">Beta 1.3.0-beta.1 · for the game 1.3.0-rc1 or later</div>
     <p class="dlp-lead">Play Darklands in your language. The Workshop is a free editor for translating the whole game: the card texts, the screens, the names of items, places and saints, and the battle messages.</p>
     <p>It shows every text as the game draws it, checks your translation with the game's own check, and starts the game at the text you are working on. It is a beta, made for translators who are not programmers.</p>
     <p>Nothing of the original game comes with the Workshop: it reads the game's texts, pictures and fonts from your own copy of Darklands, on your computer.</p>
@@ -15,16 +15,16 @@ toc: false
     <p class="dld-links"><a href="#install">How to install</a> · <a href="#the-cards-page">The Cards page</a> · <a href="#mods-preview">Mods: a preview</a> · <a href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">Video tutorial ↗</a></p>
   </div>
   <div class="dld-builds">
-    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.2.0/DarklandsWorkshop-1.2.0-beta.3-win-x64.zip">
+    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/WalpurgisWorkshop-1.3.0-beta.1-win-x64.zip">
       <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>
       <span class="dld-os">Windows</span>
-      <span class="dld-file">DarklandsWorkshop-1.2.0-beta.3-win-x64.zip · 93 MB</span>
+      <span class="dld-file">WalpurgisWorkshop-1.3.0-beta.1-win-x64.zip · 97 MB</span>
       <span class="dld-get">Download the Workshop</span>
     </a>
-    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.2.0/DarklandsWorkshop-1.2.0-beta.3-linux-x64.tar.gz">
+    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/WalpurgisWorkshop-1.3.0-beta.1-linux-x64.tar.gz">
       <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 9l3 3-3 3M12 15h5"/></svg>
       <span class="dld-os">Linux <em>experimental</em></span>
-      <span class="dld-file">DarklandsWorkshop-1.2.0-beta.3-linux-x64.tar.gz · 91 MB</span>
+      <span class="dld-file">WalpurgisWorkshop-1.3.0-beta.1-linux-x64.tar.gz · 94 MB</span>
       <span class="dld-get">Download for Linux</span>
     </a>
   </div>
@@ -145,17 +145,17 @@ toc: false
   <div class="dld-step">
     <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
     <h3>Update the game</h3>
-    <p>You need <strong>Walpurgis 1.2.0</strong>: get it from the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.2.0">same release</a> or the <a href="/download/">Download page</a> and unzip it over your game (your saved games and settings stay). The Workshop plays your translation with the game beside it, and an older game cannot start the way the Workshop asks it to. With an older game, the Workshop says so and tells you which release to get; the editor still works until then.</p>
+    <p>You need <strong>Walpurgis 1.3.0-rc1</strong> or later: get it from the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.3.0-rc1">same release</a> or the <a href="/download/">Download page</a> and unzip it over your game (your saved games and settings stay). The Workshop plays your translation with the game beside it, and an older game cannot start the way the Workshop asks it to. With an older game, the Workshop says so and tells you which release to get; the editor still works until then.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h6l2 2h10V19H3z"/><path d="M12 11.5v5M9.5 14l2.5 2.5 2.5-2.5"/></svg>
     <h3>Unzip into the game's folder</h3>
-    <p>Download the Workshop above and unzip it into the game's folder (the one with <code>DarklandsRP.exe</code>). It makes a <code>Workshop</code> folder there. On Linux, unpack it with <code>tar</code>.</p>
+    <p>Download the Workshop above and unzip it into the game's folder (the one with <code>Walpurgis.exe</code>). It makes a <code>Workshop</code> folder there. On Linux, unpack it with <code>tar</code>.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">3</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>
     <h3>Start it</h3>
-    <p>Start <code>Workshop\DarklandsWorkshop</code>. The first time, it looks for your Darklands as the launcher does; if it cannot find it, choose the folder that holds <code>DARKLAND.EXE</code>.</p>
+    <p>Start <code>Workshop\WalpurgisWorkshop</code>. The first time, it looks for your Darklands as the launcher does; if it cannot find it, choose the folder that holds <code>DARKLAND.EXE</code>.</p>
   </div>
 </div>
 

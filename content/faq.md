@@ -16,7 +16,7 @@ Yes, your own copy of Darklands 483.07, for example the GOG or Steam release. No
 
 ### What do I need to run it?
 
-Windows x64 or Linux x64. No .NET installation and no DOSBox: on Windows, unpack the zip and start `DarklandsRP Launcher.exe` (or `DarklandsRP.exe` to go straight to the game). The Linux build, also meant for the Steam Deck, is on the [download page](/download/); SDL 3 comes with it.
+Windows x64 or Linux x64. No .NET installation and no DOSBox: on Windows, unpack the zip and start `Walpurgis Launcher.exe` (or `Walpurgis.exe` to go straight to the game). The Linux build, also meant for the Steam Deck, is on the [download page](/download/); SDL 3 comes with it.
 
 ### Does it play like the original?
 
@@ -32,7 +32,7 @@ Put your MT-32 or CM-32L ROM files in the `MT32_ROMS` folder next to the program
 
 ### Can I play in a bigger window, or full screen?
 
-Yes: `darklands.settings.json`, created next to the program on the first run, sets the window scale, any resolution, or full screen, and also the sound card and more.
+Yes: `walpurgis.settings.json`, created next to the program on the first run, sets the window scale, any resolution, or full screen, and also the sound card and more.
 
 ### Is the old darklands.net FAQ still right?
 

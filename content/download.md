@@ -7,21 +7,21 @@ type: dlpage
 
 <div class="dld-top">
   <div class="dld-intro">
-    <div class="dl-kicker">Version 1.2.0 · December 9, 2026</div>
-    <p class="dlp-lead">Darklands as a native program for today's machines. Choose the rules you play, Original, Fixed or Restored, and switch a game you are already playing.</p>
-    <p class="dld-links"><a href="/news/1.2.0-released/">What's new in 1.2</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
+    <div class="dl-kicker">Version 1.3.0-rc1 · December 17, 2026</div>
+    <p class="dlp-lead">Darklands as a native program for today's machines. Choose the rules you play, Original, Fixed or Restored, and add mods from the launcher's Mods tab.</p>
+    <p class="dld-links"><a href="/news/1.3.0-rc1-released/">What's new in 1.3.0-rc1</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
   </div>
   <div class="dld-builds">
-    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.2.0/DarklandsRP-1.2.0-win-x64.zip">
+    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/Walpurgis-1.3.0-rc1-win-x64.zip">
       <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
       <span class="dld-os">Windows</span>
-      <span class="dld-file">DarklandsRP-1.2.0-win-x64.zip · 45 MB</span>
+      <span class="dld-file">Walpurgis-1.3.0-rc1-win-x64.zip · 45 MB</span>
       <span class="dld-get">Download for Windows</span>
     </a>
-    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.2.0/DarklandsRP-1.2.0-linux-x64.tar.gz">
+    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/Walpurgis-1.3.0-rc1-linux-x64.tar.gz">
       <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="3"/><rect x="7.5" y="9" width="9" height="6" rx=".8"/><path d="M4.5 12h1.5M5.25 11.25v1.5"/><circle cx="19" cy="11" r=".6"/><circle cx="19" cy="13.5" r=".6"/></svg>
       <span class="dld-os">Linux and Steam Deck</span>
-      <span class="dld-file">DarklandsRP-1.2.0-linux-x64.tar.gz · 45 MB</span>
+      <span class="dld-file">Walpurgis-1.3.0-rc1-linux-x64.tar.gz · 45 MB</span>
       <span class="dld-get">Download for Linux</span>
     </a>
   </div>
@@ -45,29 +45,29 @@ type: dlpage
   <div class="dld-step">
     <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg>
     <h3>Unpack</h3>
-    <p>Unpack the zip into a folder of its own, or over your 1.1.x or 1.0 folder. No .NET installation is needed.</p>
+    <p>Unpack the zip into a folder of its own, or over your 1.2, 1.1.x or 1.0 folder: on its first start it copies your settings across from the old name and says so. No .NET installation is needed.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
     <h3>Start the launcher</h3>
-    <p>Start <code>DarklandsRP Launcher.exe</code>. It finds your Darklands by itself (GOG, Steam, or a folder next to it). Check the game folder and the settings: display, picture filter with a preview, sound and packs.</p>
+    <p>Start <code>Walpurgis Launcher.exe</code>. It finds your Darklands by itself (GOG, Steam, or a folder next to it). Check the game folder and the settings: display, picture filter with a preview, sound and packs.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">3</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>
     <h3>Play</h3>
-    <p>Press Play. It starts like the original: the banner, the opening, then the start screen. Later, <code>DarklandsRP.exe</code> starts the game directly.</p>
+    <p>Press Play. It starts like the original: the banner, the opening, then the start screen. Later, <code>Walpurgis.exe</code> starts the game directly. Mods are ticked and ordered on the launcher's <strong>Mods</strong> tab.</p>
   </div>
 </div>
 
 <figure class="dld-shot">
   <div class="dl-frame"><img src="/images/1.0.0-rc2/launcher.jpg" alt="The launcher, with the game folder, the display and sound settings and the Play button" loading="lazy"></div>
-  <figcaption>The launcher. Its settings are kept in <code>darklands.settings.json</code>.</figcaption>
+  <figcaption>The launcher. Its settings are kept in <code>walpurgis.settings.json</code>.</figcaption>
 </figure>
 
 <details class="dld-older">
 <summary>What is in the zip</summary>
 
-`DarklandsRP.exe`, `DarklandsRP Launcher.exe`, `SDL3.dll`, `libmt32emu.dll`, an `MT32_ROMS` folder for your MT-32 ROM files, a `SOUNDFONT` folder for a SoundFont of your own, `mods` and `packs` folders (with the HD fonts pack, and room for language and sound packs), the licence, the third-party notices, the guides and the release notes.
+`Walpurgis.exe`, `Walpurgis Launcher.exe`, `SDL3.dll`, `libmt32emu.dll`, an `MT32_ROMS` folder for your MT-32 ROM files, a `SOUNDFONT` folder for a SoundFont of your own, `mods` and `packs` folders (with the HD fonts pack, and room for language and sound packs), the licence, the third-party notices, the guides and the release notes.
 
 </details>
 
@@ -86,7 +86,7 @@ Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ)
     <div class="dl-kicker">Translating</div>
     <h3 id="translating-the-darklands-workshop-beta">The Walpurgis Workshop (beta)</h3>
 
-The **Walpurgis Workshop** is the translators' editor. Use [Workshop 1.2.0-beta.3](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.2.0), in the same release as the game 1.2.0 above: it needs that game, and has the Cards page. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
+The **Walpurgis Workshop** is the translators' editor. Use [Workshop 1.3.0-beta.1](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.3.0-rc1), in the same release as the game above: it needs the game 1.3.0-rc1 or later, has the Cards and Records pages, and comes with five example mods. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
 
 To play in another language, put a language pack in `packs/languages` and choose it on the launcher's Advanced tab.
 
@@ -98,7 +98,7 @@ To play in another language, put a language pack in `packs/languages` and choose
 
 <figure class="dld-tux"><img src="/images/download/tux.png" alt="Tux, the Linux penguin" loading="lazy"><figcaption>Tux by Larry Ewing, made with The GIMP.</figcaption></figure>
 
-`DarklandsRP-1.2.0-linux-x64.tar.gz` runs on Linux x64 and on the Steam Deck, in desktop mode or added to Steam as a non-Steam game. Unpack it with `tar` so that `DarklandsRP` stays executable, then start `./DarklandsRP-Launcher` for the settings or `./DarklandsRP` for the game. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. It has been tested on desktop Linux; on a real Steam Deck it has had little testing so far, so if something does not work, please report it with your distribution or device and what you saw.
+`Walpurgis-1.3.0-rc1-linux-x64.tar.gz` runs on Linux x64 and on the Steam Deck, in desktop mode or added to Steam as a non-Steam game. Unpack it with `tar` so that `Walpurgis` stays executable, then start `./Walpurgis-Launcher` for the settings or `./Walpurgis` for the game. Coming from 1.2, run `./install-desktop-entries` again to replace the old menu entries. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. It has been tested on desktop Linux; on a real Steam Deck it has had little testing so far, so if something does not work, please report it with your distribution or device and what you saw.
 
 ## Good to know
 
@@ -118,7 +118,7 @@ The game's own sound drivers play, as on a 1992 PC: by default the card set up i
 
 ### Saved games
 
-Saves go to the game's own `SAVES` folder, shared with the original game both ways. If that folder can't be written (a game installed under Program Files), they go to `%APPDATA%\DarklandsRestoration\SAVES`.
+Saves go to the game's own `SAVES` folder, shared with the original game both ways. If that folder can't be written (a game installed under Program Files), they go to `%APPDATA%\Walpurgis\SAVES`.
 
 </div>
 <div class="dld-fact dld-fact-wide">
@@ -127,7 +127,7 @@ Saves go to the game's own `SAVES` folder, shared with the original game both wa
 
 ### Settings and keys
 
-`darklands.settings.json` is commented and shows every default: the game folder, the saves folder, the window size (`"scale": 2`, any `"resolution"`, or `"fullscreen": true`), the picture filter (Sharp, Even, Soft, Soft CRT, HQ, CRT, CRT+), the sound card, the MT-32 ROM folder, and skipping the banner or the opening.
+`walpurgis.settings.json` is commented and shows every default: the game folder, the saves folder, the window size (`"scale": 2`, any `"resolution"`, or `"fullscreen": true`), the picture filter (Sharp, Even, Soft, Soft CRT, HQ, CRT, CRT+), the sound card, the MT-32 ROM folder, and skipping the banner or the opening.
 
 The keys and the mouse are the original's (Alt-S save, Alt-L load, Alt-P pause, F1–F5 character sheets, the menu bar on the right button or F10...). A few are new: **F12** saves a screenshot, **F11** opens a developer console, **Ctrl+F11** cycles the picture filters, and the mouse wheel moves the highlight in menus and lists (in a card's menu, ↑, ↓, the wheel and the number keys work wherever the pointer is).
 
@@ -137,6 +137,12 @@ The keys and the mouse are the original's (Alt-S save, Alt-L load, Alt-P pause, 
 ## Release notes
 
 The full notes of each release are on [GitHub](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases).
+
+### 1.3.0-rc1, December 17, 2026
+
+Version 1.3 opens the game to mods, and the program now has its own name, **Walpurgis, a native engine for Darklands**. A mod can add cards, change the game's items, cities, places, enemies, formulae and saints, add new items, enemy types, saints and potions, run quests, meet the party on the road and fight battles; the launcher's new **Mods** tab ticks and orders them, and the mod format is still in beta. Picture packs can redraw the travel map, with optional travel art: taller terrain, a traveller that moves smoothly, and the party walking behind trees and roofs. **Fixed** mends 19 more of the 1992 game's bugs, most of them in battles (91 in all), seven more bugs that damage a game or stop it are fixed in every rule set, and **Restored** adds the refund for a prayer on the saint's own day. Workshop 1.3.0-beta.1, in the same release, has a Records page and five example mods. All 1,057 recorded battles and sessions agree with the original. Your saved games and settings carry over: on its first start 1.3 copies your settings across from the old name and says so. If nothing serious turns up in about a week, the same build is named 1.3.0. [What's new](/news/1.3.0-rc1-released/).
+
+SHA-256 of the Windows zip: `ec35f821120efcca3d17d5dddc767b9e77aa05e4d634543c180da34fd5b64dc8`; of the Linux archive: `6c66793f172cd32f31b24c40a0c9f1e20b367110aeee38606150f2dea168bc87`
 
 ### 1.2.0 — December 9, 2026
 

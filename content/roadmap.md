@@ -58,8 +58,8 @@ Darklands 483.07 as a native program for today's machines, every rule checked ag
 <figure class="drm-art"><img src="/images/languages/church-el.jpg" alt="The city church card in Greek" loading="lazy"></figure>
 </li>
 
-<li class="drm-stop drm-now">
-<div class="drm-mark"><span class="drm-v">1.2</span><span class="drm-state">Out now</span></div>
+<li class="drm-stop drm-done">
+<div class="drm-mark"><span class="drm-v">1.2</span><span class="drm-state">Out</span></div>
 <div class="drm-body">
 <h3 id="12-choose-your-rules-out-now">Choose your rules</h3>
 
@@ -75,12 +75,12 @@ Darklands 483.07 as a native program for today's machines, every rule checked ag
 <figure class="drm-art"><img src="/images/1.2.0/restored-guard-training-7-agreed.png" alt="Weapons training with the city guard, one of the first restorations" loading="lazy"></figure>
 </li>
 
-<li class="drm-stop drm-next">
-<div class="drm-mark"><span class="drm-v">1.3</span><span class="drm-state">In the works</span></div>
+<li class="drm-stop drm-now">
+<div class="drm-mark"><span class="drm-v">1.3</span><span class="drm-state">Release candidate</span></div>
 <div class="drm-body">
 <h3 id="13-the-battle-fixes-and-mods-in-the-works">The battle fixes and mods</h3>
 
-Work on 1.3 began in December 2026. It ships as one release when it is ready, and there is no 1.2.x patch planned in between unless a real problem in 1.2 needs one. It brings:
+[1.3.0-rc1](/news/1.3.0-rc1-released/) is out, the first release under the name Walpurgis, with mods, travel maps in picture packs and 19 more fixes. If nothing serious turns up in about a week, the same build is named 1.3.0. The plan for 1.3:
 
 - the battle engine restructured, checked against the original after every change, and then the battle fixes;
 - the remaining sets of fixes of the original's bugs, set by set, and fixes for the problems players report;
