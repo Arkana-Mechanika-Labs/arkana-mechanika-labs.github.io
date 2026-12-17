@@ -1,0 +1,58 @@
+{{- $design := .Params.design -}}
+<!doctype html>
+<html lang="{{ site.Language.Lang }}" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }} · Arkana Mechanika Studios</title>
+  <meta name="description" content="{{ .Description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" type="image/png" href="/images/projects/studio.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Arkana Mechanika Studios">
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:description" content="{{ .Description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{- with .Params.art }}
+  <meta property="og:image" content="{{ . | absURL }}">
+  {{- end }}
+  {{- $sheets := slice "css/studio.css" "css/projects.css" -}}
+  {{- if eq $design "hardwar" }}{{ $sheets = slice "css/hardwar.css" }}{{ end -}}
+  {{- if eq $design "covert" }}{{ $sheets = slice "css/covert.css" }}{{ end -}}
+  {{- if eq $design "deep-seven" }}{{ $sheets = slice "css/deep-seven.css" }}{{ end -}}
+  {{- if eq $design "dark-sun" }}{{ $sheets = slice "css/dark-sun.css" }}{{ end -}}
+  {{- range $sheets }}
+    {{- with resources.Get . | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{- end }}
+  {{- end }}
+</head>
+<body class="design-{{ $design }}">
+  <a class="skip" href="#content">Skip to content</a>
+  {{ block "header" . }}
+  {{ $directory := site.GetPage "/projects" }}
+  <header class="studio-bar">
+    <div class="wrap">
+      <a class="signature" href="{{ $directory.RelPermalink }}">
+        <img src="/images/projects/studio.png" width="36" height="36" alt="">
+        <span>Arkana Mechanika<small>Studios</small></span>
+      </a>
+      {{ if eq . $directory }}
+        <a href="{{ site.Home.RelPermalink }}">← Walpurgis</a>
+      {{ else }}
+        <a href="{{ $directory.RelPermalink }}">← Other projects</a>
+      {{ end }}
+    </div>
+  </header>
+  {{ end }}
+  <main id="content">{{ block "main" . }}{{ end }}</main>
+  {{ block "footer" . }}
+  <footer class="studio-footer">
+    <div class="wrap">
+      <span>© {{ now.Year }} Arkana Mechanika Studios</span>
+      <a href="mailto:arkana.mechanika.studios@gmail.com">Contact the studio</a>
+    </div>
+  </footer>
+  {{ end }}
+</body>
+</html>

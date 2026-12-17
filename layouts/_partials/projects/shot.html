@@ -1,0 +1,13 @@
+{{- $image := page.Resources.Get .image -}}
+{{- if not $image }}{{ errorf "Missing screenshot %q on %s" .image page.RelPermalink }}{{ end -}}
+{{- $display := $image -}}
+{{- if .label }}{{ $display = $image.Resize "456x webp q86" }}{{ end -}}
+<a class="shot" href="{{ $image.RelPermalink }}" aria-label="Enlarge screenshot, {{ .caption }}">
+  <img src="{{ $display.RelPermalink }}" alt="{{ .caption }}" width="{{ $display.Width }}" height="{{ $display.Height }}" loading="lazy">
+  {{- if .label }}
+    <span>{{ if .preview }}<small>Preview</small>{{ end }}{{ .label }}</span>
+  {{- end }}
+  {{- if or (not .label) .expand }}
+    <svg aria-hidden="true"><use href="#expand"/></svg>
+  {{- end }}
+</a>

@@ -1,0 +1,7 @@
+<div class="frame{{ if .detail }} detail{{ end }}" id="{{ .id }}" data-gallery>
+  {{ range $i, $option := .options }}
+    <div data-panel="{{ $.id }}" data-value="{{ $i }}" {{ if not .selected }}hidden{{ end }}>
+      {{ partial "projects/shot.html" (dict "image" .image "caption" (.caption | default (printf "Launcher · %s" .label))) }}
+    </div>
+  {{ end }}
+</div>

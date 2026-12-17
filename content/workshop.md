@@ -7,10 +7,10 @@ toc: false
 
 <div class="dld-top">
   <div class="dld-intro">
-    <div class="dl-kicker">Beta 1.3.0-beta.1 · for the game 1.3.0-rc1 or later</div>
+    <div class="dl-kicker">Beta 1.3.0-beta.1 · for Walpurgis 1.3.0-rc1 or later</div>
     <p class="dlp-lead">Play Darklands in your language. The Workshop is a free editor for translating the whole game: the card texts, the screens, the names of items, places and saints, and the battle messages.</p>
     <p>It shows every text as the game draws it, checks your translation with the game's own check, and starts the game at the text you are working on. It is a beta, made for translators who are not programmers.</p>
-    <p>Nothing of the original game comes with the Workshop: it reads the game's texts, pictures and fonts from your own copy of Darklands, on your computer.</p>
+    <p>The Workshop reads text, pictures and fonts from your English copy of Darklands 483.07. It includes short translation samples in seven languages.</p>
     <p>It makes mods too, with five example mods to start from: see <a href="#mods-preview">Mods (beta)</a> at the end of this page.</p>
     <p class="dld-links"><a href="#install">How to install</a> · <a href="#the-cards-page">The Cards page</a> · <a href="#mods-preview">Mods (beta)</a> · <a href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">Video tutorial ↗</a></p>
   </div>
@@ -55,7 +55,7 @@ toc: false
   </div>
 </div>
 
-<p class="dlw-note">Short samples of the game's opening in French, Spanish, Polish, Russian, Greek, Japanese and Korean come with the Workshop, and the packs players make are listed on the <a href="/download/#language-packs">Download page</a>.</p>
+<p class="dlw-note">The Workshop includes samples of the opening in French, Spanish, Polish, Russian, Greek, Japanese and Korean. Players’ language packs are listed on the <a href="/download/#language-packs">Download page</a>.</p>
 
 <h2 id="what-it-does">What it does</h2>
 
@@ -78,7 +78,7 @@ toc: false
   <div class="dlw-feature">
     <svg class="dld-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-5a2 2 0 0 0-2 2"/><path d="M20 5v13h-5"/></svg>
     <h3>Glossary and exchange</h3>
-    <p>A glossary and pack variables (pronouns); export and import texts as JSON, CSV or XLIFF 2.0, or work with an AI translator (<strong>Copy for AI</strong>, <strong>Paste result</strong>).</p>
+    <p>Use a glossary and variables for pronouns. Import or export text as JSON, CSV or XLIFF 2.0. To work with an AI translator, use <strong>Copy for AI</strong> and <strong>Paste result</strong>. Check the selection before you share it.</p>
   </div>
   <div class="dlw-feature">
     <svg class="dld-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/><path d="M8 15h5"/></svg>
@@ -107,7 +107,7 @@ toc: false
   <div class="dla-text">
     <div class="dl-kicker">In the game</div>
     <h3 class="dlw-h3">Your pack in the game</h3>
-    <p>Here, the city church card in eight languages: seven from the sample packs, and Chinese from the pack by <a href="https://github.com/ycsqwan">ycsqwan</a>. To play a finished pack, put it in the game's <code>packs/languages</code> folder and choose it on the launcher's Advanced tab.</p>
+    <p>Here, the city church card in eight languages: seven from the sample packs, and Chinese from the pack by <a href="https://github.com/ycsqwan">ycsqwan</a>. To play a finished pack, put it in the <code>packs/languages</code> folder inside Walpurgis and choose it on the launcher's Advanced tab.</p>
   </div>
   <figure class="dla-figure">
     {{< language-show >}}
@@ -137,32 +137,32 @@ toc: false
   </figure>
 </div>
 
-<p class="dlw-note">The first time you open the page, the Workshop builds its card database from your own game folder. That takes about a minute, and is done again only when the Workshop or the game's files change. The database holds your game's texts, so it stays on your computer and is never sent anywhere.</p>
+<p class="dlw-note">The Workshop builds its card database on your computer from your Darklands installation. This takes about a minute the first time and runs again when the Workshop or the game files change. When you export text or use <strong>Copy for AI</strong>, review the selection before sharing it with another service.</p>
 
 <h2 id="install">Download and install</h2>
 
 <div class="dld-steps">
   <div class="dld-step">
     <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
-    <h3>Update the game</h3>
-    <p>You need <strong>Walpurgis 1.3.0-rc1</strong> or later: get it from the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.3.0-rc1">same release</a> or the <a href="/download/">Download page</a> and unzip it over your game (your saved games and settings stay). The Workshop plays your translation with the game beside it, and an older game cannot start the way the Workshop asks it to. With an older game, the Workshop says so and tells you which release to get; the editor still works until then.</p>
+    <h3>Install Walpurgis</h3>
+    <p>Get <strong>Walpurgis 1.3.0-rc1</strong> or later from the <a href="/download/">Download page</a> or the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.3.0-rc1">same release</a> as the Workshop. Install Walpurgis in its own folder, separate from Darklands. You can edit with an older engine, but you need version 1.3.0-rc1 or later to try a card in the game.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h6l2 2h10V19H3z"/><path d="M12 11.5v5M9.5 14l2.5 2.5 2.5-2.5"/></svg>
-    <h3>Unzip into the game's folder</h3>
-    <p>Download the Workshop above and unzip it into the game's folder (the one with <code>Walpurgis.exe</code>). It makes a <code>Workshop</code> folder there. On Linux, unpack it with <code>tar</code>.</p>
+    <h3>Unpack the Workshop</h3>
+    <p>Unpack the Workshop beside <code>Walpurgis.exe</code>. On Linux, use <code>tar</code> in the Walpurgis folder containing the <code>Walpurgis</code> executable. This creates a <code>Workshop</code> folder.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">3</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>
     <h3>Start it</h3>
-    <p>Start <code>Workshop\WalpurgisWorkshop</code>. The first time, it looks for your Darklands as the launcher does; if it cannot find it, choose the folder that holds <code>DARKLAND.EXE</code>.</p>
+    <p>Start <code>WalpurgisWorkshop</code> in the <code>Workshop</code> folder. If it cannot find Darklands, choose the original game folder containing <code>DARKLAND.EXE</code>.</p>
   </div>
 </div>
 
 <div class="dld-need dlw-need">
   <div class="dld-need-text">
     <strong>You also need your own copy of Darklands</strong>
-    <span>The English version, from GOG or Steam. Your translation is built on it: nothing of the game comes with the Workshop.</span>
+    <span>Use the English version of Darklands 483.07, available from GOG or Steam.</span>
   </div>
   <div class="dld-stores">
     <a class="dl-btn dl-btn-ghost" href="https://www.gog.com/en/game/darklands" target="_blank" rel="noopener noreferrer">GOG ↗</a>
@@ -183,7 +183,7 @@ toc: false
     </a>
     <div class="dlw-guide">
       <strong>Sample packs</strong>
-      <span>The start page lists short excerpts of the game's opening in French, Spanish, Polish, Russian, Greek, Japanese and Korean. Play one in the game, or start your own pack from it.</span>
+      <span>The start page lists the sample translations of the opening in French, Spanish, Polish, Russian, Greek, Japanese and Korean. Play one in the game, or start your own pack from it.</span>
     </div>
     <a class="dlw-guide" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/TRANSLATING.md" target="_blank" rel="noopener noreferrer">
       <strong>The translator's guide ↗</strong>
@@ -262,7 +262,8 @@ toc: false
   <div class="dl-kicker">Talk to us</div>
   <h2 id="talk-to-us">Translate Darklands with us</h2>
   <p>If you would like to translate Darklands into your language, say hello on the Discord: tell us which language, and we will help you get started.</p>
-  <p class="dla-aside">Problems with the Workshop go in a report: its <strong>…</strong> menu, <strong>Report a problem…</strong>, makes a zip to attach to the GitHub form (nothing is sent by itself).</p>
+  <p>Please share only material you created or have permission to share. Leave the original Darklands files and extracted game assets out of public packs.</p>
+  <p class="dla-aside">In the Workshop, choose <strong>…</strong> then <strong>Report a problem…</strong> to create a ZIP. Review it before attaching it to a public GitHub issue.</p>
   <div class="dla-actions">
     <a class="dl-btn dl-btn-primary" href="https://discord.gg/HjzWvmHhqZ" target="_blank" rel="noopener noreferrer">Join the Discord ↗</a>
     <a class="dl-btn dl-btn-ghost" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/issues/new/choose" target="_blank" rel="noopener noreferrer">Report a problem ↗</a>

@@ -1,6 +1,6 @@
 ---
 title: "1 Some Background Information"
-description: "The designer, MicroProse's announcement, where to find the game today, the sequel that never came, who made it, who owns it, and what was cut."
+description: "The designer, MicroProse's announcement, where to find the game today, the sequel that never came, who made it, who publishes it today, and what was cut."
 weight: 1
 draft: false
 toc: true
@@ -90,7 +90,7 @@ Some of the promises changed on the way. The game shipped with a single graphics
 
 ## 1.3 Where do I find Darklands now?
 
-The easiest way is a digital copy. **GOG** has sold Darklands since October 2011, and **Steam** since October 2014. Both sell the final version, 483.07, taken from the 1995 CD-ROM, with English and German installers, set up to run in DOSBox, and with the manual as a PDF. The game was briefly off GOG around 2019 and 2020, when its publishing rights changed hands (see 1.6); it has been on both stores since.
+Darklands is available on [GOG](https://www.gog.com/en/game/darklands) and [Steam](https://store.steampowered.com/app/327930/Darklands/). For Walpurgis, use version 483.07.
 
 **eBay** is the place to go if you are looking for an original box-set with the real manual, the map or the supplementary Clue Book. Be prepared, however, to pay a premium for original, out of print materials. CD-ROM copies often came without the printed map.
 
@@ -166,9 +166,9 @@ The manual's credits and its short account of how the game was made name the tea
 - **Music:** Dr. Jeffery Briggs. **Sound programming:** Ken Lagace, Jim McConkey and Scott Patterson.
 - **Manual:** written by Arnold Hendrick, edited by B.C. Milligan and Doug Kaufman. **Testing** was led by Michael Craighead.
 
-## 1.6 Who owns Darklands now?
+## 1.6 Who publishes Darklands today? {#16-who-owns-darklands-now}
 
-MicroProse merged with Spectrum HoloByte in 1993, and Hasbro bought the company in 1998. At the end of 2000 Hasbro sold Hasbro Interactive to Infogrames, whose American arm took the name Atari in 2003. When Atari's American companies went bankrupt in 2013, Darklands was among the minor titles sold to Tommo, Inc.; the court's sale order was entered on 25 July 2013. Tommo's Retroism label, with Nightdive Studios, put the game back on sale. Ziggurat Interactive has been its publisher since about 2019 and announced its GOG re-release in March 2020. No record of the step from Tommo to Ziggurat has turned up.
+MPS Labs developed Darklands for MicroProse, which released it in 1992. Ziggurat Interactive publishes the game today. You can find it on [Ziggurat’s website](https://www.ziggurat.games/game/darklands), [GOG](https://www.gog.com/en/game/darklands) and [Steam](https://store.steampowered.com/app/327930/Darklands/).
 
 ## 1.7 Are there remakes or successors?
 
@@ -176,7 +176,7 @@ Fans tried several times. The remakes of the 2000s, among them the SourceForge "
 
 Hendrick spent his last years on a successor of his own, *Free Companions: A Cursed Kingdom*, set in France during the Hundred Years' War. Matt Scibilia, the game's lead artist, said in 2026 that he was still working on it. *Dixit Dominus* (from 2022) and *Nürnberg* (announced in 2026) are new games made in Darklands' spirit rather than remakes.
 
-Walpurgis, the program of the Darklands Restoration Project, runs the game as a native program, every rule checked against the original program, using the data from your own copy. Its Original rules play exactly as 483.07 does; Fixed, the default, mends the original's bugs, and Restored adds what the game holds but never lets you reach. See the [project FAQ](/faq/).
+Walpurgis is the native engine from the Darklands Restoration Project. It reads the game data from your own copy of Darklands. **Original** follows Darklands 483.07, with a few fixes for save problems, crashes and display glitches. **Fixed**, the default for new games, adds selected gameplay fixes. **Restored** builds on Fixed and makes four additional encounters or choices available in version 1.2. See the [project FAQ](/faq/#does-it-play-like-the-original).
 
 ## 1.8 Was anything cut from the game?
 

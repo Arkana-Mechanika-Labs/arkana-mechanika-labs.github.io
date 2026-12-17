@@ -1,0 +1,36 @@
+{{- $split := in (slice "covert" "toolkit") .Params.design -}}
+<article class="presentation">
+  <header class="hero{{ if $split }} split{{ end }}">
+    <div class="wrap">
+      <div class="hero-copy">
+        {{ if .Params.siteURL }}<p class="eyebrow">Unity asset · 2D and 3D</p>{{ end }}
+        {{ with .Params.kicker }}<p class="eyebrow">{{ . }}</p>{{ end }}
+        <h1 aria-label="{{ .Title }}">
+          {{ .Params.headline | default .Title }}
+          {{ with .Params.subtitle }}<span>{{ . }}</span>{{ end }}
+          {{ with .Params.edition }}<small>{{ . }}</small>{{ end }}
+        </h1>
+        {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+        {{ with .Params.siteURL }}
+          <p class="lead">{{ $.Description }}</p>
+          <a class="site-link" href="{{ . }}">Visit the Toolkit website ↗</a>
+        {{ end }}
+      </div>
+      <div class="hero-art">
+        <img src="{{ .Params.art }}" alt="{{ .Params.artAlt | default "" }}" fetchpriority="high">
+      </div>
+    </div>
+  </header>
+  <div class="story wrap">
+    {{ .Content }}
+    {{ if or .Params.repository .Params.links }}
+      <nav class="resources" aria-label="Project resources">
+        {{ with .Params.repository }}
+          <a href="{{ . }}/releases">Releases on GitHub ↗</a>
+          <a href="{{ . }}">Source and setup guide ↗</a>
+        {{ end }}
+        {{ range .Params.links }}<a href="{{ .url }}">{{ .label }} ↗</a>{{ end }}
+      </nav>
+    {{ end }}
+  </div>
+</article>

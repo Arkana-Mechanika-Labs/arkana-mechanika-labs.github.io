@@ -1,0 +1,13 @@
+<dialog aria-label="Screenshot viewer">
+  <div class="tools">
+    <button id="prev" aria-label="Previous screenshot">‹</button>
+    <span id="caption" aria-live="polite"></span>
+    <button id="next" aria-label="Next screenshot">›</button>
+    <button id="zoom">Actual size</button>
+    <button id="close" aria-label="Close screenshot" autofocus>×</button>
+  </div>
+  <div class="scroll"><img alt=""></div>
+</dialog>
+{{ with resources.Get "js/project-gallery.js" | minify | fingerprint }}
+  <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{ end }}

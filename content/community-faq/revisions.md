@@ -83,7 +83,7 @@ Version 4.0 was edited by Arkana Mechanika for the Darklands Restoration Project
 - 1.2: the press release dated to 1991 and compared with the game that shipped in August 1992.
 - 1.3: GOG (2011) and Steam (2014) in place of the shops that have closed.
 - 1.4: the manual's wording on sequels quoted exactly (it names no country); *Computer Gaming World*'s 1994 explanation and Hendrick's later words added.
-- New: 1.5 who made Darklands, 1.6 who owns it now, 1.7 remakes and successors, 1.8 what was cut.
+- New: 1.5 who made Darklands, 1.6 who publishes it today, 1.7 remakes and successors, 1.8 what was cut.
 
 **Section 2, Technical assistance**
 

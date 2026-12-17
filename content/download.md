@@ -1,6 +1,6 @@
 ---
 title: Download
-description: Download Walpurgis for Windows or Linux, also meant for the Steam Deck. Requires your own copy of Darklands.
+description: Download the Walpurgis engine for Windows or Linux. The Walpurgis download requires a separate installation of Darklands 483.07.
 toc: false
 type: dlpage
 ---
@@ -8,8 +8,19 @@ type: dlpage
 <div class="dld-top">
   <div class="dld-intro">
     <div class="dl-kicker">Version 1.3.0-rc1 · December 17, 2026</div>
-    <p class="dlp-lead">Darklands as a native program for today's machines. Choose the rules you play, Original, Fixed or Restored, and add mods from the launcher's Mods tab.</p>
+    <p class="dlp-lead">Download the Walpurgis engine for Windows or Linux. Choose the rules you play, Original, Fixed or Restored, and add mods from the launcher's Mods tab.</p>
     <p class="dld-links"><a href="/news/1.3.0-rc1-released/">What's new in 1.3.0-rc1</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
+    <div class="dld-need">
+      <img class="dld-need-art" src="/images/download/jean-mielot.jpg" alt="Jean Miélot, a 15th-century scribe, copying a book at his desk" title="Jean Miélot at his desk, Brussels, 15th century. Public domain, via Wikimedia Commons." loading="lazy">
+      <div class="dld-need-text">
+        <strong>You need your own copy of Darklands</strong>
+        <span>The Walpurgis download requires a separate installation of Darklands 483.07. Walpurgis can find your GOG or Steam installation automatically.</span>
+        <div class="dld-stores">
+          <a class="dl-btn dl-btn-ghost" href="https://www.gog.com/en/game/darklands" target="_blank" rel="noopener noreferrer">GOG ↗</a>
+          <a class="dl-btn dl-btn-ghost" href="https://store.steampowered.com/app/327930/Darklands/" target="_blank" rel="noopener noreferrer">Steam ↗</a>
+        </div>
+      </div>
+    </div>
   </div>
   <div class="dld-builds">
     <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/Walpurgis-1.3.0-rc1-win-x64.zip">
@@ -22,20 +33,9 @@ type: dlpage
       <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="3"/><rect x="7.5" y="9" width="9" height="6" rx=".8"/><path d="M4.5 12h1.5M5.25 11.25v1.5"/><circle cx="19" cy="11" r=".6"/><circle cx="19" cy="13.5" r=".6"/></svg>
       <span class="dld-os">Linux and Steam Deck</span>
       <span class="dld-file">Walpurgis-1.3.0-rc1-linux-x64.tar.gz · 45 MB</span>
+      <span class="dld-file">Tested on desktop Linux. Steam Deck testing is limited.</span>
       <span class="dld-get">Download for Linux</span>
     </a>
-  </div>
-</div>
-
-<div class="dld-need">
-  <img class="dld-need-art" src="/images/download/jean-mielot.jpg" alt="Jean Miélot, a 15th-century scribe, copying a book at his desk" title="Jean Miélot at his desk, Brussels, 15th century. Public domain, via Wikimedia Commons." loading="lazy">
-  <div class="dld-need-text">
-    <strong>You need your own copy of Darklands</strong>
-    <span>Version 483.07, for example the GOG or Steam release. Nothing from the game is included: the program reads your installation, and finds a GOG or Steam copy by itself.</span>
-  </div>
-  <div class="dld-stores">
-    <a class="dl-btn dl-btn-ghost" href="https://www.gog.com/en/game/darklands" target="_blank" rel="noopener noreferrer">GOG ↗</a>
-    <a class="dl-btn dl-btn-ghost" href="https://store.steampowered.com/app/327930/Darklands/" target="_blank" rel="noopener noreferrer">Steam ↗</a>
   </div>
 </div>
 
@@ -98,7 +98,7 @@ To play in another language, put a language pack in `packs/languages` and choose
 
 <figure class="dld-tux"><img src="/images/download/tux.png" alt="Tux, the Linux penguin" loading="lazy"><figcaption>Tux by Larry Ewing, made with The GIMP.</figcaption></figure>
 
-`Walpurgis-1.3.0-rc1-linux-x64.tar.gz` runs on Linux x64 and on the Steam Deck, in desktop mode or added to Steam as a non-Steam game. Unpack it with `tar` so that `Walpurgis` stays executable, then start `./Walpurgis-Launcher` for the settings or `./Walpurgis` for the game. Coming from 1.2, run `./install-desktop-entries` again to replace the old menu entries. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. It has been tested on desktop Linux; on a real Steam Deck it has had little testing so far, so if something does not work, please report it with your distribution or device and what you saw.
+`Walpurgis-1.3.0-rc1-linux-x64.tar.gz` is built for Linux x64. On Steam Deck, try desktop mode or add it to Steam as a non-Steam game. Unpack it with `tar` so that `Walpurgis` stays executable, then start `./Walpurgis-Launcher` for the settings or `./Walpurgis` for the game. Coming from 1.2, run `./install-desktop-entries` again to replace the old menu entries. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. It has been tested on desktop Linux; on a real Steam Deck it has had little testing so far, so if something does not work, please report it with your distribution or device and what you saw.
 
 ## Good to know
 
@@ -146,7 +146,9 @@ SHA-256 of the Windows zip: `ec35f821120efcca3d17d5dddc767b9e77aa05e4d634543c180
 
 ### 1.2.0 — December 9, 2026
 
-Version 1.2 lets you choose the rules you play. **Fixed**, the new default for new games, is the 1992 game with its gameplay bugs mended, so that potions, saints, chances and rewards do what the game's own texts and the manual say. **Original** keeps the 1992 rules. **Restored** adds four things the 1992 game holds but never lets you reach ([the Restored page](/restored/)). The rules are kept in each saved game, and the new settings screen (**Alt+T**) switches a game you are already playing, keeping a copy of the save first; a game saved before 1.2 loads with the Original rules. The Comfort interface gains more keys and fixes, many from senner007's reports and pull requests; Chinese, Japanese and Korean packs get pixel fonts on a grid; and Workshop 1.2.0-beta.3, in the same release, has the Cards page. All 1,057 recorded battles and sessions agree with the original. Your saved games and settings carry over. [What's new](/news/1.2.0-released/).
+Version 1.2 lets you choose the rules you play. **Original** follows Darklands 483.07, with a few fixes for save problems, crashes and display glitches. **Fixed**, the default for new games, adds selected gameplay fixes. **Restored** builds on Fixed and makes four additional encounters or choices available in version 1.2. [See what Restored adds](/restored/).
+
+The rules are kept in each saved game, and the new settings screen (**Alt+T**) switches a game you are already playing, keeping a copy of the save first; a game saved before 1.2 loads with the Original rules. The Comfort interface gains more keys and fixes, many from senner007's reports and pull requests; Chinese, Japanese and Korean packs get pixel fonts on a grid; and Workshop 1.2.0-beta.3, in the same release, has the Cards page. The [1.2.0 test results](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/v1.2.0/releases/1.2.0/release-notes.md#faithfulness) report matching outcomes for 1,057 recorded battles and whole-game sessions in the testers’ exact mode. Your saved games and settings carry over. [What's new](/news/1.2.0-released/).
 
 SHA-256 of the Windows zip: `5a98d1c930b371de66ab496f7dfdce79077e5891a5cbd645ee2072e99d4b33ed`; of the Linux archive: `11fc716f171e7fd3c561ab62a736db7b6ff867548fdbd6e52486f21df819ce7c`
 

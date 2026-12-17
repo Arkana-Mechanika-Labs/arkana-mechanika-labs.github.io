@@ -19,9 +19,9 @@ little new writing as possible.
 </div>
 
 <div class="drs-sets">
-  <div class="drs-set"><strong>Original</strong><span>The 1992 rules, exactly as they were.</span></div>
-  <div class="drs-set"><strong>Fixed</strong><span>The same game, mended where it does not do what its own texts say.</span></div>
-  <div class="drs-set drs-set-on"><strong>Restored</strong><span>Fixed, plus the content on this page. Nothing here happens unless you choose it.</span></div>
+  <div class="drs-set"><strong>Original</strong><span>Follows Darklands 483.07, with a few fixes for save problems, crashes and display glitches.</span></div>
+  <div class="drs-set"><strong>Fixed</strong><span>Adds selected gameplay fixes. The default for new games.</span></div>
+  <div class="drs-set drs-set-on"><strong>Restored</strong><span>Builds on Fixed and adds the four encounters or choices described below in version 1.2.</span></div>
 </div>
 
 <p class="drs-progress"><strong>Work in progress.</strong> So far Restored holds four things. The restoration register lists close to a hundred items; more will come in later versions, one at a time, each only after its sources are read and the original is checked. Nothing is promised for a date.</p>
@@ -53,16 +53,14 @@ never finished or never connected, and it is still there in the game's files. Ou
 <div>
 <h3>Restored only with evidence</h3>
 
-Each item is examined on its own, for as long as it takes, and cross-checked against everything the project has
-gathered over the years. It is restored only when the sources show what the designers meant, and only the way they
-meant it: never what we would have liked the game to do. When the evidence is not clear, the item waits, or is set
-aside with the reason written down.
+We compare earlier releases, unused dialogue and the game’s rules. For each change, we explain what survives in
+the original and where we made a judgement. When the evidence is unclear, we set the item aside and record why.
 
 </div>
 </div>
 
 <div class="drs-sources">
-  <div><strong>The original program</strong><span>Every scene, line and rule is read in the game's own code, and the restored version is checked against it.</span></div>
+  <div><strong>The original program</strong><span>We trace the scene in the game’s code and check the restored version against it.</span></div>
   <div><strong>The game's files</strong><span>The texts, pictures and data that are present but never reached.</span></div>
   <div><strong>The manual and the clue book</strong><span>What the game told its players it would do.</span></div>
   <div><strong>The makers' own words</strong><span>The designers' interviews, the 1992 conference where they answered the players, and emails from members of the original team.</span></div>
@@ -72,7 +70,7 @@ aside with the reason written down.
 
 <div class="dld-steps drs-method">
   <div class="dld-step"><span class="dld-num">1</span><h3>Found</h3><p>An item starts from something the game holds: a written scene, a line never offered, a rule the program works out and never uses.</p></div>
-  <div class="dld-step"><span class="dld-num">2</span><h3>Cross-checked</h3><p>Every source is read for it, and the original program is followed step by step. What the designers meant must be shown, not guessed.</p></div>
+  <div class="dld-step"><span class="dld-num">2</span><h3>Cross-checked</h3><p>We trace what the program does and compare it with the surviving text, earlier releases and accounts from the team.</p></div>
   <div class="dld-step"><span class="dld-num">3</span><h3>Decided</h3><p>The decision is written into the restoration register with its sources, and so is every item set aside, with the reason.</p></div>
   <div class="dld-step"><span class="dld-num">4</span><h3>Restored and checked</h3><p>Put back with as little new writing as possible, played through, and compared with the original, screen by screen.</p></div>
 </div>

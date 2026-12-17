@@ -150,5 +150,5 @@ Browse every devlog by month.
 {{< card link="004-phase2-game-logic" title="Devlog #004 - Into the Game Logic" icon="book-open" subtitle="March 25, 2026, Phase 2 begins. State machine deep dive, character struct in memory, the 19 skills, save/load search strategy." >}}
 {{< card link="003-the-knowledge-base" title="Devlog #003 - The Knowledge Base" icon="book-open" subtitle="March 20, 2026, Community researchers documented Darklands file formats in the mid-2000s. We found it, verified it, built on it." >}}
 {{< card link="002-phase1-naming-the-map" title="Devlog #002 - Naming the Map" icon="book-open" subtitle="March 15, 2026, 382 of 388 functions named. RTLink overlays, Borland CRT, graphics pipeline, resource system, all mapped." >}}
-{{< card link="001-why-this-project" title="Devlog #001 - Why Are We Doing This?" icon="book-open" subtitle="March 10, 2026, Darklands deserves better than a coma. The project, the toolchain, the Spice86 approach." >}}
+{{< card link="001-why-this-project" title="Devlog #001 - Why Are We Doing This?" icon="book-open" subtitle="March 10, 2026 · Why I returned to Darklands in 2026 and what I hoped a native engine could make possible." >}}
 {{< /cards >}}

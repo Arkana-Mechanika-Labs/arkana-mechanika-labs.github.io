@@ -7,24 +7,24 @@ type: dlpage
 
 <div class="dlp-intro">
 <div class="dl-kicker">Where the project stands, and where it goes</div>
-<p class="dlp-lead">Version 1.0 was the faithful game: Darklands running as a native program, every rule checked against the original program. Since then the project has added translations, a choice of rules and the Walpurgis Workshop.</p>
-<p>The faithful game stays the reference. There are no dates: each release ships when it is ready.</p>
+<p class="dlp-lead">Version 1.0 brought Darklands to Windows as a native program. Since then the project has added translations, a choice of rules and the Walpurgis Workshop.</p>
+<p>Darklands 483.07 remains our reference. Each release ships when it is ready.</p>
 </div>
 
 <h2 id="what-every-release-keeps">In every release</h2>
 
 <div class="drm-keeps">
-  <div class="drm-keep"><span class="drm-keep-n">I</span><strong>The original program is the reference</strong><span>The Original rules are the faithful game, checked against the original in every release. Where our game is found to differ from it, that is our mistake, and the fix goes into every rule set.</span></div>
-  <div class="drm-keep"><span class="drm-keep-n">II</span><strong>Everything new is a switch</strong><span>Every departure from the original has its own switch, and the original's way stays beside it.</span></div>
+  <div class="drm-keep"><span class="drm-keep-n">I</span><strong>The original program is the reference</strong><span>We compare the C# with the DOS program and investigate differences that players report.</span></div>
+  <div class="drm-keep"><span class="drm-keep-n">II</span><strong>Choose your rules</strong><span>Some fixes apply in every mode. You can compare the others in the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/v1.2.0/docs/ORIGINAL-VS-FIXED.md">rules guide</a>.</span></div>
   <div class="drm-keep"><span class="drm-keep-n">III</span><strong>Your saved games stay compatible</strong><span>With the original, wherever the rules allow, and each save records the rules it was played with.</span></div>
 </div>
 
 <h2 id="the-rules-you-can-choose">The rules you can choose</h2>
 
 <div class="drs-sets">
-  <div class="drs-set"><strong>Original</strong><span>The 1992 game, its bugs included. Only bugs that damage your saved games, and plain display glitches, are fixed. Checked against the original in every release.</span></div>
-  <div class="drs-set drs-set-on"><strong>Fixed</strong><span>The same game with the original's bugs fixed, each one by its own switch. The default for new games.</span></div>
-  <div class="drs-set"><strong>Restored</strong><span>Fixed, plus what the original holds but never lets you reach, each item with its sources. See <a href="/restored/">The Restored Rules</a>.</span></div>
+  <div class="drs-set"><strong>Original</strong><span>Follows Darklands 483.07, with a few fixes for save problems, crashes and display glitches.</span></div>
+  <div class="drs-set drs-set-on"><strong>Fixed</strong><span>Adds selected gameplay fixes. The default for new games.</span></div>
+  <div class="drs-set"><strong>Restored</strong><span>Builds on Fixed and adds <a href="/restored/">four encounters or choices</a> in version 1.2.</span></div>
 </div>
 
 <h2 id="the-road">Releases</h2>
@@ -36,7 +36,7 @@ type: dlpage
 <div class="drm-body">
 <h3 id="10-the-faithful-game">The faithful game</h3>
 
-Darklands 483.07 as a native program for today's machines, every rule checked against the original, with your own copy of the game supplying its pictures, music and sound.
+Walpurgis runs natively and reads the pictures, music and sound from your copy of Darklands. We [compare its rules](/method/) with the DOS program.
 
 </div>
 <figure class="drm-art"><img src="/images/1.0.0-rc2/battle-sharp.jpg" alt="A battle in a city street" loading="lazy"></figure>
@@ -65,7 +65,7 @@ Darklands 483.07 as a native program for today's machines, every rule checked ag
 
 [Version 1.2](/news/1.2.0-released/) lets you choose the rules:
 
-- the **Original, Fixed and Restored** rules, each fix and restoration a switch, kept inside the saved game, which the original game still loads;
+- a choice of **Original, Fixed and Restored** rules, recorded in each saved game, which the original game can still load,
 - the **first fixed rules** and the **first restorations**; neither is complete yet, and both grow in later versions;
 - an **in-game settings screen** (Alt+T), more Comfort conveniences, and problem reports with a recording of what you did;
 - more of the game's texts for translators, and pixel fonts on a grid for Chinese, Japanese and Korean;
@@ -112,7 +112,7 @@ What modders find missing; more of Restored as each item is researched (see [wha
 <h2 id="how-you-can-help-now">How to help</h2>
 
 <div class="drm-help">
-  <div><strong>Play and report</strong><span>Anything that seems wrong or differs from the original: <b>Ctrl+F12</b> in the game packs a report.</span></div>
+  <div><strong>Play and report</strong><span><b>Ctrl+F12</b> creates a report. <a href="/community/#play-and-report">Review the ZIP before sharing it.</a></span></div>
   <div><strong>Choose your rules</strong><span>And tell us about the fixes and restorations.</span></div>
   <div><strong>Translate</strong><span>The <a href="/workshop/">Workshop</a> is ready for you; tell us on the <a href="https://discord.gg/HjzWvmHhqZ">Discord</a> which language you are working on.</span></div>
   <div><strong>Research</strong><span>What the designers meant, what the manual or the hint book describes that the game does not do, the history behind places, saints and alchemy.</span></div>

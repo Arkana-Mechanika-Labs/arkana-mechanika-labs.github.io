@@ -275,9 +275,7 @@ That is up to you; players have argued both ways for decades. What a reload can 
 
 ## 2.14 Does Darklands need the code sheet?
 
-Yes, unless you play with Walpurgis. The copy check comes when you go out onto the travel map: the game shows four of its twenty alchemical symbols and asks which one stands for a named substance; the answers are in the manual. A wrong answer ends the program. The first question comes after your first month of play, and then roughly every 22 months of game time.
-
-The GOG and Steam versions include the manual. Players also made a set of the symbols with their answers written in, kept on darklands.net. An oddity of the check: the key 5 is accepted as the right answer, whatever was asked.
+The DOS game sometimes asks you to identify an alchemical symbol. You’ll find the symbols in the Darklands manual. Walpurgis requires your own installation of Darklands 483.07.
 
 ## 2.15 Which keys should I know? What do the difficulty levels change?
 

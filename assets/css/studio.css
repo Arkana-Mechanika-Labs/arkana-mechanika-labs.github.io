@@ -1,0 +1,81 @@
+/* Studio pages have their own document layout, separate from the Hextra theme. */
+:root {
+  color-scheme: dark;
+  --studio-ink: #15171a;
+  --studio-text: #f1eee8;
+  --gutter: clamp(1.1rem, 4vw, 3rem);
+  --sans: "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--studio-ink);
+  color: var(--studio-text);
+  font: 1rem/1.6 var(--sans);
+  overflow-wrap: anywhere;
+}
+a { color: inherit; text-underline-offset: .24em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+img { display: block; max-width: 100%; }
+h1, h2, h3, p, dl { margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+.wrap { width: min(100% - 2 * var(--gutter), 74rem); margin-inline: auto; }
+.skip {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: #fff;
+  color: #141414;
+  padding: .5rem;
+  z-index: 2;
+  transform: translateY(-150%);
+}
+.skip:focus { transform: none; }
+.studio-bar, .studio-footer {
+  color: #e8e4da;
+  background: #17191c;
+  font: 500 .9rem/1.4 var(--sans);
+}
+.studio-bar { border-bottom: 1px solid #ffffff26; }
+.studio-footer { border-top: 1px solid #ffffff26; color: #ccc8be; }
+.studio-bar .wrap, .studio-footer .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .3rem 1rem;
+  flex-wrap: wrap;
+  min-height: 4.5rem;
+  padding-block: .65rem;
+}
+.studio-bar a, .studio-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+}
+.studio-bar a:hover, .studio-footer a:hover { text-decoration: underline; }
+.signature {
+  gap: .7rem;
+  font-weight: 650;
+  font-size: .82rem;
+  line-height: 1.28;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.signature small {
+  display: block;
+  color: #cebaa0;
+  font-size: .65rem;
+  font-weight: 500;
+  letter-spacing: .36em;
+  margin-top: .13rem;
+}
+@media (max-width: 490px) {
+  .studio-bar { font-size: .8rem; }
+  .signature { font-size: .66rem; gap: .4rem; letter-spacing: .09em; }
+  .signature small { font-size: .56rem; }
+  .signature img { width: 28px; height: 28px; }
+  .studio-bar .wrap { gap: .25rem; }
+  .studio-footer .wrap { padding-block: 1.25rem; }
+}

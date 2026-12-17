@@ -62,11 +62,11 @@ type: dlpage
     <div>
       <div class="dl-kicker">Part 3 · 9 minutes · out now</div>
       <h2 class="dl-title">Shipping It</h2>
-      <p>Why Darklands reached the shops in 1992 with bugs that crashed it, broke its long battles and kept it from being finished: the missed release date, a public company answering to its shareholders, a game sent out over the testers’ objection, what the first players found, the reviews and the returns.</p>
+      <p>The episode examines the release schedule, the testing process and the problems players reported at launch. It looks at crashes in long battles, reviews by Scorpia and Johnny Wilson, and the returns.</p>
       <ol class="dlp-chapters">
         <li><a href="https://youtu.be/nPdWONawz-I?t=28" target="_blank" rel="noopener noreferrer">March comes and goes</a> <span class="dlp-time">0:28</span></li>
         <li><a href="https://youtu.be/nPdWONawz-I?t=84" target="_blank" rel="noopener noreferrer">Answering to shareholders</a> <span class="dlp-time">1:24</span></li>
-        <li><a href="https://youtu.be/nPdWONawz-I?t=160" target="_blank" rel="noopener noreferrer">Over the testers’ objection</a> <span class="dlp-time">2:40</span></li>
+        <li><a href="https://youtu.be/nPdWONawz-I?t=160" target="_blank" rel="noopener noreferrer">Testing before release</a> <span class="dlp-time">2:40</span></li>
         <li><a href="https://youtu.be/nPdWONawz-I?t=224" target="_blank" rel="noopener noreferrer">Version 4</a> <span class="dlp-time">3:44</span></li>
         <li><a href="https://youtu.be/nPdWONawz-I?t=281" target="_blank" rel="noopener noreferrer">What the first players found</a> <span class="dlp-time">4:41</span></li>
         <li><a href="https://youtu.be/nPdWONawz-I?t=382" target="_blank" rel="noopener noreferrer">The reviews</a> <span class="dlp-time">6:22</span></li>
@@ -127,11 +127,11 @@ type: dlpage
     <div>
       <div class="dl-kicker">Part 6 · 8 minutes · out now</div>
       <h2 class="dl-title">After MicroProse</h2>
-      <p>Seventeen years, 1993 to 2010, in which nobody sold Darklands, few could run it, and its players would not let it go: the takeover of MicroProse by Spectrum HoloByte, the CD-ROM without its copy-protection symbols, the owners who passed the rights along, the players’ talks with Hasbro, the abandonware quarrel, the long fight with DOS memory before DOSBox, the designer’s first interview, and a box nobody knew about.</p>
+      <p>Between 1993 and 2010, players kept Darklands running as boxed copies grew harder to find and PCs changed. The episode follows the takeover of MicroProse, a CD-ROM missing the symbols, the players’ talks with Hasbro, the arrival of DOSBox and a 2010 interview with Arnold Hendrick.</p>
       <ol class="dlp-chapters">
         <li><a href="https://youtu.be/stD6Q8fK1L8?t=51" target="_blank" rel="noopener noreferrer">The takeover</a> <span class="dlp-time">0:51</span></li>
         <li><a href="https://youtu.be/stD6Q8fK1L8?t=137" target="_blank" rel="noopener noreferrer">The disc without the symbols</a> <span class="dlp-time">2:17</span></li>
-        <li><a href="https://youtu.be/stD6Q8fK1L8?t=182" target="_blank" rel="noopener noreferrer">A game nobody sold</a> <span class="dlp-time">3:02</span></li>
+        <li><a href="https://youtu.be/stD6Q8fK1L8?t=182" target="_blank" rel="noopener noreferrer">Finding a copy</a> <span class="dlp-time">3:02</span></li>
         <li><a href="https://youtu.be/stD6Q8fK1L8?t=254" target="_blank" rel="noopener noreferrer">Abandonware</a> <span class="dlp-time">4:14</span></li>
         <li><a href="https://youtu.be/stD6Q8fK1L8?t=333" target="_blank" rel="noopener noreferrer">Running it at all</a> <span class="dlp-time">5:33</span></li>
         <li><a href="https://youtu.be/stD6Q8fK1L8?t=384" target="_blank" rel="noopener noreferrer">The designer reappears</a> <span class="dlp-time">6:24</span></li>

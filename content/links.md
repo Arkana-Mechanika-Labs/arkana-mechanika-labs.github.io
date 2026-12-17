@@ -28,7 +28,7 @@ width: normal
         <span style="font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#b99457;">Where to buy</span>
       </div>
       <div style="font-weight:700;font-size:1.06rem;margin-bottom:.45rem;">Get the game</div>
-      <p style="margin:0 0 .8rem;color:#bcae95;line-height:1.65;font-size:.93rem;">Darklands is sold on GOG and Steam. Walpurgis needs your own copy: it includes nothing from the game, and finds a GOG or Steam installation by itself.</p>
+      <p style="margin:0 0 .8rem;color:#bcae95;line-height:1.65;font-size:.93rem;">Darklands is sold on GOG and Steam. The Walpurgis download requires a separate installation of Darklands 483.07.</p>
       <p style="margin:0;font-size:.95rem;"><a href="https://www.gog.com/en/game/darklands" target="_blank" rel="noopener noreferrer">Darklands on GOG ↗</a> &nbsp;·&nbsp; <a href="https://store.steampowered.com/app/327930/Darklands/" target="_blank" rel="noopener noreferrer">Darklands on Steam ↗</a></p>
     </div>
   </div>

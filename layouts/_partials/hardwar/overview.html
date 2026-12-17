@@ -1,0 +1,147 @@
+<section class="hero">
+  <div class="land">
+    <div class="banner"></div>
+    <div class="wrap outer">
+      <div class="intro">
+        <p class="status"><i></i>In development</p>
+        <h1 aria-label="{{ .Title }}">{{ partial "hardwar/wordmark.html" . }}</h1>
+        <p class="pitch">A native 64-bit port of <em>Hardwar</em> for Windows. Fly the rebuilt Silver Y with live cockpit instruments, dock in redesigned hangars and watch the weather roll across Titan.</p>
+        <div class="acts">
+          {{ partial "hardwar/movie.html" .Params.trailer }}
+          <a class="secondary" href="#bay">Compare views <b aria-hidden="true">↓</b></a>
+        </div>
+        <p class="buy">Original game required
+          <span>
+            <a href="{{ .Params.steam }}" aria-label="Buy Hardwar on Steam">Steam ↗</a>
+            <a href="{{ .Params.zoom }}" aria-label="Buy Hardwar on ZOOM Platform">ZOOM Platform ↗</a>
+          </span>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="rail" role="group" aria-label="Screenshots" data-gallery>
+      {{ range .Params.gallery }}
+        {{ partial "projects/shot.html" (merge . (dict "expand" true)) }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="part" id="ship">
+  <div class="wrap split">
+    <div class="words">
+      <div class="label">Flight deck</div>
+      <h2>The Silver Y</h2>
+      <p>Press <kbd>F1</kbd> for the cockpit or <kbd>F2</kbd> for an outside view of the same cabin. The attitude indicator rolls as you bank. Check your shields on the left and your altitude on the right.</p>
+      <p>The radar and target view sit on the windscreen. Press <kbd>Home</kbd> to bring back the classic cockpit and lighting.</p>
+      {{ partial "hardwar/movie.html" .Params.flight }}
+    </div>
+    <div>
+      {{ $views := dict "id" "views" "label" "Silver Y views" "options" .Params.views }}
+      <div class="screen">{{ partial "projects/comparison.html" $views }}</div>
+      {{ partial "projects/choices.html" $views }}
+    </div>
+  </div>
+</section>
+
+<section class="part steel" id="bay">
+  <div class="wrap">
+    <div class="centred">
+      <div class="label">Alpha Trading Post</div>
+      <h2>Inside the hangar</h2>
+      <p>All six hangar layouts have been rebuilt. Bay numbers, strip lights and service equipment surround the original airlock. As the doors close, the lights follow each stage of the pressure cycle.</p>
+    </div>
+    <div class="compare">
+      <div class="wipe">
+        {{ $enhanced := .Resources.Get "alpha.webp" }}
+        {{ $classic := .Resources.Get "classic.webp" }}
+        <img src="{{ $enhanced.RelPermalink }}" loading="lazy" alt="Alpha Trading Post with its new hangar lighting">
+        <img class="left" src="{{ $classic.RelPermalink }}" loading="lazy" alt="The same bay using classic hangar lighting">
+        <span class="flag">Classic</span><span class="flag right">Enhanced</span>
+        <div class="divider" aria-hidden="true"><span>◀ &nbsp;▶</span></div>
+        <input aria-label="Reveal more of the classic hangar" type="range" min="0" max="100" value="44">
+      </div>
+      <div class="below">
+        <p><kbd>F8</kbd> Switch hangar lighting in Hardwar+</p>
+        {{ partial "hardwar/movie.html" .Params.launch }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="part" id="titan">
+  <div class="wrap">
+    <div class="label">In motion</div>
+    <h2>Titan at work</h2>
+    <div class="films">
+      {{ range .Params.films }}
+        <article>
+          {{ partial "hardwar/movie.html" . }}
+          <h3>{{ .title }}</h3>
+          <p>{{ .text }}</p>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="part steel" id="terminal">
+  <div class="wrap">
+    <div class="label">Maps, mail &amp; trade</div>
+    <h2>The dock computer</h2>
+    <div class="console">
+      {{ partial "projects/choices.html" (dict "id" "computer" "label" "Dock computer screens" "options" .Params.computer "descriptions" true) }}
+      <div id="computer">
+        {{ range $i, $tab := .Params.computer }}
+          {{ $screens := dict "id" (printf "display-%d" $i) "label" .label "options" .screens }}
+          <div data-panel="computer" data-value="{{ $i }}" {{ if not .selected }}hidden{{ end }}>
+            <p class="mobile-copy">{{ .text }}</p>
+            <div class="screen">{{ partial "projects/comparison.html" $screens }}</div>
+            {{ if gt (len .screens) 1 }}
+              {{ partial "projects/choices.html" $screens }}
+            {{ end }}
+          </div>
+        {{ end }}
+        <p class="note"><kbd>F9</kbd> Switch computer pages independently of the lighting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="part" id="setup">
+  <div class="wrap split reverse">
+    <div class="words">
+      <div class="label">Single player</div>
+      <h2>Flight setup</h2>
+      <p>Choose from seven careers on one screen or copy a <code>.sav</code> from your original installation. Use <strong>Make a copy</strong> to keep a second playable save.</p>
+      <p>The simulation runs at 60 steps per second, up from 27. Your Moth turns more quickly at low speed. Roll the mouse wheel to change throttle.</p>
+      <p><strong>Fixed</strong> corrects lost radar contacts, misdirected swarm missiles and pilots circling busy airlocks. Choose <strong>Original 1998</strong> in the launcher to turn off the optional fixes.</p>
+    </div>
+    <div>
+      {{ $setup := dict "id" "start" "label" "Single-player screens" "options" .Params.setup }}
+      <div class="screen">{{ partial "projects/comparison.html" $setup }}</div>
+      {{ partial "projects/choices.html" $setup }}
+    </div>
+  </div>
+</section>
+
+<section class="part end" id="requirements">
+  <div class="wrap">
+    <div class="label">In development</div>
+    <h2>What you’ll need</h2>
+    <p>A 64-bit Windows 10 or 11 PC, Direct3D 12 or Vulkan, and your own copy of <em>Hardwar</em> (UIM.06).</p>
+    <div class="stores">
+      <a class="hot" href="{{ .Params.steam }}">Buy on Steam ↗</a>
+      <a class="hot" href="{{ .Params.zoom }}">Buy on ZOOM Platform ↗</a>
+    </div>
+    {{ with .GetPage "faq" }}
+      {{ range .Params.questions }}
+        <details>
+          <summary>{{ .question }}</summary>
+          <p>{{ .answer }}</p>
+        </details>
+      {{ end }}
+    {{ end }}
+  </div>
+</section>
