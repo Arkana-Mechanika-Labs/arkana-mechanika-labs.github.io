@@ -661,3 +661,15 @@ a.dlw-guide:hover { border-color: var(--gold); transform: translateY(-2px); }
 /* The next heading starts below the picture, so its rule does not run under it. */
 .dl-aside-fig ~ h2 { clear: both; }
 @media (max-width: 640px) { .dl-aside-fig { float: none; width: 100%; margin: 1rem 0; } }
+
+/* Workshop page: the example mods */
+.dlw-mods-one { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+.dlw-mods-title { margin: 2rem 0 1rem; }
+.dlw-mods-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; margin-bottom: 1.5rem; }
+.dlw-mod { margin: 0; }
+.dlw-mod-wide { grid-column: 1 / -1; }
+.dlw-mod-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.dlw-mod .dl-frame a { display: block; }
+.dlw-mod img { display: block; width: 100%; image-rendering: pixelated; }
+.dlw-mod figcaption { margin-top: .8rem; font-size: .93rem; line-height: 1.6; color: var(--parch-dim); text-align: left; font-style: normal; }
+@media (max-width: 860px) { .dlw-mods-gallery, .dlw-mod-pair { grid-template-columns: 1fr; } }

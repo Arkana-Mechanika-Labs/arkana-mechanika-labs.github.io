@@ -11,8 +11,8 @@ toc: false
     <p class="dlp-lead">Play Darklands in your language. The Workshop is a free editor for translating the whole game: the card texts, the screens, the names of items, places and saints, and the battle messages.</p>
     <p>It shows every text as the game draws it, checks your translation with the game's own check, and starts the game at the text you are working on. It is a beta, made for translators who are not programmers.</p>
     <p>Nothing of the original game comes with the Workshop: it reads the game's texts, pictures and fonts from your own copy of Darklands, on your computer.</p>
-    <p>Next, it becomes the tool for making mods too: a <a href="#mods-preview">preview</a> is at the end of this page.</p>
-    <p class="dld-links"><a href="#install">How to install</a> · <a href="#the-cards-page">The Cards page</a> · <a href="#mods-preview">Mods: a preview</a> · <a href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">Video tutorial ↗</a></p>
+    <p>It makes mods too, with five example mods to start from: see <a href="#mods-preview">Mods (beta)</a> at the end of this page.</p>
+    <p class="dld-links"><a href="#install">How to install</a> · <a href="#the-cards-page">The Cards page</a> · <a href="#mods-preview">Mods (beta)</a> · <a href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">Video tutorial ↗</a></p>
   </div>
   <div class="dld-builds">
     <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/WalpurgisWorkshop-1.3.0-beta.1-win-x64.zip">
@@ -198,38 +198,64 @@ toc: false
 
 <section class="dlw-preview" id="mods-preview">
   <div class="dlw-preview-head">
-    <div class="dl-kicker">Preview · coming with the game's 1.3</div>
-    <h2>Mods are coming next</h2>
-    <p class="dlw-intro">The next Workshop is for modders as well as translators: one Workshop, and you choose what you are making when you start. This is work in progress and not released yet; what you see here may still change.</p>
+    <div class="dl-kicker">In 1.3.0-rc1 · beta</div>
+    <h2>Mods (beta)</h2>
+    <p class="dlw-intro">The Workshop now makes mods as well as translations: one Workshop, and you choose what you are making when you start. Five example mods come with it, in <code>Workshop/examples</code>, to play and to learn from. The mod format is still in beta, so it may change a little before it is final, and a mod made now may need a small change then.</p>
   </div>
 
-  <div class="dlw-preview-grid">
+  <div class="dlw-preview-grid dlw-mods-one">
     <figure class="dlw-preview-shot">
       <div class="dl-frame"><a href="/images/workshop-preview/records-items.jpg" target="_blank" title="Open full size"><img src="/images/workshop-preview/records-items.jpg" alt="The Workshop's Records page: the game's items, with one item's fields open for editing in a mod" loading="lazy"></a></div>
-      <figcaption><strong>The Records page</strong> reads the game's records from your game folder, with readable names for their fields: items, cities, alchemical formulae, saints and enemies. A mod changes them field by field.</figcaption>
-    </figure>
-    <figure class="dlw-preview-shot">
-      <div class="dl-frame"><a href="/images/workshop-preview/mod-card-pilgrimage.jpg" target="_blank" title="Open full size"><img src="/images/workshop-preview/mod-card-pilgrimage.jpg" alt="A new card from a sample mod in the game: a pilgrim at a wayside shrine offers a quest" loading="lazy"></a></div>
-      <figcaption><strong>New cards</strong>, with their own pictures and sounds, battles and quests. Here, a card from a sample mod: a pilgrimage to three cities' shrines within forty days.</figcaption>
+      <figcaption><strong>The Records page</strong> shows the game's records from your game folder under readable names: items, cities, places, formulae, saints and enemies. A mod changes them field by field, or adds new items, enemy types, saints and potions.</figcaption>
     </figure>
   </div>
 
   <div class="dlw-features dlw-preview-list">
     <div class="dlw-feature">
       <h3>Tools for modders</h3>
-      <p>A checker that explains every problem, a button that starts the game with your mod, and one that packs it to share.</p>
+      <p><strong>Check</strong> explains every problem with the game's own messages, <strong>Try in the game</strong> starts the game with your mod at a shop, a card, a battle or a saved game, and <strong>Pack…</strong> makes the zip to share.</p>
     </div>
     <div class="dlw-feature">
       <h3>One mod format</h3>
-      <p>Today's picture, sound, language and font packs become mods, with one Mods row in the launcher. Mods are data, never code.</p>
+      <p>Picture, sound, language and font packs are mods too. The launcher's <strong>Mods</strong> tab lists them all, ticks them and sets their order, and a mod's zip can be dropped on it. Mods are data, never code.</p>
     </div>
     <div class="dlw-feature">
-      <h3>Sample mods</h3>
-      <p>Every editor comes with a sample mod that shows its change in the running game, and the game gets a developer mode.</p>
+      <h3>Example mods</h3>
+      <p>Five small mods show the main kinds of change, below. For making mods, the game has a developer mode: an inspector, a console that reloads a mod's files, and rule switches set by hand.</p>
     </div>
   </div>
 
-  <p class="dlw-note">The mod format will be reviewed on the <a href="https://discord.gg/HjzWvmHhqZ">Discord</a> before it is fixed, so that it only has to be fixed once. If you would like to make mods, tell us what you have in mind. The plan is on the <a href="/roadmap/">roadmap</a>.</p>
+  <h3 class="dlw-mods-title" id="example-mods">The example mods</h3>
+  <div class="dlw-mods-gallery">
+    <figure class="dlw-mod dlw-mod-wide">
+      <div class="dl-frame"><a href="/images/1.3.0/mod-wayside-shrine.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-wayside-shrine.png" alt="A new card: a wayside shrine before the gate of Thorn, with an old pilgrim and four choices" loading="lazy"></a></div>
+      <figcaption><strong>The wayside shrine.</strong> New cards with their own picture and sound: an old pilgrim's shrine before the gate of Thorn, with four choices.</figcaption>
+    </figure>
+    <figure class="dlw-mod dlw-mod-wide">
+      <div class="dlw-mod-pair">
+        <div class="dl-frame"><a href="/images/1.3.0/mod-dearer-roads-without.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-dearer-roads-without.png" alt="The Arms Outfitter without the mod: a long sword for 359 pfennigs" loading="lazy"></a></div>
+        <div class="dl-frame"><a href="/images/1.3.0/mod-dearer-roads-with.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-dearer-roads-with.png" alt="The Arms Outfitter with dearer roads: the same long sword for 430 pfennigs" loading="lazy"></a></div>
+      </div>
+      <figcaption><strong>Dearer roads.</strong> The Arms Outfitter without the mod (left) and with it (right): a long sword costs 430 pfennigs instead of 359. Travelling gear costs more, and one city's merchant and tinker keep better wares.</figcaption>
+    </figure>
+    <figure class="dlw-mod dlw-mod-wide">
+      <div class="dlw-mod-pair">
+        <div class="dl-frame"><a href="/images/1.3.0/mod-tougher-band-without.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-tougher-band-without.png" alt="The loot after a fight with bandits, without the mod: their gear is quality 15" loading="lazy"></a></div>
+        <div class="dl-frame"><a href="/images/1.3.0/mod-tougher-band-with.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-tougher-band-with.png" alt="The same loot with a tougher band: a long sword of quality 20 and leather of quality 22" loading="lazy"></a></div>
+      </div>
+      <figcaption><strong>A tougher band.</strong> The same battle, played the same way, without the mod (left) and with it (right): the bandits' gear is quality 15 without it, 20 and 22 with it. The road's bandits and seven foes like them are tougher.</figcaption>
+    </figure>
+    <figure class="dlw-mod">
+      <div class="dl-frame"><a href="/images/1.3.0/mod-moved-village.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-moved-village.png" alt="The new arrival card of Glogau: the village has moved three fields east, around a fresh well" loading="lazy"></a></div>
+      <figcaption><strong>The moved village.</strong> Glogau moves three fields east, to a new well, with its own arrival card. For new games.</figcaption>
+    </figure>
+    <figure class="dlw-mod">
+      <div class="dl-frame"><a href="/images/1.3.0/mod-st-edward-day.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-st-edward-day.png" alt="St. Edward in the prayer screen, his saint's day now January 5" loading="lazy"></a></div>
+      <figcaption><strong>A cheaper brew and St. Edward's day.</strong> A formula costs less, and St. Edward's feast day moves to January 5.</figcaption>
+    </figure>
+  </div>
+
+  <p class="dlw-note">Tell us on the <a href="https://discord.gg/HjzWvmHhqZ">Discord</a> what you would like to make, and what the format still lacks: it becomes final after this beta. The guides are in <code>docs/MODS.md</code> beside the game and in <code>Workshop/docs/modding</code>.</p>
 </section>
 
 <div class="dla-card dlw-talk">
