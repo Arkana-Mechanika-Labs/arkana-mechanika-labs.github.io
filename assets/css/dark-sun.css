@@ -851,12 +851,11 @@ figcaption kbd {
 }
 
 /* Download and footer */
+#download .lead strong {
+  white-space: nowrap;
+}
 #download .actions {
   margin: 33px 0;
-}
-#download small {
-  font-size: 14px;
-  color: #ffe1a3;
 }
 #download .btn {
   min-width: 251px;
@@ -1468,9 +1467,6 @@ body:has(#crt:checked) dialog[data-source="screen"] img {
     max-width: 360px;
     flex-wrap: wrap;
   }
-  #download small {
-    font-size: 13px;
-  }
   .original {
     padding: 17px 3px;
   }
@@ -1563,9 +1559,6 @@ body:has(#crt:checked) dialog[data-source="screen"] img {
   #download .btn {
     font-size: 13px;
     letter-spacing: 0.03em;
-  }
-  #download small {
-    font-size: 12px;
   }
 }
 @media (max-width: 350px) {

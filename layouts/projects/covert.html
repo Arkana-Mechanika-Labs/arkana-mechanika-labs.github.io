@@ -34,7 +34,7 @@
         <h1 aria-label="{{ .Title }}"><span>Covert</span><span>Action</span><em>Enhanced</em></h1>
         {{ .Content }}
         <div class="buttons">
-          <a class="button" href="#get"><svg><use href="#download"/></svg>Download v{{ .Params.version }}</a>
+          <a class="button" href="#get"><svg><use href="#download"/></svg>Download</a>
           <a class="git" href="{{ .Params.repository }}">GitHub <svg><use href="#open"/></svg></a>
         </div>
         <p class="req">Original game required.
@@ -210,22 +210,17 @@
   </section>
 
   {{ $repo := .Params.repository }}
-  {{ $version := .Params.version }}
-  {{ $package := printf "%s/releases/download/v%s/CovertAction-%s" $repo $version $version }}
   <section id="get" class="tech install">
     <div class="wrap">
       <div class="kicker"><b>04</b> Downloads</div>
       <div class="getgrid">
         <div>
           <h2>{{ .Title }}</h2>
-          <p>Free port · Version {{ $version }}</p>
-          <div class="getlinks">
-            <a href="{{ $package }}-win-x64.zip"><svg><use href="#download"/></svg><strong>Windows x64</strong><small>ZIP</small></a>
-            <a href="{{ $package }}-linux-x64.tar.gz"><svg><use href="#download"/></svg><strong>Linux x64 · Experimental</strong><small>TAR.GZ</small></a>
-          </div>
+          <p>The port is free. Under <strong>Assets</strong>, choose the file ending in <strong>win-x64.zip</strong> for Windows or <strong>linux-x64.tar.gz</strong> for Linux (experimental).</p>
+          <a class="button" href="{{ $repo }}/releases/latest">Download on GitHub <svg aria-hidden="true"><use href="#open"/></svg></a>
           <div class="refs">
             <a href="{{ $repo }}">GitHub <svg><use href="#open"/></svg></a>
-            <a href="{{ $repo }}/releases/tag/v{{ $version }}">Release notes <svg><use href="#open"/></svg></a>
+            <a href="{{ $repo }}/releases">All releases <svg><use href="#open"/></svg></a>
           </div>
         </div>
         <div class="original">

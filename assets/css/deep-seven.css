@@ -150,7 +150,6 @@ nav,
 .scenes,
 .refs,
 .tools,
-.files,
 .original {
   display: flex;
   align-items: center;
@@ -765,19 +764,12 @@ article h3 small {
   padding: 3px 6px;
   vertical-align: middle;
 }
-.files {
-  gap: 18px;
-  padding: 25px 3px 0;
-  margin-top: auto;
+#download .fine strong,
+#download .note strong {
+  white-space: nowrap;
 }
-.files .btn {
-  flex: 1;
-  padding: 13px 7px;
-  gap: 9px;
-}
-.files small {
-  font: 12px var(--sans);
-  opacity: 0.85;
+#download .actions {
+  margin-top: 24px;
 }
 .note {
   margin-top: 18px;
@@ -969,16 +961,6 @@ dialog::backdrop {
     font-size: 20px;
     margin-bottom: 19px;
   }
-  .files .btn {
-    font-size: 15px;
-    gap: 6px;
-  }
-  .files small {
-    font-size: 11px;
-  }
-  .files {
-    gap: 12px;
-  }
   .scenes button,
   .switch button {
     font-size: 15px;
@@ -1114,9 +1096,6 @@ dialog::backdrop {
   }
   article p {
     max-width: 100%;
-  }
-  .files .btn {
-    font-size: 17px;
   }
 }
 @media (max-width: 760px) {
@@ -1291,12 +1270,6 @@ dialog::backdrop {
     gap: 10px;
     font-size: 14px;
   }
-  .files .btn {
-    font-size: 15px;
-  }
-  .files small {
-    display: none;
-  }
   .tools {
     gap: 7px;
     padding: 7px;
@@ -1351,15 +1324,6 @@ dialog::backdrop {
   .rail .shot span {
     font-size: 11.5px;
   }
-  .files .btn {
-    font-size: 14px;
-  }
-  .files {
-    gap: 11px;
-  }
-  .files .btn svg {
-    width: 14px;
-  }
   .eyebrow {
     font-size: 10px;
   }
@@ -1368,8 +1332,7 @@ dialog::backdrop {
   .brand {
     font-size: 10px;
   }
-  .intro .btn,
-  .files .btn {
+  .intro .btn {
     font-size: 13px;
     padding: 9px;
   }

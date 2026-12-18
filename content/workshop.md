@@ -1,33 +1,26 @@
 ---
 title: The Walpurgis Workshop
-description: "The Walpurgis Workshop (beta): a free editor for translating the whole of Darklands into your language, with fonts for your alphabet and a Cards page that shows how the game's cards fit together. Beta 1.3.0-beta.1, with the game's 1.3.0-rc1, and five example mods."
+description: "The Walpurgis Workshop (beta): a free editor for translating the whole of Darklands into your language, with fonts for your alphabet and a Cards page that shows how the game's cards fit together. It includes five example mods."
 type: dlpage
 toc: false
 ---
 
 <div class="dld-top">
   <div class="dld-intro">
-    <div class="dl-kicker">Beta 1.3.0-beta.1 · for Walpurgis 1.3.0-rc1 or later</div>
+    <div class="dl-kicker">Workshop beta · for Walpurgis 1.3.0-rc1 or later</div>
     <p class="dlp-lead">Play Darklands in your language. The Workshop is a free editor for translating the whole game: the card texts, the screens, the names of items, places and saints, and the battle messages.</p>
     <p>It shows every text as the game draws it, checks your translation with the game's own check, and starts the game at the text you are working on. It is a beta, made for translators who are not programmers.</p>
     <p>The Workshop reads text, pictures and fonts from your English copy of Darklands 483.07. It includes short translation samples in seven languages.</p>
     <p>It makes mods too, with five example mods to start from: see <a href="#mods-preview">Mods (beta)</a> at the end of this page.</p>
     <p class="dld-links"><a href="#install">How to install</a> · <a href="#the-cards-page">The Cards page</a> · <a href="#mods-preview">Mods (beta)</a> · <a href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">Video tutorial ↗</a></p>
   </div>
-  <div class="dld-builds">
-    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/WalpurgisWorkshop-1.3.0-beta.1-win-x64.zip">
-      <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>
-      <span class="dld-os">Windows</span>
-      <span class="dld-file">WalpurgisWorkshop-1.3.0-beta.1-win-x64.zip · 97 MB</span>
-      <span class="dld-get">Download the Workshop</span>
-    </a>
-    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/WalpurgisWorkshop-1.3.0-beta.1-linux-x64.tar.gz">
-      <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 9l3 3-3 3M12 15h5"/></svg>
-      <span class="dld-os">Linux <em>experimental</em></span>
-      <span class="dld-file">WalpurgisWorkshop-1.3.0-beta.1-linux-x64.tar.gz · 94 MB</span>
-      <span class="dld-get">Download for Linux</span>
-    </a>
-  </div>
+  <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest">
+    <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg>
+    <span class="dld-title">Walpurgis Workshop</span>
+    <span class="dld-file">Under <strong>Assets</strong>, choose the file starting with <strong>WalpurgisWorkshop-</strong></span>
+    <span class="dld-platforms"><span>Windows · ZIP</span> <span>Linux · TAR.GZ (experimental)</span></span>
+    <span class="dld-get">Download on GitHub ↗</span>
+  </a>
 </div>
 
 <figure class="dlw-hero">
@@ -145,7 +138,7 @@ toc: false
   <div class="dld-step">
     <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
     <h3>Install Walpurgis</h3>
-    <p>Get <strong>Walpurgis 1.3.0-rc1</strong> or later from the <a href="/download/">Download page</a> or the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.3.0-rc1">same release</a> as the Workshop. Install Walpurgis in its own folder, separate from Darklands. You can edit with an older engine, but you need version 1.3.0-rc1 or later to try a card in the game.</p>
+    <p>Get <strong>Walpurgis 1.3.0-rc1</strong> or later from the <a href="/download/">Download page</a> or the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest">same release</a> as the Workshop. Install Walpurgis in its own folder, separate from Darklands. You can edit with an older engine, but you need version 1.3.0-rc1 or later to try a card in the game.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h6l2 2h10V19H3z"/><path d="M12 11.5v5M9.5 14l2.5 2.5 2.5-2.5"/></svg>

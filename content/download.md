@@ -7,7 +7,7 @@ type: dlpage
 
 <div class="dld-top">
   <div class="dld-intro">
-    <div class="dl-kicker">Version 1.3.0-rc1 · December 17, 2026</div>
+    <div class="dl-kicker">Latest release</div>
     <p class="dlp-lead">Download the Walpurgis engine for Windows or Linux. Choose the rules you play, Original, Fixed or Restored, and add mods from the launcher's Mods tab.</p>
     <p class="dld-links"><a href="/news/1.3.0-rc1-released/">What's new in 1.3.0-rc1</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
     <div class="dld-need">
@@ -22,21 +22,14 @@ type: dlpage
       </div>
     </div>
   </div>
-  <div class="dld-builds">
-    <a class="dld-build dld-build-main" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/Walpurgis-1.3.0-rc1-win-x64.zip">
-      <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
-      <span class="dld-os">Windows</span>
-      <span class="dld-file">Walpurgis-1.3.0-rc1-win-x64.zip · 45 MB</span>
-      <span class="dld-get">Download for Windows</span>
-    </a>
-    <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/download/v1.3.0-rc1/Walpurgis-1.3.0-rc1-linux-x64.tar.gz">
-      <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="3"/><rect x="7.5" y="9" width="9" height="6" rx=".8"/><path d="M4.5 12h1.5M5.25 11.25v1.5"/><circle cx="19" cy="11" r=".6"/><circle cx="19" cy="13.5" r=".6"/></svg>
-      <span class="dld-os">Linux and Steam Deck</span>
-      <span class="dld-file">Walpurgis-1.3.0-rc1-linux-x64.tar.gz · 45 MB</span>
-      <span class="dld-file">Tested on desktop Linux. Steam Deck testing is limited.</span>
-      <span class="dld-get">Download for Linux</span>
-    </a>
-  </div>
+  <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest">
+    <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+    <span class="dld-title">Walpurgis</span>
+    <span class="dld-file">Under <strong>Assets</strong>, choose the file starting with <strong>Walpurgis-</strong></span>
+    <span class="dld-platforms"><span>Windows · ZIP</span> <span>Linux · TAR.GZ</span></span>
+    <span class="dld-file">Tested on desktop Linux. Steam Deck testing is limited.</span>
+    <span class="dld-get">Download on GitHub ↗</span>
+  </a>
 </div>
 
 <h2 id="getting-started">Getting started</h2>
@@ -86,7 +79,7 @@ Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ)
     <div class="dl-kicker">Translating</div>
     <h3 id="translating-the-darklands-workshop-beta">The Walpurgis Workshop (beta)</h3>
 
-The **Walpurgis Workshop** is the translators' editor. Use [Workshop 1.3.0-beta.1](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/tag/v1.3.0-rc1), in the same release as the game above: it needs the game 1.3.0-rc1 or later, has the Cards and Records pages, and comes with five example mods. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
+The **Walpurgis Workshop** is the translators' editor. Download it from the [same release as the game](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest). It needs the game 1.3.0-rc1 or later, has the Cards and Records pages, and comes with five example mods. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
 
 To play in another language, put a language pack in `packs/languages` and choose it on the launcher's Advanced tab.
 
@@ -98,7 +91,7 @@ To play in another language, put a language pack in `packs/languages` and choose
 
 <figure class="dld-tux"><img src="/images/download/tux.png" alt="Tux, the Linux penguin" loading="lazy"><figcaption>Tux by Larry Ewing, made with The GIMP.</figcaption></figure>
 
-`Walpurgis-1.3.0-rc1-linux-x64.tar.gz` is built for Linux x64. On Steam Deck, try desktop mode or add it to Steam as a non-Steam game. Unpack it with `tar` so that `Walpurgis` stays executable, then start `./Walpurgis-Launcher` for the settings or `./Walpurgis` for the game. Coming from 1.2, run `./install-desktop-entries` again to replace the old menu entries. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. It has been tested on desktop Linux; on a real Steam Deck it has had little testing so far, so if something does not work, please report it with your distribution or device and what you saw.
+The Linux archive is built for Linux x64. On Steam Deck, try desktop mode or add it to Steam as a non-Steam game. Unpack it with `tar` so that `Walpurgis` stays executable, then start `./Walpurgis-Launcher` for the settings or `./Walpurgis` for the game. Coming from 1.2, run `./install-desktop-entries` again to replace the old menu entries. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. It has been tested on desktop Linux; on a real Steam Deck it has had little testing so far, so if something does not work, please report it with your distribution or device and what you saw.
 
 ## Good to know
 

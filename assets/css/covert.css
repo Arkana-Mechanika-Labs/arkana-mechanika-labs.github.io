@@ -517,20 +517,8 @@ kbd {
 .tech p { color: #e1e4f0; }
 .getgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: center; }
 .getgrid h2 { margin-bottom: 16px; font-size: clamp(36px, 3.8vw, 52px); }
-.getlinks { display: grid; gap: 7px; margin-top: 23px; }
-.getlinks a {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  text-decoration: none;
-  padding: 13px 18px;
-  background: #ffdf49;
-  color: #080b13;
-}
-.getlinks a + a { background: #1b2b50; color: white; }
-.getlinks a:hover { background: #fff69b; color: #080b13; }
-.getlinks small { font: 14px var(--type); margin-left: auto; }
-.getlinks a strong { font: 600 20px var(--label); }
+.getgrid p strong { white-space: nowrap; }
+.getgrid .button { margin-top: 23px; }
 .original { border-left: 1px solid #405071; padding: 26px 0 30px 12%; }
 .original p { margin: 20px 0 25px; max-width: 40ch; }
 .stores { display: flex; gap: 14px; flex-wrap: wrap; }
@@ -744,8 +732,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .jump { font-size: 14px; }
   .jump svg { display: none; }
   .tabs a { font-size: 14px; padding: 11px 3px; }
-  .getlinks a { padding: 12px 10px; gap: 8px; }
-  .getlinks a strong { font-size: 17px; }
   .caption { font-size: 13px; }
   .caption button { width: 28px; }
   .max { padding: 4px; }

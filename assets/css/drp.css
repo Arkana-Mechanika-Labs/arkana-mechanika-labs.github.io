@@ -359,17 +359,13 @@ main h1 { font-size: clamp(2.4rem, 5vw, 3.4rem) !important; }
   .dla-flip .dla-text { order: 0; }
 }
 
-/* ---------- download page (content/download.md) ----------
-   The two builds as large cards beside the intro, a notice that the game is needed, three steps,
-   then the reference sections; older release notes fold away by version line. */
+/* Walpurgis and Workshop downloads */
 .dld-top { display: grid; grid-template-columns: 1fr 1.05fr; gap: 3rem; align-items: center; margin: 1rem 0 2rem; }
 .dld-links { font-size: .95rem; color: var(--parch-mute); }
-.dld-builds { display: grid; gap: 1rem; }
-.dld-build { display: grid; gap: .3rem; padding: 1.3rem 1.5rem; background: var(--ink-1); border: 1px solid var(--rule); border-radius: 10px; text-decoration: none !important; transition: border-color .2s, transform .2s, background .2s; }
-.dld-build:hover { border-color: var(--gold); transform: translateY(-2px); }
-.dld-build-main { background: linear-gradient(180deg, rgba(201, 162, 90, .14), transparent), var(--ink-1); border-color: var(--gold); }
-.dld-os { font-family: var(--serif); font-size: 1.7rem; color: var(--parch); line-height: 1.1; }
-.dld-os em { font-family: var(--sans); font-style: normal; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); margin-left: .5rem; vertical-align: middle; }
+.dld-build { display: grid; gap: .45rem; padding: 1.3rem 1.5rem; background: linear-gradient(180deg, rgba(201, 162, 90, .14), transparent), var(--ink-1); border: 1px solid var(--gold); border-radius: 10px; text-decoration: none !important; transition: transform .2s; }
+.dld-build:hover { transform: translateY(-2px); }
+.dld-title { font-family: var(--serif); font-size: 1.7rem; color: var(--parch); line-height: 1.1; }
+.dld-platforms { display: flex; flex-wrap: wrap; gap: .25rem 1.2rem; color: var(--gold); font: 600 .9rem/1.5 var(--sans); }
 .dld-file { font-family: var(--sans); font-size: .85rem; color: var(--parch-dim); overflow-wrap: anywhere; }
 .dld-get { justify-self: start; margin-top: .6rem; padding: .55rem 1.1rem; border-radius: 7px; font-family: var(--sans); font-weight: 600; font-size: .92rem; }
 .dlh-hero .dl-btn-primary, .dld-get { background: var(--gold); color: var(--ink-0) !important; border: 0; border-radius: 7px; box-shadow: none; }

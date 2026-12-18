@@ -24,7 +24,6 @@
   {{ $version := .Params.version }}
   {{ $source := printf "%s/tree/v%s" $repo $version }}
   {{ $docs := printf "%s/blob/v%s/docs" $repo $version }}
-  {{ $package := printf "%s/releases/download/v%s/DarkSunShatteredLandsEnhanced-%s" $repo $version $version }}
   <section class="hero">
     <div class="landscape">
       {{ $art := .Resources.Get "athas.webp" }}
@@ -44,7 +43,7 @@
           <p class="promise">Play natively without DOSBox. Load your DOS saves or start a new game with {{ .Params.fixes }} optional bug fixes.</p>
           <p class="platform">Windows <span aria-hidden="true">◆</span> Linux <em>(experimental)</em></p>
           <div class="actions">
-            <a class="btn" href="#download"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Download {{ $version }}</a>
+            <a class="btn" href="#download"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Download</a>
             <a class="btn ghost" href="{{ $repo }}">GitHub <b aria-hidden="true">↗</b></a>
           </div>
           <div class="need">Original game required <a href="{{ .Params.gog }}">GOG ↗</a><a href="{{ .Params.steam }}">Steam ↗</a></div>
@@ -197,11 +196,10 @@
 
   <section class="chapter dark" id="download">
     <div class="wrap">
-      <h2>Download {{ $version }}</h2>
-      <p class="lead">Choose your platform. The download includes the .NET runtime.</p>
+      <h2>Download</h2>
+      <p class="lead">Under <strong>Assets</strong>, choose the file ending in <strong>win-x64.zip</strong> for Windows or <strong>linux-x64.tar.gz</strong> for Linux (experimental). Both include the .NET runtime.</p>
       <div class="actions">
-        <a class="btn" href="{{ $package }}-win-x64.zip"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Windows x64 <small>ZIP</small></a>
-        <a class="btn" href="{{ $package }}-linux-x64.tar.gz"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Linux x64 <small>Experimental · TAR.GZ</small></a>
+        <a class="btn" href="{{ $repo }}/releases/latest">Download on GitHub ↗</a>
       </div>
       <div class="original">
         <strong>Original game required</strong>
@@ -220,7 +218,7 @@
       </div>
       <div class="refs">
         <a href="{{ $repo }}">GitHub ↗</a>
-        <a href="{{ $repo }}/releases/tag/v{{ $version }}">Release notes ↗</a>
+        <a href="{{ $repo }}/releases">All releases ↗</a>
         <a href="{{ $repo }}/issues">Report an issue ↗</a>
       </div>
     </div>
