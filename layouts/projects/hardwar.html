@@ -1,30 +1,30 @@
 {{ define "header" }}
   {{ $home := site.GetPage "/projects/hardwar" }}
   {{ partial "hardwar/icons.html" . }}
-  <header id="top">
+  <header id="top"{{ if not .IsSection }} class="guide-header"{{ end }}>
     <div class="wrap bar">
-      <a class="studio" href="{{ $home.Parent.RelPermalink }}" aria-label="Arkana Mechanika Studios, other projects">
+      <a class="brand" href="{{ $home.Parent.RelPermalink }}" aria-label="Arkana Mechanika Studios, other projects">
         <img src="/images/projects/studio.png" width="42" height="42" alt="">
         <span>Arkana Mechanika<small>Studios</small></span>
       </a>
-      <nav id="nav" aria-label="Hardwar+">
+      {{ if .IsSection }}
+        <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
+      {{ end }}
+      <nav id="nav" aria-label="KRATER VI">
         {{ if .IsSection }}
           <a href="#ship">Silver Y</a>
-          <a href="#bay">Hangars</a>
+          <a href="#bay">Classic views</a>
           <a href="#titan">Titan</a>
           <a href="#terminal">Dock computer</a>
-          <a href="#setup">Setup</a>
+          <a href="#setup">Launcher</a>
         {{ else }}
-          <a href="{{ $home.RelPermalink }}">Hardwar+</a>
+          <a href="{{ $home.RelPermalink }}">KRATER VI</a>
           {{ range $home.RegularPages.ByWeight }}
             <a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a>
           {{ end }}
         {{ end }}
       </nav>
-      <a class="other" href="{{ $home.Parent.RelPermalink }}"><svg aria-hidden="true"><use href="#back"/></svg>Other projects</a>
-      {{ if .IsSection }}
-        <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
-      {{ end }}
+      <a class="back" href="{{ $home.Parent.RelPermalink }}"><svg aria-hidden="true"><use href="#back"/></svg>Other projects</a>
     </div>
   </header>
 {{ end }}

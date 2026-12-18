@@ -7,7 +7,11 @@
   <title>{{ .Title }} · Arkana Mechanika Studios</title>
   <meta name="description" content="{{ .Description }}">
   <link rel="canonical" href="{{ .Permalink }}">
+  {{- if eq $design "hardwar" }}
+  <link rel="icon" type="image/svg+xml" href="/images/hardwar/moon.svg">
+  {{- else }}
   <link rel="icon" type="image/png" href="/images/projects/studio.png">
+  {{- end }}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Arkana Mechanika Studios">
   <meta property="og:title" content="{{ .Title }}">

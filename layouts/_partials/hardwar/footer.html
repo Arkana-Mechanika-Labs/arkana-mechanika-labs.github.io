@@ -1,9 +1,9 @@
 {{ $home := site.GetPage "/projects/hardwar" }}
 <footer>
   <div class="wrap">
-    <div>
+    <div class="links">
       <strong>Arkana Mechanika Studios</strong>
-      <a href="{{ $home.RelPermalink }}">Hardwar+</a>
+      <a href="{{ $home.RelPermalink }}">KRATER VI</a>
       {{ range $home.RegularPages.ByWeight }}
         <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
       {{ end }}
@@ -11,7 +11,7 @@
       <a href="mailto:arkana.mechanika.studios@gmail.com">Contact</a>
       <a href="#top">Back to top ↑</a>
     </div>
-    <p>Hardwar+ is an independent, unofficial fan project. It is not affiliated with or endorsed by the owners of Hardwar. All trademarks belong to their respective owners. Hardwar+ requires your own copy of the game and includes no original game files.</p>
-    <p>© {{ now.Year }} Arkana Mechanika Studios · Hardwar+ · GPL-3.0-or-later</p>
+    <p>KRATER VI is an independent, unofficial engine for <em>Hardwar</em>. It is not affiliated with or endorsed by the owners of <em>Hardwar</em>. All trademarks belong to their respective owners. You need your own copy of the game. No original game files are included.</p>
+    <p>© {{ now.Year }} Arkana Mechanika Studios · KRATER VI · GPL-3.0-or-later</p>
   </div>
 </footer>

@@ -1,15 +1,13 @@
 {{- $movie := page.Resources.Get .movie -}}
-{{- if not $movie }}{{ errorf "Missing Hardwar+ movie %q" .movie }}{{ end -}}
-{{- $class := cond (eq .movie "trailer.mp4") "hot" "playlink" -}}
-<a class="{{ if .poster }}reel{{ else }}{{ $class }}{{ end }}" href="{{ $movie.RelPermalink }}"
+{{- if not $movie }}{{ errorf "Missing KRATER VI movie %q" .movie }}{{ end -}}
+{{- $class := cond (eq .movie "trailer.mp4") "watch" "linkfilm" -}}
+<a class="{{ if .poster }}film{{ else }}{{ $class }}{{ end }}" href="{{ $movie.RelPermalink }}"
    data-movie="{{ .title }}" data-description="{{ .text }}" aria-label="Play {{ .title }}, {{ .seconds }} seconds">
   {{ if .poster }}
     {{ $poster := page.Resources.Get .poster }}
     <img src="{{ $poster.RelPermalink }}" width="{{ $poster.Width }}" height="{{ $poster.Height }}" alt="" loading="lazy">
   {{ end }}
-  <span>
-    <svg aria-hidden="true"><use href="#play"/></svg>
-    {{ with .action }}{{ . }}{{ end }}
-    <time datetime="PT{{ .seconds }}S">0:{{ printf "%02d" (int .seconds) }}</time>
-  </span>
+  <span class="icon"><svg aria-hidden="true"><use href="#play"/></svg></span>
+  {{ with .action }}{{ . }}{{ end }}
+  <time datetime="PT{{ .seconds }}S">0:{{ printf "%02d" (int .seconds) }}</time>
 </a>

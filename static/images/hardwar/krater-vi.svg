@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 1024 512">
+  <title>KRATER VI Engine</title>
+  <desc>A K cut through an amber moon above a hand-drawn industrial wordmark.</desc>
+  <defs>
+    <linearGradient id="sun" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ffbf50"/>
+      <stop offset="1" stop-color="#fa6622"/>
+    </linearGradient>
+  </defs>
+  <g id="moon" transform="translate(512 128) scale(1.17)" fill="url(#sun)">
+    <path d="M-32 -94.74 A100 100 0 0 0 -54 84.17 Z
+             M-10 -99.5 A100 100 0 0 1 61 -79.24 L-20 -7 Z
+             M76 -65 A100 100 0 0 1 92 -39.19 L17 -5 Z
+             M96 -28 A100 100 0 0 1 57 82.16 L-4 5 Z
+             M29 95.7 A100 100 0 0 1 -32 94.74 L-22 16 Z"/>
+  </g>
+  <g id="wordmark" transform="translate(14 305) skewX(-9)" fill="#fff3dc" fill-rule="evenodd">
+    <path id="K" d="M8 0H35V100H8ZM42 41L88 0H125L69 48L126 100H86L42 59Z"/>
+    <path id="R" d="M139 0H238L254 16V52L239 67H226L258 100H220L184 59V46H225L227 44V24L225 22H166V100H139Z"/>
+    <path id="A" d="M271 100L323 0H358L411 100H380L370 81H318L329 60H359L340 22L301 100Z"/>
+    <path id="T" d="M397 0H515V23H469V100H442V23H397Z"/>
+    <path id="E" d="M531 0H642L636 22H558V78H642V100H531ZM566 39H631V60H566Z"/>
+    <path d="M660 0H759L775 16V52L760 67H747L781 100H743L705 59V46H746L748 44V24L746 22H687V100H660Z"/>
+    <path id="VI" fill="#ff952e" d="M826 0H858L896 73L935 0H965L912 100H879ZM979 0H1006V100H979Z"/>
+  </g>
+  <g id="engine" transform="translate(0 464)" fill="#edddc5" fill-rule="evenodd">
+    <path d="M331 0H364V6H338V13H359V19H338V26H364V32H331Z
+             M400 0H408L430 23V0H437V32H429L407 9V32H400Z
+             M481 0H512V6H483L481 8V24L483 26H505V19H492V13H512V32H480L474 26V6Z
+             M552 0H559V32H552Z
+             M600 0H608L630 23V0H637V32H629L607 9V32H600Z
+             M675 0H708V6H682V13H703V19H682V26H708V32H675Z"/>
+    <path fill="#f6973b" d="M10 15H290L288 17H10ZM748 15H1014V17H746Z"/>
+  </g>
+</svg>

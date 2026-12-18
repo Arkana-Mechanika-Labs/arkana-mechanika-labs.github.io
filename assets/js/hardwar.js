@@ -1,10 +1,12 @@
-const wipe = document.querySelector(".wipe");
-const slider = wipe.querySelector("input");
-function revealHangar() {
-  wipe.style.setProperty("--pos", slider.value + "%");
+for (const wipe of document.querySelectorAll(".wipe")) {
+  const slider = wipe.querySelector("input");
+  function reveal() {
+    wipe.style.setProperty("--split", slider.value + "%");
+    slider.setAttribute("aria-valuetext", slider.value + "% classic");
+  }
+  slider.addEventListener("input", reveal);
+  reveal();
 }
-slider.addEventListener("input", revealHangar);
-revealHangar();
 
 // Keep native movie links available without JavaScript and for opening a new tab.
 const cinema = document.getElementById("cinema");
@@ -25,16 +27,6 @@ cinema.addEventListener("close", () => {
   film.pause();
   film.removeAttribute("src");
   film.load();
-});
-
-// Some dock computer pages only have one screenshot.
-const screenshots = document.getElementById("caption").closest("dialog");
-screenshots.addEventListener("beforetoggle", (event) => {
-  if (event.newState !== "open") return;
-  const group = document.getElementById(screenshots.dataset.source);
-  const single = group && group.querySelectorAll("a.shot").length === 1;
-  document.getElementById("prev").hidden = single;
-  document.getElementById("next").hidden = single;
 });
 
 for (const dialog of document.querySelectorAll("dialog")) {
