@@ -35,7 +35,6 @@
   {{ $repo := .Params.repository }}
   {{ $version := .Params.version }}
   {{ $docs := printf "%s/blob/v%s/docs" $repo $version }}
-  {{ $package := printf "%s/releases/download/v%s/Deep7" $repo $version }}
   <section class="hero">
     {{ $art := .Resources.Get "battle.webp" }}
     <div class="painting" style="--art: url('{{ $art.RelPermalink }}')"></div>
@@ -46,7 +45,7 @@
           <div class="tagline">A native engine for <em>Wizards &amp; Warriors</em></div>
           {{ .Content }}
           <div class="actions">
-            <a href="#download" class="btn crimson"><svg><use href="#down"/></svg>Download {{ $version }}</a>
+            <a href="#download" class="btn crimson"><svg><use href="#down"/></svg>Download</a>
             <a href="{{ $repo }}" class="btn">GitHub <svg><use href="#go"/></svg></a>
           </div>
           <div class="need">Original game required <i>◆</i> <a href="{{ .Params.gog }}">Buy on GOG <svg><use href="#go"/></svg></a></div>
@@ -221,28 +220,24 @@
 
   <section id="download" class="chapter warm">
     <div class="wrap">
-      <div class="eyebrow">Free download &nbsp;·&nbsp; {{ $version }}</div>
+      <div class="eyebrow">Free download</div>
       <h2>Deep7</h2>
       <p class="lead"><em>Wizards &amp; Warriors Enhanced</em> is now Deep7. Extract the engine into a new folder, open the launcher and select your original game installation.</p>
       <div class="downloads">
         <article>
           <h3>Game engine</h3>
           <p>Play solo or try experimental LAN multiplayer. Each player needs their own copy of the game and the same Deep7 build.</p>
-          <div class="files">
-            <a class="btn crimson" href="{{ $package }}-{{ $version }}-win-x64.zip"><svg><use href="#down"/></svg>Windows x64<small>ZIP</small></a>
-            <a class="btn crimson" href="{{ $package }}-{{ $version }}-linux-x64.tar.gz"><svg><use href="#down"/></svg>Linux x64<small>TAR.GZ</small></a>
-          </div>
-          <p class="note">Linux uses Vulkan with a software rendering fallback.</p>
+          <p class="note">Engine files start with <strong>Deep7-</strong> followed by the version number. Linux uses Vulkan with a software rendering fallback.</p>
         </article>
         <article id="tools">
           <h3>Translation Workshop <small>Beta</small></h3>
           <p>Optional editor for translators. Extract the matching Workshop archive into your Deep7 folder.</p>
-          <div class="files">
-            <a class="btn" href="{{ $package }}-Workshop-{{ $version }}-win-x64.zip"><svg><use href="#down"/></svg>Windows x64<small>ZIP</small></a>
-            <a class="btn" href="{{ $package }}-Workshop-{{ $version }}-linux-x64.tar.gz"><svg><use href="#down"/></svg>Linux x64<small>TAR.GZ</small></a>
-          </div>
-          <p class="note"><a href="{{ $docs }}/TRANSLATING.md">Translation guide ↗</a></p>
+          <p class="note">Look for <strong>Deep7-Workshop</strong> in the filename. <a href="{{ $docs }}/TRANSLATING.md">Translation guide ↗</a></p>
         </article>
+      </div>
+      <p class="fine">Under <strong>Assets</strong>, choose the file ending in <strong>win-x64.zip</strong> for Windows or <strong>linux-x64.tar.gz</strong> for Linux.</p>
+      <div class="actions">
+        <a class="btn crimson" href="{{ $repo }}/releases/latest">Download on GitHub ↗</a>
       </div>
       <details class="upgrade">
         <summary>Upgrading from 1.1</summary>
@@ -258,7 +253,7 @@
       </div>
       <div class="refs">
         <a href="{{ $repo }}">GitHub ↗</a>
-        <a href="{{ $repo }}/releases/tag/v{{ $version }}">Release notes ↗</a>
+        <a href="{{ $repo }}/releases">All releases ↗</a>
         <a href="{{ $docs }}/MULTIPLAYER.md">Multiplayer guide ↗</a>
         <a href="{{ $repo }}/issues">Report an issue ↗</a>
       </div>
