@@ -1,70 +1,78 @@
-<section class="hero">
-  <div class="land">
-    <div class="banner"></div>
-    <div class="wrap outer">
-      <div class="intro">
-        <p class="status"><i></i>In development</p>
-        <h1 aria-label="{{ .Title }}">{{ partial "hardwar/wordmark.html" . }}</h1>
-        <p class="pitch">A native 64-bit port of <em>Hardwar</em> for Windows. Fly the rebuilt Silver Y with live cockpit instruments, dock in redesigned hangars and watch the weather roll across Titan.</p>
-        <div class="acts">
-          {{ partial "hardwar/movie.html" .Params.trailer }}
-          <a class="secondary" href="#bay">Compare views <b aria-hidden="true">↓</b></a>
-        </div>
-        <p class="buy">Original game required
-          <span>
-            <a href="{{ .Params.steam }}" aria-label="Buy Hardwar on Steam">Steam ↗</a>
-            <a href="{{ .Params.zoom }}" aria-label="Buy Hardwar on ZOOM Platform">ZOOM Platform ↗</a>
-          </span>
-        </p>
-      </div>
-    </div>
-  </div>
+<section class="mast">
   <div class="wrap">
-    <div class="rail" role="group" aria-label="Screenshots" data-gallery>
-      {{ range .Params.gallery }}
-        {{ partial "projects/shot.html" (merge . (dict "expand" true)) }}
-      {{ end }}
+    <div class="intro">
+      <h1><img src="/images/hardwar/krater-vi.svg" width="2048" height="1024" alt="KRATER VI Engine"></h1>
+      <p class="tag">A native 64-bit engine for <em>Hardwar</em> (1998)</p>
+      <div class="status">
+        <span>Single player</span><span>Windows 10 &amp; 11</span><span>In development</span>
+      </div>
+      <div class="actions">
+        {{ partial "hardwar/movie.html" .Params.trailer }}
+        <a class="compare-link" href="#bay">Compare views <b aria-hidden="true">↓</b></a>
+      </div>
+      <div class="shop">
+        <span>Original game required</span>
+        <a href="{{ .Params.steam }}" aria-label="Buy Hardwar on Steam">Steam ↗</a>
+        <a href="{{ .Params.zoom }}" aria-label="Buy Hardwar on ZOOM Platform">ZOOM Platform ↗</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="part" id="ship">
-  <div class="wrap split">
-    <div class="words">
-      <div class="label">Flight deck</div>
-      <h2>The Silver Y</h2>
-      <p>Press <kbd>F1</kbd> for the cockpit or <kbd>F2</kbd> for an outside view of the same cabin. The attitude indicator rolls as you bank. Check your shields on the left and your altitude on the right.</p>
-      <p>The radar and target view sit on the windscreen. Press <kbd>Home</kbd> to bring back the classic cockpit and lighting.</p>
-      {{ partial "hardwar/movie.html" .Params.flight }}
-    </div>
+<section class="part flight" id="ship">
+  <div class="wrap stage">
+    {{ $views := dict "id" "views" "label" "Silver Y views" "options" .Params.views }}
     <div>
-      {{ $views := dict "id" "views" "label" "Silver Y views" "options" .Params.views }}
-      <div class="screen">{{ partial "projects/comparison.html" $views }}</div>
+      {{ partial "projects/comparison.html" $views }}
       {{ partial "projects/choices.html" $views }}
     </div>
+    <div class="story">
+      <div class="eyebrow">Silver Y &nbsp; / &nbsp; Alpha Trading Post</div>
+      <div aria-live="polite">
+        {{ range $i, $view := .Params.views }}
+          <div data-panel="views" data-value="{{ $i }}" {{ if not .selected }}hidden{{ end }}>
+            <h2>{{ .heading }}</h2>
+            <p>{{ .text }}</p>
+            <p>{{ .detail | markdownify }}</p>
+          </div>
+        {{ end }}
+      </div>
+      {{ partial "hardwar/movie.html" .Params.flight }}
+    </div>
   </div>
 </section>
 
-<section class="part steel" id="bay">
+<section class="part alternate" id="bay">
   <div class="wrap">
-    <div class="centred">
-      <div class="label">Alpha Trading Post</div>
-      <h2>Inside the hangar</h2>
-      <p>All six hangar layouts have been rebuilt. Bay numbers, strip lights and service equipment surround the original airlock. As the doors close, the lights follow each stage of the pressure cycle.</p>
-    </div>
-    <div class="compare">
-      <div class="wipe">
-        {{ $enhanced := .Resources.Get "alpha.webp" }}
-        {{ $classic := .Resources.Get "classic.webp" }}
-        <img src="{{ $enhanced.RelPermalink }}" loading="lazy" alt="Alpha Trading Post with its new hangar lighting">
-        <img class="left" src="{{ $classic.RelPermalink }}" loading="lazy" alt="The same bay using classic hangar lighting">
-        <span class="flag">Classic</span><span class="flag right">Enhanced</span>
-        <div class="divider" aria-hidden="true"><span>◀ &nbsp;▶</span></div>
-        <input aria-label="Reveal more of the classic hangar" type="range" min="0" max="100" value="44">
+    <div class="compare-head">
+      <div>
+        <div class="eyebrow">Lighting &amp; interface</div>
+        <h2>Classic or modern?</h2>
       </div>
-      <div class="below">
-        <p><kbd>F8</kbd> Switch hangar lighting in Hardwar+</p>
+      <p>Press <kbd>Home</kbd> for the original cockpit and lighting. Use <kbd>F8</kbd> to switch the lighting and hangar interiors. <kbd>F9</kbd> changes the computer screens independently.</p>
+    </div>
+    <div class="comparer">
+      <div id="pairs">
+        {{ range $i, $pair := .Params.comparisons }}
+          <div class="wipe" data-panel="pairs" data-value="{{ $i }}" {{ if not .selected }}hidden{{ end }}>
+            {{ $modern := $.Resources.Get .image }}
+            {{ $classic := $.Resources.Get .classic }}
+            <img src="{{ $modern.RelPermalink }}" width="{{ $modern.Width }}" height="{{ $modern.Height }}" loading="lazy" alt="KRATER VI · {{ .label }}">
+            <img src="{{ $classic.RelPermalink }}" width="{{ $classic.Width }}" height="{{ $classic.Height }}" loading="lazy" alt="Classic · {{ .label }}">
+            <span class="flag">Classic</span><span class="flag">KRATER VI</span>
+            <div class="divider" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="0" max="100" value="43" aria-label="Reveal more of the classic view for {{ .label }}">
+          </div>
+        {{ end }}
+      </div>
+      <div class="across">
+        {{ partial "projects/choices.html" (dict "id" "pairs" "label" "Compare views" "options" .Params.comparisons) }}
         {{ partial "hardwar/movie.html" .Params.launch }}
+      </div>
+      <div aria-live="polite">
+        {{ range $i, $pair := .Params.comparisons }}
+          <p class="detail" data-panel="pairs" data-value="{{ $i }}" {{ if not .selected }}hidden{{ end }}>{{ .text }}</p>
+        {{ end }}
       </div>
     </div>
   </div>
@@ -72,9 +80,9 @@
 
 <section class="part" id="titan">
   <div class="wrap">
-    <div class="label">In motion</div>
+    <div class="eyebrow">Industry, transport &amp; weather</div>
     <h2>Titan at work</h2>
-    <div class="films">
+    <div class="movies">
       {{ range .Params.films }}
         <article>
           {{ partial "hardwar/movie.html" . }}
@@ -86,62 +94,63 @@
   </div>
 </section>
 
-<section class="part steel" id="terminal">
-  <div class="wrap">
-    <div class="label">Maps, mail &amp; trade</div>
-    <h2>The dock computer</h2>
-    <div class="console">
-      {{ partial "projects/choices.html" (dict "id" "computer" "label" "Dock computer screens" "options" .Params.computer "descriptions" true) }}
-      <div id="computer">
-        {{ range $i, $tab := .Params.computer }}
-          {{ $screens := dict "id" (printf "display-%d" $i) "label" .label "options" .screens }}
-          <div data-panel="computer" data-value="{{ $i }}" {{ if not .selected }}hidden{{ end }}>
-            <p class="mobile-copy">{{ .text }}</p>
-            <div class="screen">{{ partial "projects/comparison.html" $screens }}</div>
-            {{ if gt (len .screens) 1 }}
-              {{ partial "projects/choices.html" $screens }}
-            {{ end }}
-          </div>
+<section class="part alternate" id="terminal">
+  <div class="wrap stage dock">
+    {{ $computer := dict "id" "computer" "label" "Dock computer screens" "options" .Params.computer }}
+    <div class="story">
+      <div class="eyebrow">Maps, mail &amp; trade</div>
+      <h2>The dock computer</h2>
+      {{ partial "projects/choices.html" $computer }}
+      <div aria-live="polite">
+        {{ range $i, $item := .Params.computer }}
+          <p data-panel="computer" data-value="{{ $i }}" {{ if not .selected }}hidden{{ end }}>{{ .text }}</p>
         {{ end }}
-        <p class="note"><kbd>F9</kbd> Switch computer pages independently of the lighting.</p>
       </div>
+      <p class="note"><kbd>F9</kbd> restores the original pages and type.</p>
     </div>
+    {{ partial "projects/comparison.html" $computer }}
   </div>
 </section>
 
 <section class="part" id="setup">
-  <div class="wrap split reverse">
-    <div class="words">
-      <div class="label">Single player</div>
-      <h2>Flight setup</h2>
-      <p>Choose from seven careers on one screen or copy a <code>.sav</code> from your original installation. Use <strong>Make a copy</strong> to keep a second playable save.</p>
-      <p>The simulation runs at 60 steps per second, up from 27. Your Moth turns more quickly at low speed. Roll the mouse wheel to change throttle.</p>
-      <p><strong>Fixed</strong> corrects lost radar contacts, misdirected swarm missiles and pilots circling busy airlocks. Choose <strong>Original 1998</strong> in the launcher to turn off the optional fixes.</p>
-    </div>
+  <div class="wrap stage launcher">
     <div>
-      {{ $setup := dict "id" "start" "label" "Single-player screens" "options" .Params.setup }}
-      <div class="screen">{{ partial "projects/comparison.html" $setup }}</div>
+      {{ $setup := dict "id" "start" "label" "Launcher and saved games" "options" .Params.setup }}
+      {{ partial "projects/comparison.html" $setup }}
       {{ partial "projects/choices.html" $setup }}
+    </div>
+    <div class="story">
+      <div class="eyebrow">Launcher &amp; saved games</div>
+      <h2>Bring your pilot back</h2>
+      <p>The launcher finds your Steam installation and can choose a graphics preset for your hardware. <strong>Import saves</strong> copies readable saved games and leaves the originals in place.</p>
+      <p>When you overwrite a slot from the pause menu, KRATER VI keeps the previous save. Choose <strong>Recover backup</strong> to copy that version into a separate slot.</p>
+      <h3>Choose your rules</h3>
+      <p class="fine"><strong>Fixed</strong> corrects lost radar contacts, swarm missile launches and pilots circling busy airlocks. <strong>Original 1998</strong> turns off the optional fixes. Either works with modern graphics.</p>
     </div>
   </div>
 </section>
 
-<section class="part end" id="requirements">
-  <div class="wrap">
-    <div class="label">In development</div>
-    <h2>What you’ll need</h2>
-    <p>A 64-bit Windows 10 or 11 PC, Direct3D 12 or Vulkan, and your own copy of <em>Hardwar</em> (UIM.06).</p>
-    <div class="stores">
-      <a class="hot" href="{{ .Params.steam }}">Buy on Steam ↗</a>
-      <a class="hot" href="{{ .Params.zoom }}">Buy on ZOOM Platform ↗</a>
+<section class="part alternate" id="requirements">
+  <div class="wrap requirements">
+    <div>
+      <div class="eyebrow">In development</div>
+      <h2>What you’ll need</h2>
+      <p>64-bit Windows 10 or 11, a Direct3D 12 or Vulkan graphics card, about 1.5 GB of free space and your own copy of <em>Hardwar</em>.</p>
+      <div class="shop">
+        <a href="{{ .Params.steam }}">Buy on Steam ↗</a>
+        <a href="{{ .Params.zoom }}">Buy on ZOOM Platform ↗</a>
+      </div>
     </div>
-    {{ with .GetPage "faq" }}
-      {{ range .Params.questions }}
-        <details>
-          <summary>{{ .question }}</summary>
-          <p>{{ .answer }}</p>
-        </details>
+    <div>
+      {{ with .GetPage "faq" }}
+        {{ range $i, $question := .Params.questions }}
+          <details {{ if eq $i 0 }}open{{ end }}>
+            <summary>{{ .question }}</summary>
+            <p>{{ .answer }}</p>
+          </details>
+        {{ end }}
+        <a class="more" href="{{ .RelPermalink }}">Installation and save guide →</a>
       {{ end }}
-    {{ end }}
+    </div>
   </div>
 </section>

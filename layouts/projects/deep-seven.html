@@ -18,6 +18,7 @@
         <img src="/images/projects/studio.png" width="43" height="43" alt="">
         <span>Arkana Mechanika<small>Studios</small></span>
       </a>
+      <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i></i><i></i><i></i></button>
       <nav aria-label="Page sections" id="nav">
         <a href="#cameras">Cameras</a>
         <a href="#multiplayer">Multiplayer</a>
@@ -26,7 +27,6 @@
         <a href="#workshop">Workshop</a>
       </nav>
       <a class="jump" href="#download">Download <svg><use href="#down"/></svg></a>
-      <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i></i><i></i><i></i></button>
     </div>
   </header>
 {{ end }}
@@ -35,7 +35,7 @@
   {{ $repo := .Params.repository }}
   {{ $version := .Params.version }}
   {{ $docs := printf "%s/blob/v%s/docs" $repo $version }}
-  {{ $package := printf "%s/releases/download/v%s/WizardsAndWarriorsEnhanced" $repo $version }}
+  {{ $package := printf "%s/releases/download/v%s/Deep7" $repo $version }}
   <section class="hero">
     {{ $art := .Resources.Get "battle.webp" }}
     <div class="painting" style="--art: url('{{ $art.RelPermalink }}')"></div>
@@ -66,9 +66,9 @@
 
   <section id="cameras" class="chapter blue">
     <div class="wrap">
-      <div class="eyebrow preview">In development &nbsp;·&nbsp; Camera prototype</div>
+      <div class="eyebrow accent">New in 1.2 &nbsp;·&nbsp; Cameras</div>
       <h2>Three ways to play</h2>
-      <p class="lead">Switch between first person, third person and a new isometric-style strategic view. In multiplayer, each player can choose their own camera.</p>
+      <p class="lead">Play in first person or try the experimental third-person and strategic cameras. In multiplayer, each player can choose a different view.</p>
       <div class="camera-grid">
         <div>
           <div id="angle" class="frame">
@@ -76,7 +76,7 @@
               <div data-panel="location" data-value="{{ $i }}" data-gallery {{ if $i }}hidden{{ end }}>
                 {{ range $j, $view := $.Params.cameras }}
                   {{ $img := printf "%s-%s.webp" $place.id $view.id }}
-                  {{ $caption := printf "%s · %s · Prototype" $place.label $view.label }}
+                  {{ $caption := printf "%s · %s" $place.label $view.label }}
                   <div data-panel="camera" data-value="{{ $j }}" {{ if $j }}hidden{{ end }}>
                     {{ partial "projects/shot.html" (dict "image" $img "caption" $caption) }}
                   </div>
@@ -98,14 +98,18 @@
           {{ end }}
         </div>
       </div>
+      <div class="controls">
+        <h3>Strategic controls</h3>
+        <p>With <strong>Fight</strong> active, click to walk, use an object or talk. Click an enemy to pursue and attack repeatedly. Right-click to stop. Use the wheel to zoom in either new view.</p>
+      </div>
     </div>
   </section>
 
   <section id="multiplayer" class="chapter warm">
     <div class="wrap">
-      <div class="eyebrow preview">In development &nbsp;·&nbsp; 1.2 preview</div>
+      <div class="eyebrow accent">Experimental LAN play &nbsp;·&nbsp; 2–6 players</div>
       <h2>Multiplayer restored</h2>
-      <p class="lead">The multiplayer mode cut from the original game is playable over LAN. Meet in the original game room, choose one character each and explore the world with up to five friends.</p>
+      <p class="lead">The multiplayer mode cut from <em>Wizards &amp; Warriors</em> is back. Bring one character each, trade items, share experience and revive a fallen ally from your spellbook.</p>
       <div class="switch" role="group" aria-label="Multiplayer screenshots" data-switch="lan">
         {{ range $i, $pair := .Params.multiplayer }}
           <button value="{{ $i }}" aria-controls="lan" aria-pressed="{{ eq $i 0 }}">{{ .label }}</button>
@@ -117,7 +121,7 @@
             {{ range .shots }}
               <figure>
                 <div class="frame">
-                  {{ partial "projects/shot.html" (dict "image" .image "caption" (printf "%s · 1.2 preview" .caption)) }}
+                  {{ partial "projects/shot.html" . }}
                 </div>
                 <figcaption>{{ .caption }}</figcaption>
               </figure>
@@ -125,13 +129,26 @@
           </div>
         {{ end }}
       </div>
-      <p class="fine">Experimental LAN play for 2–6 players. Checkpoints save your characters. The shared world can’t yet be saved.</p>
+      <p class="fine">All 33 original player models can move, attack, cast spells, take hits and fall in multiplayer.</p>
+      <div class="split campaign" id="campaigns">
+        <div class="copy">
+          <h3>Shared campaigns</h3>
+          <p>Start a world together using copies of your characters. Your solo roster and saves stay separate.</p>
+          <p>Deep7 saves the campaign on the host’s PC when everyone returns to town. A guest who needs to miss a session can choose <strong>Stay at inn</strong> and rejoin later.</p>
+          <a class="read" href="{{ $docs }}/MULTIPLAYER.md#shared-campaigns">Campaign setup and recovery ↗</a>
+        </div>
+        <div>
+          {{ $campaign := dict "id" "campaign" "label" "Shared campaign screenshots" "options" .Params.campaign }}
+          {{ partial "projects/comparison.html" $campaign }}
+          {{ partial "projects/choices.html" $campaign }}
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="features" class="chapter blue">
     <div class="wrap">
-      <div class="eyebrow">Available in {{ $version }}</div>
+      <div class="eyebrow">Widescreen &amp; HD text</div>
       <h2>The enhanced interface</h2>
       <div class="split">
         <div>
@@ -168,7 +185,7 @@
 
   <section id="launcher" class="chapter warm">
     <div class="wrap">
-      <div class="eyebrow">Available in {{ $version }}</div>
+      <div class="eyebrow">Game settings</div>
       <h2>The launcher</h2>
       <p class="lead">Set up the game before you play. Hold <kbd>Shift</kbd> at startup to reopen the launcher.</p>
       <div class="split reverse">
@@ -182,8 +199,8 @@
   <section id="workshop" class="chapter blue">
     <div class="wrap">
       <div class="eyebrow">Translation tools &nbsp;·&nbsp; Beta</div>
-      <h2>Deep Seven Workshop</h2>
-      <p class="lead">Create a language pack for <em>Wizards &amp; Warriors</em>. Translate dialogue by speaker, preview the lettering and test your work in the game.</p>
+      <h2>Deep7 Workshop</h2>
+      <p class="lead">Translate dialogue by speaker, check how the words fit in the game’s fonts and test your language pack in <em>Wizards &amp; Warriors</em>.</p>
       <div class="split">
         <div>
           {{ $editor := dict "id" "editor" "label" "Workshop screenshots" "options" .Params.workshop }}
@@ -191,17 +208,13 @@
           {{ partial "projects/choices.html" $editor }}
         </div>
         <div class="copy">
-          <h3>See each line as it will appear</h3>
-          <p>Read the English alongside your translation. Check the width in the game’s fonts and catch missing words or formatting errors before you play.</p>
-          <h3>Work with other translators</h3>
-          <p>Exchange text in CSV, JSON or XLIFF. Include translated menu artwork in the same language pack.</p>
+          <h3>Update an existing pack</h3>
+          <p>Find lines added since 1.1, including the multiplayer menus. Share translations in CSV, JSON or XLIFF and check the pack for missing text.</p>
+          <h3>Pictures and subtitles</h3>
+          <p>Translate lettering in menu artwork. Use the movie timing templates to subtitle the intro and both spoken endings, then play from any cue to check the timing.</p>
           <a class="btn" href="#tools"><svg><use href="#down"/></svg>Get the Workshop</a>
           <a class="read" href="{{ $docs }}/WORKSHOP.md">Workshop guide ↗</a>
         </div>
-      </div>
-      <div class="next">
-        <strong>Workshop 1.2 preview</strong>
-        <p>Find new lines added since 1.1, translate the multiplayer menus and add subtitles to the intro and ending movies.</p>
       </div>
     </div>
   </section>
@@ -209,21 +222,21 @@
   <section id="download" class="chapter warm">
     <div class="wrap">
       <div class="eyebrow">Free download &nbsp;·&nbsp; {{ $version }}</div>
-      <h2>Deep Seven</h2>
-      <p class="lead">Version {{ $version }} was released as <em>Wizards &amp; Warriors Enhanced</em>. Unpack it into its own folder, open the launcher and select your original game installation.</p>
+      <h2>Deep7</h2>
+      <p class="lead"><em>Wizards &amp; Warriors Enhanced</em> is now Deep7. Extract the engine into a new folder, open the launcher and select your original game installation.</p>
       <div class="downloads">
         <article>
           <h3>Game engine</h3>
-          <p>Single player for Windows and Linux. The multiplayer and camera previews are still in development.</p>
+          <p>Play solo or try experimental LAN multiplayer. Each player needs their own copy of the game and the same Deep7 build.</p>
           <div class="files">
             <a class="btn crimson" href="{{ $package }}-{{ $version }}-win-x64.zip"><svg><use href="#down"/></svg>Windows x64<small>ZIP</small></a>
             <a class="btn crimson" href="{{ $package }}-{{ $version }}-linux-x64.tar.gz"><svg><use href="#down"/></svg>Linux x64<small>TAR.GZ</small></a>
           </div>
-          <p class="note">Linux requires Vulkan and the original Windows game files.</p>
+          <p class="note">Linux uses Vulkan with a software rendering fallback.</p>
         </article>
         <article id="tools">
           <h3>Translation Workshop <small>Beta</small></h3>
-          <p>Optional editor for translators. Unpack it into the engine folder. Requires version 1.1 or later.</p>
+          <p>Optional editor for translators. Extract the matching Workshop archive into your Deep7 folder.</p>
           <div class="files">
             <a class="btn" href="{{ $package }}-Workshop-{{ $version }}-win-x64.zip"><svg><use href="#down"/></svg>Windows x64<small>ZIP</small></a>
             <a class="btn" href="{{ $package }}-Workshop-{{ $version }}-linux-x64.tar.gz"><svg><use href="#down"/></svg>Linux x64<small>TAR.GZ</small></a>
@@ -231,6 +244,14 @@
           <p class="note"><a href="{{ $docs }}/TRANSLATING.md">Translation guide ↗</a></p>
         </article>
       </div>
+      <details class="upgrade">
+        <summary>Upgrading from 1.1</summary>
+        <ol>
+          <li>Close the game and Workshop. Back up your settings, packs and entire saves folder, including the roster and pouch files.</li>
+          <li>Extract Deep7 into a new folder. Copy your portable <code>settings.json</code>, <code>packs</code> and <code>saves</code> into it. If you use the Workshop, extract its matching build there too.</li>
+          <li>The launcher keeps its old name. Run <code>Wizards &amp; Warriors Enhanced Launcher.exe</code> on Windows or <code>./WizardsAndWarriorsEnhanced-Launcher</code> on Linux. Check the save location under <strong>Files</strong> and keep your old installation until you’ve loaded a save.</li>
+        </ol>
+      </details>
       <div class="original">
         <strong>Original game</strong> Game files are sold separately.
         <a href="{{ .Params.gog }}">Buy Wizards &amp; Warriors on GOG ↗</a>
@@ -238,6 +259,7 @@
       <div class="refs">
         <a href="{{ $repo }}">GitHub ↗</a>
         <a href="{{ $repo }}/releases/tag/v{{ $version }}">Release notes ↗</a>
+        <a href="{{ $docs }}/MULTIPLAYER.md">Multiplayer guide ↗</a>
         <a href="{{ $repo }}/issues">Report an issue ↗</a>
       </div>
     </div>
@@ -252,7 +274,7 @@
         <a href="{{ .Parent.RelPermalink }}">Other projects</a>
         <a class="toplink" href="#home">Back to top ↑</a>
       </div>
-      <p><strong>Disclaimer</strong> &nbsp; <em>Wizards &amp; Warriors</em> was developed by Heuristic Park and published by Activision in 2000. Deep Seven is an independent, unofficial fan project. It is not affiliated with or endorsed by Heuristic Park, Activision or the game’s rights holders. No original game files are included.</p>
+      <p><strong>Disclaimer</strong> &nbsp; <em>Wizards &amp; Warriors</em> was developed by Heuristic Park and published by Activision in 2000. Deep7 is an independent, unofficial fan project. It is not affiliated with or endorsed by Heuristic Park, Activision or the game’s rights holders. No original game files are included.</p>
     </div>
   </footer>
   {{ partial "projects/viewer.html" . }}

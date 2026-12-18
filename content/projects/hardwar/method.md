@@ -1,33 +1,44 @@
 ---
-title: "Hardwar+ · How it is made"
-linkTitle: "How it is made"
-description: How the simulation, the renderer and the original game data work together, from the hangar door to the flight deck.
-aliases: [/hardwar/method/]
+title: KRATER VI · How it is made
+linkTitle: How it is made
+description: How KRATER VI connects the original simulation to a new cockpit, rebuilt hangars and a native Windows renderer.
+url: /projects/krater-vi/method/
+aliases: [/projects/hardwar/method/, /hardwar/method/]
 weight: 10
 ---
 
-## Inside the airlock
+## On final approach
 
-At Alpha Trading Post, launch a Silver Y and watch the lamps along the pressure door. As the lock seals, the camera looks back across the Moth. The lights advance through six stages, then the view moves into the cockpit.
+As the Silver Y approaches a hangar, the guide reads the position of the door and the line of approach. The station decides when the lock is free. The display turns that information into a distance, a steering cue and a hold signal.
 
-The new lights follow the door’s position in the simulation. The original sign still tells pilots when the airlock is **Clear** or **In use**. Rebuilding the room this way keeps the original launch timing and docking rules.
+Inside the airlock, the lights follow the door’s movement. The number on the wall identifies the lock. The number beside **EQUALISING** identifies the landing pad. As the landing gear settles, the pad lights change from amber to blue.
 
-[Compare the hangar and watch the launch](/projects/hardwar/#bay)
+[See the approach and landing](/projects/krater-vi/#ship)
+
+## Building Alpha
+
+We rebuilt 21 sites in Alpha, from the trading post to the Lazarus factories. At Lazarus Moths, two welding arms and four inspection arms move over the airframes. Each arm follows its own cycle. The flashes illuminate the metal beneath the tools.
+
+The new buildings follow the original layout. Keeping airlocks at their original coordinates lets pilots approach the same entrances. We check the routes around new structures and the clearance of the moving doors across all six hangar layouts.
+
+[Watch the assembly line](/projects/krater-vi/#titan)
 
 ## The simulation and the renderer
 
-The 64-bit C core runs the economy, other pilots, missions and flight. Hardwar+ advances the simulation 60 times a second, up from 27. Steering is scaled for the shorter steps so increasing the update rate keeps the game clock running at the same speed.
+The 64-bit C core runs the economy, other pilots, missions and flight. KRATER VI advances the simulation 60 times a second, up from 27. Steering is scaled for the shorter steps so the game clock runs at the same speed.
 
-We used Godot for the first version of the display. The current preview uses our own renderer with SDL 3 and a choice of Direct3D 12 or Vulkan. It draws the world, instruments and terminal screens from the simulation’s changing data.
+Our renderer uses SDL 3 with Direct3D 12 or Vulkan. It draws the world, instruments and terminal screens from the simulation’s changing data. The lighting, cockpit and computer displays can change without altering your gameplay rules.
 
 ## Checking the changes
 
-We use Hardwar UIM.06 as the reference. For hangars, we check door movement and clearance across all six layouts. For new buildings, we check that pilots can still reach their docking bays. Replaying a flight helps us spot when a change to the scenery affects a route.
+We use *Hardwar* UIM.06 as the reference. When we change how the engine sets up a new world, we replay the seven solo careers and compare the results with the previous build. Other tests follow mission events, pilot orders and equipment purchases.
 
-Some differences are intentional. The player’s Moth banks more readily at low speed. In **Fixed** mode, a trader turned away by a full seller looks elsewhere instead of immediately trying the same seller again. **Original 1998** turns off optional fixes independently of the graphics.
+A trade-in is a good example. Each of the six bays can be empty, hold a Moth for sale or contain a Moth belonging to the buyer or another pilot. We test all 4,096 combinations to check that the dealer takes the buyer’s first matching Moth, even when a more valuable one is parked farther down the row.
+
+Some gameplay changes are intentional. In **Fixed** mode, a trader who finds a seller’s bays full waits 30 game minutes before trying that seller again. **Original 1998** switches off optional fixes independently of the graphics.
 
 ## Your copy of the game
 
-Hardwar+ reads the original pictures, sounds, music, video and text from your installation. It keeps its settings, terrain cache and saved games in a separate user folder.
+KRATER VI reads the original pictures, sounds, music, video and text from your installation. It keeps its settings, terrain cache and saved games in a separate user folder.
 
-[Check requirements and editions](/projects/hardwar/#requirements)
+[Check requirements and editions](/projects/krater-vi/#requirements)

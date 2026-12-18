@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="384 0 256 256">
+  <title>KRATER VI Engine</title>
+  <desc>A K cut through an amber moon.</desc>
+  <defs>
+    <linearGradient id="sun" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ffbf50"/>
+      <stop offset="1" stop-color="#fa6622"/>
+    </linearGradient>
+  </defs>
+  <g id="moon" transform="translate(512 128) scale(1.17)" fill="url(#sun)">
+    <path d="M-32 -94.74 A100 100 0 0 0 -54 84.17 Z
+             M-10 -99.5 A100 100 0 0 1 61 -79.24 L-20 -7 Z
+             M76 -65 A100 100 0 0 1 92 -39.19 L17 -5 Z
+             M96 -28 A100 100 0 0 1 57 82.16 L-4 5 Z
+             M29 95.7 A100 100 0 0 1 -32 94.74 L-22 16 Z"/>
+  </g>
+</svg>
