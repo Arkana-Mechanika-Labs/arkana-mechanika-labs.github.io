@@ -1,18 +1,18 @@
 ---
 title: The Walpurgis Workshop
-description: "The Walpurgis Workshop (beta): a free editor for translating the whole of Darklands into your language, with fonts for your alphabet and a Cards page that shows how the game's cards fit together. It includes five example mods."
+description: "The Walpurgis Workshop (beta): a free editor for translating the whole of Darklands into your language, and for making mods without writing a file: a story map, a storyboard, quests, places, items and saints. Beta 1.3.0-beta.2, with the game's 1.3.0-rc2, and six example mods."
 type: dlpage
 toc: false
 ---
 
 <div class="dld-top">
   <div class="dld-intro">
-    <div class="dl-kicker">Workshop beta · for Walpurgis 1.3.0-rc1 or later</div>
+    <div class="dl-kicker">Workshop beta · for Walpurgis 1.3.0-rc2 or later</div>
     <p class="dlp-lead">Play Darklands in your language. The Workshop is a free editor for translating the whole game: the card texts, the screens, the names of items, places and saints, and the battle messages.</p>
     <p>It shows every text as the game draws it, checks your translation with the game's own check, and starts the game at the text you are working on. It is a beta, made for translators who are not programmers.</p>
     <p>The Workshop reads text, pictures and fonts from your English copy of Darklands 483.07. It includes short translation samples in seven languages.</p>
-    <p>It makes mods too, with five example mods to start from: see <a href="#mods-preview">Mods (beta)</a> at the end of this page.</p>
-    <p class="dld-links"><a href="#install">How to install</a> · <a href="#the-cards-page">The Cards page</a> · <a href="#mods-preview">Mods (beta)</a> · <a href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">Video tutorial ↗</a></p>
+    <p>It makes mods too, without writing a file, with six example mods and a guide to start from: see <a href="#mods-preview">Mods (beta)</a> below.</p>
+    <p class="dld-links"><a href="#install">How to install</a> · <a href="#the-cards-page">The game's cards</a> · <a href="#mods-preview">Mods (beta)</a> · <a href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">Video tutorial ↗</a></p>
   </div>
   <a class="dld-build" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest">
     <svg class="dld-icon dld-build-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg>
@@ -81,7 +81,7 @@ toc: false
   <div class="dlw-feature">
     <svg class="dld-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5-8 4.5-8-4.5z"/><path d="M4 12l8 4.5 8-4.5M4 16.5L12 21l8-4.5"/></svg>
     <h3>Samples and guides</h3>
-    <p>Short sample packs, the translator's guide, and the example sound pack and mod come with it, and a <a href="#the-cards-page">Cards page</a> shows how the game's cards fit together.</p>
+    <p>Short sample packs, guides for translators and modders, an example sound pack and six example mods come with it, and a <a href="#the-cards-page">list of the game's cards</a> shows how they fit together.</p>
   </div>
 </div>
 
@@ -107,17 +107,19 @@ toc: false
   </figure>
 </section>
 
-<h2 id="the-cards-page">The Cards page</h2>
+<h2 id="the-cards-page">The game's cards</h2>
 
-<p class="dlw-intro">New in this version of the Workshop. Open it from the Workshop's <strong>…</strong> menu (<strong>Cards…</strong>). It shows the game's cards, the exits between them and the world's state they read and change, as a graph, card by card, or item by item. It helps you see where a text appears, and under what conditions, before you translate it.</p>
+<p class="dlw-intro">Open it from the start page or the <strong>…</strong> menu (<strong>The game's cards, a list to search</strong>). Search for a card by its number or by words such as “gate”, and read what it is, where the game shows it, where it leads, and its texts. It helps you see where a text appears before you translate it.</p>
+
+<p class="dlw-intro"><strong>Developer mode</strong>, in the <strong>…</strong> menu there, adds the views below: a map of all the cards, each card with its conditions, and the world's state they read and change.</p>
 
 <figure class="dlw-hero">
-  <div class="dl-frame"><img src="/images/1.2.0/workshop-cards-graph.png" alt="The Cards page's graph of all the game's cards" loading="lazy"></div>
+  <div class="dl-frame"><img src="/images/1.2.0/workshop-cards-graph.png" alt="The graph of all the game's cards" loading="lazy"></div>
 </figure>
 
 <div class="dlw-views">
   <figure class="dlw-view">
-    <a class="dl-frame" href="/images/1.2.0/workshop-cards-card-view.png" target="_blank" title="Open full size"><img src="/images/1.2.0/workshop-cards-card-view.png" alt="A card in the Cards page, drawn as the game draws it" loading="lazy"></a>
+    <a class="dl-frame" href="/images/1.2.0/workshop-cards-card-view.png" target="_blank" title="Open full size"><img src="/images/1.2.0/workshop-cards-card-view.png" alt="A card, drawn as the game draws it" loading="lazy"></a>
     <figcaption><strong>Card</strong> shows a card as the game draws it, from your own game files, with every text block it can show and the conditions that show it, and the cards that lead to it and from it.</figcaption>
   </figure>
   <figure class="dlw-view">
@@ -138,7 +140,7 @@ toc: false
   <div class="dld-step">
     <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
     <h3>Install Walpurgis</h3>
-    <p>Get <strong>Walpurgis 1.3.0-rc1</strong> or later from the <a href="/download/">Download page</a> or the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest">same release</a> as the Workshop. Install Walpurgis in its own folder, separate from Darklands. You can edit with an older engine, but you need version 1.3.0-rc1 or later to try a card in the game.</p>
+    <p>Get <strong>Walpurgis 1.3.0-rc2</strong> or later from the <a href="/download/">Download page</a> or the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest">same release</a> as the Workshop. Install Walpurgis in its own folder, separate from Darklands. You can edit with an older engine, but you need version 1.3.0-rc2 or later to try a card in the game.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h6l2 2h10V19H3z"/><path d="M12 11.5v5M9.5 14l2.5 2.5 2.5-2.5"/></svg>
@@ -167,7 +169,7 @@ toc: false
 
 <div class="dlw-start">
   <figure class="dlw-start-shot">
-    <div class="dl-frame"><img src="/images/1.1.0/workshop-samples.jpg" alt="The Workshop's start page with its samples" loading="lazy"></div>
+    <div class="dl-frame"><img src="/images/1.3.0/workshop-start-page.jpg" alt="The Workshop's start page: Make a mod with its examples on the left, Translate the game with its samples on the right" loading="lazy"></div>
   </figure>
   <div class="dlw-guides">
     <a class="dlw-guide" href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">
@@ -182,31 +184,43 @@ toc: false
       <strong>The translator's guide ↗</strong>
       <span>Step by step. It comes with the Workshop (its <code>docs</code> folder, and the start page's link).</span>
     </a>
+    <a class="dlw-guide" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/workshop/README.md" target="_blank" rel="noopener noreferrer">
+      <strong>The guide for modders ↗</strong>
+      <span>13 chapters with pictures, from a first mod in 15 minutes to sharing it. It comes with the Workshop too.</span>
+    </a>
     <div class="dlw-guide">
       <strong>The reference</strong>
-      <span>Language packs, their files and fonts: <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/LOCALISATION.md" target="_blank" rel="noopener noreferrer">LOCALISATION.md ↗</a>. The Cards page's technical detail: <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/CARD-MAP.md" target="_blank" rel="noopener noreferrer">CARD-MAP.md ↗</a>.</span>
+      <span>Language packs, their files and fonts: <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/LOCALISATION.md" target="_blank" rel="noopener noreferrer">LOCALISATION.md ↗</a>. The card map's technical detail: <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/CARD-MAP.md" target="_blank" rel="noopener noreferrer">CARD-MAP.md ↗</a>.</span>
     </div>
   </div>
 </div>
 
 <section class="dlw-preview" id="mods-preview">
   <div class="dlw-preview-head">
-    <div class="dl-kicker">In 1.3.0-rc1 · beta</div>
+    <div class="dl-kicker">In 1.3.0-rc2 · beta</div>
     <h2>Mods (beta)</h2>
-    <p class="dlw-intro">The Workshop now makes mods as well as translations: one Workshop, and you choose what you are making when you start. Five example mods come with it, in <code>Workshop/examples</code>, to play and to learn from. The mod format is still in beta, so it may change a little before it is final, and a mod made now may need a small change then.</p>
+    <p class="dlw-intro">The Workshop makes mods as well as translations, and you write no file by hand. A mod can tell a whole storyline: quests with a giver, a destination, a reward and a deadline, events at a spot on the map or on a date, cities under siege or at a fair, new places, and castles and mines to explore. These storyline parts were tested automatically, and hardly by hand yet, so tell us how it went. Six example mods come with the Workshop, to play and to learn from. The mod format is still in beta, so it may change a little before it is final, and a mod made now may need a small change then.</p>
   </div>
 
   <div class="dlw-preview-grid dlw-mods-one">
     <figure class="dlw-preview-shot">
-      <div class="dl-frame"><a href="/images/workshop-preview/records-items.jpg" target="_blank" title="Open full size"><img src="/images/workshop-preview/records-items.jpg" alt="The Workshop's Records page: the game's items, with one item's fields open for editing in a mod" loading="lazy"></a></div>
-      <figcaption><strong>The Records page</strong> shows the game's records from your game folder under readable names: items, cities, places, formulae, saints and enemies. A mod changes them field by field, or adds new items, enemy types, saints and potions.</figcaption>
+      <div class="dl-frame"><a href="/images/1.3.0/workshop-storyboard.png" target="_blank" title="Open full size"><img src="/images/1.3.0/workshop-storyboard.png" alt="A card's storyboard: a box for each page with its text and choices, joined by arrows, and a battle with its four outcomes" loading="lazy"></a></div>
+      <figcaption><strong>The storyboard</strong> builds a card: a box for each page, linked by dragging, with choices, tests and battles. A <strong>story map</strong> shows all the cards of the mod and the ways the player comes to them.</figcaption>
+    </figure>
+    <figure class="dlw-preview-shot">
+      <div class="dl-frame"><a href="/images/1.3.0/workshop-city-state.png" target="_blank" title="Open full size"><img src="/images/1.3.0/workshop-city-state.png" alt="The market's menu of a city under siege in the Workshop, with one line left out and a picture behind the words" loading="lazy"></a></div>
+      <figcaption><strong>A city under siege.</strong> The menus are drawn as the game draws them: click a line to leave it out, and put your own words and picture there.</figcaption>
     </figure>
   </div>
 
   <div class="dlw-features dlw-preview-list">
     <div class="dlw-feature">
+      <h3>New things and changes</h3>
+      <p>Forms for new places, items, saints, enemy types and potions, and for changes to the game's own items, cities, places, enemies, formulae and saints, with your own pictures and sounds.</p>
+    </div>
+    <div class="dlw-feature">
       <h3>Tools for modders</h3>
-      <p><strong>Check</strong> explains every problem with the game's own messages, <strong>Try in the game</strong> starts the game with your mod at a shop, a card, a battle or a saved game, and <strong>Pack…</strong> makes the zip to share.</p>
+      <p><strong>Check</strong> explains every problem with the game's own messages, <strong>Try in the game</strong> starts the game with your mod at a shop, a card, a battle or a saved game, and <strong>Pack to share…</strong> makes the zip. The Workshop asks before changes not saved are lost.</p>
     </div>
     <div class="dlw-feature">
       <h3>One mod format</h3>
@@ -214,12 +228,23 @@ toc: false
     </div>
     <div class="dlw-feature">
       <h3>Example mods</h3>
-      <p>Five small mods show the main kinds of change, below. For making mods, the game has a developer mode: an inspector, a console that reloads a mod's files, and rule switches set by hand.</p>
+      <p>Six mods show what can be done, below. Open one on the Workshop's start page: it makes a copy in the game's <code>mods</code> folder. Then tick it on the launcher's <strong>Mods</strong> tab. If you copy one by hand, name its folder after the mod's id: <code>example-mod-grey-keep</code> becomes <code>mods/grey-keep</code>.</p>
+    </div>
+    <div class="dlw-feature">
+      <h3>Developer mode</h3>
+      <p>For making mods, the game has a developer mode: an inspector, a console that reloads a mod's files, and rule switches set by hand.</p>
     </div>
   </div>
 
   <h3 class="dlw-mods-title" id="example-mods">The example mods</h3>
   <div class="dlw-mods-gallery">
+    <figure class="dlw-mod dlw-mod-wide">
+      <div class="dlw-mod-pair">
+        <div class="dl-frame"><a href="/images/1.3.0/mod-grey-keep-map.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-grey-keep-map.png" alt="The travel map with Grey Keep, a new castle of the mod" loading="lazy"></a></div>
+        <div class="dl-frame"><a href="/images/1.3.0/mod-grey-keep-siege.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-grey-keep-siege.png" alt="The market of Ulm under siege: half the stalls are bare" loading="lazy"></a></div>
+      </div>
+      <figcaption><strong>The Grey Keep.</strong> A small storyline from the first card to the last: a letter to deliver, a forester to find, two cities under siege and a robber captain in his castle. It begins with a clerk in the crafts quarter of Ulm, by day.</figcaption>
+    </figure>
     <figure class="dlw-mod dlw-mod-wide">
       <div class="dl-frame"><a href="/images/1.3.0/mod-wayside-shrine.png" target="_blank" title="Open full size"><img src="/images/1.3.0/mod-wayside-shrine.png" alt="A new card: a wayside shrine before the gate of Thorn, with an old pilgrim and four choices" loading="lazy"></a></div>
       <figcaption><strong>The wayside shrine.</strong> New cards with their own picture and sound: an old pilgrim's shrine before the gate of Thorn, with four choices.</figcaption>
@@ -248,7 +273,7 @@ toc: false
     </figure>
   </div>
 
-  <p class="dlw-note">Tell us on the <a href="https://discord.gg/HjzWvmHhqZ">Discord</a> what you would like to make, and what the format still lacks: it becomes final after this beta. The guides are in <code>docs/MODS.md</code> beside the game and in <code>Workshop/docs/modding</code>.</p>
+  <p class="dlw-note">Tell us on the <a href="https://discord.gg/HjzWvmHhqZ">Discord</a> what you would like to make, and what the format still lacks: it becomes final after this beta. The <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/workshop/README.md" target="_blank" rel="noopener noreferrer">guide for modders ↗</a> also comes with the Workshop, in <code>Workshop/docs/workshop</code>; every detail of the format is in <code>docs/MODS.md</code> beside the game and in <code>Workshop/docs/modding</code>.</p>
 </section>
 
 <div class="dla-card dlw-talk">

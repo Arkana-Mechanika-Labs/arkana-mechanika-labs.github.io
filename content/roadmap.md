@@ -24,7 +24,7 @@ type: dlpage
 <div class="drs-sets">
   <div class="drs-set"><strong>Original</strong><span>Follows Darklands 483.07, with a few fixes for save problems, crashes and display glitches.</span></div>
   <div class="drs-set drs-set-on"><strong>Fixed</strong><span>Adds selected gameplay fixes. The default for new games.</span></div>
-  <div class="drs-set"><strong>Restored</strong><span>Builds on Fixed and adds <a href="/restored/">four encounters or choices</a> in version 1.2.</span></div>
+  <div class="drs-set"><strong>Restored</strong><span>Builds on Fixed and adds <a href="/restored/">five things</a> the 1992 game holds or promises.</span></div>
 </div>
 
 <h2 id="the-road">Releases</h2>
@@ -80,16 +80,17 @@ Walpurgis runs natively and reads the pictures, music and sound from your copy o
 <div class="drm-body">
 <h3 id="13-the-battle-fixes-and-mods-in-the-works">The battle fixes and mods</h3>
 
-[1.3.0-rc1](/news/1.3.0-rc1-released/) is out, the first release under the name Walpurgis, with mods, travel maps in picture packs and 26 more bug fixes. If nothing serious turns up in about a week, the same build is named 1.3.0. The plan for 1.3:
+[1.3.0-rc2](/news/1.3.0-rc2-released/) is out, the second release candidate of the first version under the name Walpurgis, with a quest screen, mods with full storylines, travel maps in picture packs and 27 more bug fixes. If nothing serious turns up in about a week, the same build is named 1.3.0. What 1.3 is about:
 
 - the battle engine restructured, checked against the original after every change, and then the battle fixes;
 - the remaining sets of fixes of the original's bugs, set by set, and fixes for the problems players report;
-- restorations that only need wiring, one by one;
+- restorations that only need wiring, one by one: so far, the refund for a prayer on the saint's own day;
+- the **quest screen** (Alt+J), the party's journal, and volumes for the music and the sound effects;
 - the **mod system and its tools**, built so that the mod format is fixed only once:
   - the mod specification, after a review of the draft on the Discord;
-  - one mod format and its loader: today's picture, sound, language and font packs become mods, with a checker that explains every problem, and one Mods row in the launcher;
-  - mods that change the game's records (items, cities, saints, formulae, enemies) and add new cards, with their own pictures and sounds, battles and quests;
-  - the **Workshop** as the modders' tool too, with an editor for each kind of mod and a sample mod showing its change in the running game (a [preview](/workshop/#mods-preview) is on the Workshop page);
+  - one mod format and its loader: today's picture, sound, language and font packs become mods, with a checker that explains every problem, and a **Mods** tab in the launcher;
+  - mods that change the game's records (items, cities, saints, formulae, enemies) and add new ones; and **whole storylines**, with cards, quests, events on the map or on a date, cities that change for a time, new places, and castles and mines to explore;
+  - the **Workshop** as the modders' tool too, with an editor for each kind of mod, six example mods and a guide ([more on the Workshop page](/workshop/#mods-preview));
   - a **developer mode** in the game.
 - **Custom** rules: single rule switches set by hand, in developer mode, for mod makers; the game is then shown as Custom.
 
@@ -116,6 +117,6 @@ What modders find missing; more of Restored as each item is researched (see [wha
   <div><strong>Choose your rules</strong><span>And tell us about the fixes and restorations.</span></div>
   <div><strong>Translate</strong><span>The <a href="/workshop/">Workshop</a> is ready for you; tell us on the <a href="https://discord.gg/HjzWvmHhqZ">Discord</a> which language you are working on.</span></div>
   <div><strong>Research</strong><span>What the designers meant, what the manual or the hint book describes that the game does not do, the history behind places, saints and alchemy.</span></div>
-  <div><strong>Make packs</strong><span>Picture, sound and font packs already work today.</span></div>
+  <div><strong>Make mods and packs</strong><span>Mods, and picture, sound and font packs, already work today; the <a href="/workshop/#mods-preview">Workshop</a> makes mods.</span></div>
   <a class="drm-help-go" href="/community/"><strong>Get involved →</strong><span>How it all works.</span></a>
 </div>

@@ -44,7 +44,7 @@ enableRobotsTXT = true
     parent = "game"
     weight = 5
     [menu.main.params]
-      description = "Translate the game into your language"
+      description = "Translate the game and make mods"
   [[menu.main]]
     name = "News"
     url = "/news/"

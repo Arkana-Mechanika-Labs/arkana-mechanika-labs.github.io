@@ -1,6 +1,6 @@
 ---
 title: The Restored Rules
-description: "Restored, one of the three rule sets of Walpurgis: the Fixed rules plus four things the 1992 game holds but never lets you reach. What each one is, how to find it in play, and how to choose Restored."
+description: "Restored, one of the three rule sets of Walpurgis: the Fixed rules plus five things the 1992 game holds or promises but never gives you. What each one is, how to find it in play, and how to choose Restored."
 toc: false
 type: dlpage
 ---
@@ -21,10 +21,10 @@ little new writing as possible.
 <div class="drs-sets">
   <div class="drs-set"><strong>Original</strong><span>Follows Darklands 483.07, with a few fixes for save problems, crashes and display glitches.</span></div>
   <div class="drs-set"><strong>Fixed</strong><span>Adds selected gameplay fixes. The default for new games.</span></div>
-  <div class="drs-set drs-set-on"><strong>Restored</strong><span>Builds on Fixed and adds the four encounters or choices described below in version 1.2.</span></div>
+  <div class="drs-set drs-set-on"><strong>Restored</strong><span>Builds on Fixed and adds the five things described below.</span></div>
 </div>
 
-<p class="drs-progress"><strong>Work in progress.</strong> So far Restored holds four things. The restoration register lists close to a hundred items; more will come in later versions, one at a time, each only after its sources are read and the original is checked. Nothing is promised for a date.</p>
+<p class="drs-progress"><strong>Work in progress.</strong> So far Restored holds five things, the fifth since 1.3. The restoration register lists close to a hundred items; more will come in later versions, one at a time, each only after its sources are read and the original is checked. Nothing is promised for a date.</p>
 
 <h2 id="what-restored-adds">What Restored adds</h2>
 
@@ -33,6 +33,7 @@ little new writing as possible.
   <a class="drs-card" href="#weapons-training-with-the-city-guard"><img src="/images/1.2.0/restored-guard-training-7-agreed.png" alt="" loading="lazy"><span class="drs-n">II</span><strong>Weapons training with the city guard</strong><span>Lessons from the guard, asked for at the town hall.</span></a>
   <a class="drs-card" href="#the-clothmakers-guild-by-day"><img src="/images/1.2.0/restored-cloth-guild-by-day-3-shop.png" alt="" loading="lazy"><span class="drs-n">III</span><strong>The clothmakers' guild by day</strong><span>Leather and padded armour, sold in daylight too.</span></a>
   <a class="drs-card" href="#the-prison-rescue"><img src="/images/1.2.0/restored-prison-rescue-3-cells.png" alt="" loading="lazy"><span class="drs-n">IV</span><strong>The prison rescue</strong><span>Freeing a companion as the earlier releases did.</span></a>
+  <a class="drs-card" href="#a-prayer-on-the-saints-own-day"><img src="/images/1.3.0/restored-saint-day-1-offer.png" alt="" loading="lazy"><span class="drs-n">V</span><strong>A prayer on the saint's own day</strong><span>Half of the Divine Favor comes back, as the manual promises.</span></a>
 </div>
 
 <h2 id="how-content-is-restored">How content is restored</h2>
@@ -95,7 +96,7 @@ copy of the save is kept first, and you can switch back at any time.
 </div>
 </div>
 
-<p class="drs-note">The four items come together; they are not chosen one by one. They are all in the cities.</p>
+<p class="drs-note">The five items come together; they are not chosen one by one. The first four are in the cities; the fifth works wherever the party prays to a saint.</p>
 
 <section class="drs-item">
 <h2 id="the-physicians-second-door"><span class="drs-n">I</span> The physician's second door</h2>
@@ -215,11 +216,37 @@ stealth.
 </div>
 </section>
 
+<section class="drs-item">
+<h2 id="a-prayer-on-the-saints-own-day"><span class="drs-n">V</span> A prayer on the saint's own day</h2>
+<p class="drs-where">Any prayer to a saint · on the saint's feast day · since 1.3</p>
+
+Every saint has a feast day, which the prayer screen shows under the saint's picture. The manual says that a prayer on
+that day costs much less Divine Favor, and the clue book says that a good part of the favor comes back. In the 1992 game
+the day changes nothing. Restored gives back half of the favor offered, whether the saint answers or not. The chance of
+success is the same as on any other day. Neither book gives a number: half fits both.
+
+<div class="drs-find">
+
+**To find it:** pray to a saint the member knows, at a church or from the character sheet, on the day shown under the
+saint's picture. After the prayer, the Divine Favor on the party's panel is half the offer above what it would be on any
+other day.
+
+</div>
+
+<div class="drs-compare">
+  <figure><span class="drs-tag drs-tag-on">Restored</span><img src="/images/1.3.0/restored-saint-day-2-after-the-prayer.png" alt="After the prayer in Restored: Gretchen has 89 Divine Favor" loading="lazy"><figcaption>Gretchen offered 20 of her 99 on St. Andrew's day. She has 89: 10 came back.</figcaption></figure>
+  <figure><span class="drs-tag">Original</span><img src="/images/1.3.0/restored-saint-day-original-after-the-prayer.png" alt="After the same prayer in Original: Gretchen has 79 Divine Favor" loading="lazy"><figcaption>The same prayer leaves her 79.</figcaption></figure>
+</div>
+<div class="drs-also">
+  <figure><img src="/images/1.3.0/restored-saint-day-1-offer.png" alt="St. Andrew's prayer screen on his feast day" loading="lazy"><figcaption>St. Andrew's prayer screen on his day, November 30.</figcaption></figure>
+</div>
+</section>
+
 <section class="drs-later">
 <h2 id="held-back-from-12">Still on the workbench</h2>
 
-The four items above are the first. The restoration register holds close to a hundred, and many are being worked on. Here
-are some of them. Each must still pass the same checks as the first four, and an item comes back only if the evidence
+The five items above are the first. The restoration register holds close to a hundred, and many are being worked on. Here
+are some of them. Each must still pass the same checks as the first five, and an item comes back only if the evidence
 holds: nothing here is promised, and nothing has a date.
 
 <div class="drs-teasers">
@@ -243,8 +270,9 @@ holds: nothing here is promised, and nothing has a date.
   [what Restored adds](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/RESTORED.md),
   [the physician's second door](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/physician-door.md),
   [weapons training with the city guard](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/guard-training.md),
-  [the clothmakers' guild by day](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/cloth-guild-by-day.md)
-  and [the prison rescue](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/prison-rescue.md).
+  [the clothmakers' guild by day](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/cloth-guild-by-day.md),
+  [the prison rescue](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/prison-rescue.md)
+  and [a prayer on the saint's own day](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/restored/saint-day-refund.md).
 - [The restoration register](https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/faithfulness/RESTORATION.md):
   every item considered, its sources, and the ones set aside and why.
 - [The roadmap](/roadmap/): what comes next.

@@ -9,7 +9,7 @@ type: dlpage
   <div class="dld-intro">
     <div class="dl-kicker">Latest release</div>
     <p class="dlp-lead">Download the Walpurgis engine for Windows or Linux. Choose the rules you play, Original, Fixed or Restored, and add mods from the launcher's Mods tab.</p>
-    <p class="dld-links"><a href="/news/1.3.0-rc1-released/">What's new in 1.3.0-rc1</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
+    <p class="dld-links"><a href="/news/1.3.0-rc2-released/">What's new in 1.3.0-rc2</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
     <div class="dld-need">
       <img class="dld-need-art" src="/images/download/jean-mielot.jpg" alt="Jean Miélot, a 15th-century scribe, copying a book at his desk" title="Jean Miélot at his desk, Brussels, 15th century. Public domain, via Wikimedia Commons." loading="lazy">
       <div class="dld-need-text">
@@ -53,7 +53,7 @@ type: dlpage
 </div>
 
 <figure class="dld-shot">
-  <div class="dl-frame"><img src="/images/1.0.0-rc2/launcher.jpg" alt="The launcher, with the game folder, the display and sound settings and the Play button" loading="lazy"></div>
+  <div class="dl-frame"><img src="/images/1.3.0/launcher.jpg" alt="The launcher, with its General, Advanced and Mods tabs, the game folder, the display and sound settings and the Play button" loading="lazy"></div>
   <figcaption>The launcher. Its settings are kept in <code>walpurgis.settings.json</code>.</figcaption>
 </figure>
 
@@ -76,10 +76,10 @@ Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ)
 
 <div class="dld-workshop">
   <div>
-    <div class="dl-kicker">Translating</div>
+    <div class="dl-kicker">Translating and modding</div>
     <h3 id="translating-the-darklands-workshop-beta">The Walpurgis Workshop (beta)</h3>
 
-The **Walpurgis Workshop** is the translators' editor. Download it from the [same release as the game](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest). It needs the game 1.3.0-rc1 or later, has the Cards and Records pages, and comes with five example mods. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
+The **Walpurgis Workshop** is the translators' and modders' editor. Download it from the [same release as the game](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest). It needs the game 1.3.0-rc2 or later, and comes with six example mods and guides for translators and modders. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
 
 To play in another language, put a language pack in `packs/languages` and choose it on the launcher's Advanced tab.
 
@@ -122,7 +122,7 @@ Saves go to the game's own `SAVES` folder, shared with the original game both wa
 
 `walpurgis.settings.json` is commented and shows every default: the game folder, the saves folder, the window size (`"scale": 2`, any `"resolution"`, or `"fullscreen": true`), the picture filter (Sharp, Even, Soft, Soft CRT, HQ, CRT, CRT+), the sound card, the MT-32 ROM folder, and skipping the banner or the opening.
 
-The keys and the mouse are the original's (Alt-S save, Alt-L load, Alt-P pause, F1–F5 character sheets, the menu bar on the right button or F10...). A few are new: **F12** saves a screenshot, **F11** opens a developer console, **Ctrl+F11** cycles the picture filters, and the mouse wheel moves the highlight in menus and lists (in a card's menu, ↑, ↓, the wheel and the number keys work wherever the pointer is).
+The keys and the mouse are the original's (Alt-S save, Alt-L load, Alt-P pause, F1–F5 character sheets, the menu bar on the right button or F10...). A few are new: **F12** saves a screenshot, **F11** opens a developer console, **Ctrl+F11** cycles the picture filters, **Alt+T** opens the settings (with the volumes of the music and the sound effects), **Alt+J** opens the quest screen, and the mouse wheel moves the highlight in menus and lists (in a card's menu, ↑, ↓, the wheel and the number keys work wherever the pointer is).
 
 </div>
 </div>
@@ -130,6 +130,12 @@ The keys and the mouse are the original's (Alt-S save, Alt-L load, Alt-P pause, 
 ## Release notes
 
 The full notes of each release are on [GitHub](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases).
+
+### 1.3.0-rc2, December 23, 2026
+
+The second release candidate of 1.3. It adds a **quest screen** (Alt+J), which keeps what the party was told of each quest; volumes for the music and the sound effects; and one more fix in the **Fixed** rules, which now mend 92 places: no more free starting kits on the party creation menu. 1.3 now fixes 27 more of the 1992 game's bugs. Translations are better: sharp menus with font packs, names typed in your own alphabet with a translation pack, and hot keys that work with any keyboard layout. Mods can tell **full storylines**, with quests, events on the map or on a date, cities under siege or at a fair, new places, and castles and mines to explore; these parts were tested automatically, and hardly by hand yet. Workshop 1.3.0-beta.2, in the same release, has a story map, a storyboard, a guide for modders and a sixth example mod, The Grey Keep. All 1,057 recorded battles and sessions agree with the original. Your saved games and settings carry over.
+
+SHA-256 of the Windows zip: `c9a0f2d1d66e91feb0ed1a0ffcbd3bf9f27f92fe354cc60807fb690dd102dcbe`; of the Linux archive: `df92ab37c1dfd76c0b976fcc2395bd2dcbdd1a06aa0eef3525297db2a58b70b3`
 
 ### 1.3.0-rc1, December 17, 2026
 

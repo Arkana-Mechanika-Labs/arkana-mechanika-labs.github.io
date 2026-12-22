@@ -538,7 +538,7 @@ a.dlw-guide:hover { border-color: var(--gold); transform: translateY(-2px); }
 .drs-set-on strong { color: var(--gold-hi); }
 .drs-set-on span { color: var(--parch-dim); }
 .content .drs-progress, .content .drs-note { color: var(--parch-mute); font-size: .95rem; line-height: 1.65; max-width: 860px; }
-.drs-index { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin: 1.2rem 0 1rem; }
+.drs-index { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2rem; margin: 1.2rem 0 1rem; }
 .drs-card { position: relative; display: flex; flex-direction: column; background: var(--ink-1); border: 1px solid var(--rule); text-decoration: none !important; transition: border-color .2s, transform .2s; }
 .drs-card:hover { border-color: var(--gold); transform: translateY(-3px); }
 .content .drs-card img { margin: 0; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-bottom: 1px solid var(--rule); }
