@@ -71,6 +71,7 @@ Language packs are made by players. Download one and put its folder in the game'
 | Language | Pack | Status |
 |---|---|---|
 | Simplified Chinese (zh-Hans) | [darklands-restoration-zh-pack](https://github.com/ycsqwan/darklands-restoration-zh-pack) by ycsqwan | Community language pack, experimental, not yet fully proofread |
+| Russian (ru) | [walpurgis-russian-pack](https://github.com/Luger-git/walpurgis-russian-pack) by Luger-git, from the translation by Renonverbis | Community language pack, for 1.3.0-rc2 or later |
 
 Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ), and we will add it here.
 
