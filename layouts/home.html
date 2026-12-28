@@ -77,24 +77,27 @@
     </div>
   </section>
 
-  <section class="dlh-block">
+  <section class="dlh-block" id="languages">
     <div class="dlh-wrap">
       <div class="dlh-head">
-        <div class="dl-kicker">The Walpurgis Workshop</div>
+        <div class="dl-kicker">Languages</div>
         <h2 class="dl-title">Darklands in your language</h2>
-        <p>The Workshop is a free editor for translating the whole game: the cards, the screens, the names of items, places and saints, and the battle messages. It draws your text as the game will, in fonts made for your alphabet, and starts the game at the text you are working on. No programming needed.</p>
+        <p>Players translate the whole game: the cards, the screens, the names and the battle messages. Download a language pack, unpack it and choose it in the launcher.</p>
       </div>
+      {{ partial "language-packs.html" . }}
+      <div class="dlh-actions"><a class="dl-btn dl-btn-ghost" href="/languages/#install">How to install a pack →</a></div>
+    </div>
+  </section>
+
+  <section class="dlh-block">
+    <div class="dlh-wrap">
       <div class="dlh-tour">
         <article>
           <div class="dl-frame"><img src="/images/1.2.0/workshop-editor-card-text.png" alt="A card text in the Workshop, with the game's preview" loading="lazy"></div>
-          <div><div class="dl-kicker">Translate</div><h3>Every text in the game's fonts</h3><p>The English above your translation, a preview beside it, and a bar that says whether it fits its box. Export and import in the usual translation formats.</p></div>
-        </article>
-        <article>
-          {{ partial "language-show.html" . }}
-          <div><div class="dl-kicker">Play</div><h3>Latin, Greek and Cyrillic, Chinese, Japanese and Korean</h3><p>Pixel fonts in the game's own style for your alphabet, or sharp TrueType fonts. Samples in seven languages show the way.</p></div>
+          <div><div class="dl-kicker">The Walpurgis Workshop</div><h3>Translate the game, or make a mod</h3><p>A free editor for translators and modders. It draws your text as the game will, in fonts made for your alphabet, and builds mods without writing a file: new stories, quests, places and items.</p>
+          <div class="dlh-actions"><a class="dl-btn dl-btn-primary" href="/workshop/">The Workshop →</a><a class="dl-btn dl-btn-ghost" href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">The video tutorial ↗</a></div></div>
         </article>
       </div>
-      <div class="dlh-actions" style="margin-top:1.6rem"><a class="dl-btn dl-btn-primary" href="/workshop/">The Workshop →</a><a class="dl-btn dl-btn-ghost" href="https://youtu.be/tPzPl-0qWg4" target="_blank" rel="noopener noreferrer">The video tutorial ↗</a></div>
     </div>
   </section>
 

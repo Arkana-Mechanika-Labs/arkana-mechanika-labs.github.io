@@ -66,14 +66,7 @@ type: dlpage
 
 ## Language packs
 
-Language packs are made by players. Download one and put its folder in the game's `packs/languages` folder, then choose it under "Language pack" in the launcher.
-
-| Language | Pack | Status |
-|---|---|---|
-| Simplified Chinese (zh-Hans) | [darklands-restoration-zh-pack](https://github.com/ycsqwan/darklands-restoration-zh-pack) by ycsqwan | Community language pack, experimental, not yet fully proofread |
-| Russian (ru) | [walpurgis-russian-pack](https://github.com/Luger-git/walpurgis-russian-pack) by Luger-git, from the translation by Renonverbis | Community language pack, for 1.3.0-rc2 or later |
-
-Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ), and we will add it here.
+Play in Simplified Chinese or Russian, with packs made by players: the **[Languages page](/languages/)** has the downloads and how to install them.
 
 <div class="dld-workshop">
   <div>
@@ -81,8 +74,6 @@ Working on another language? Tell us on [Discord](https://discord.gg/HjzWvmHhqZ)
     <h3 id="translating-the-darklands-workshop-beta">The Walpurgis Workshop (beta)</h3>
 
 The **Walpurgis Workshop** is the translators' and modders' editor. Download it from the [same release as the game](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest). It needs the game 1.3.0-rc2 or later, and comes with six example mods and guides for translators and modders. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
-
-To play in another language, put a language pack in `packs/languages` and choose it on the launcher's Advanced tab.
 
   </div>
   <a class="dld-workshop-art dl-frame" href="/workshop/"><img src="/images/1.2.0/workshop-editor-card-text.png" alt="A card text in the Workshop, with the game's preview" loading="lazy"></a>

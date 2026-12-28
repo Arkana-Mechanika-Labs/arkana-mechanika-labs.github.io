@@ -701,3 +701,18 @@ a.dlw-guide:hover { border-color: var(--gold); transform: translateY(-2px); }
 .dlw-mod img { display: block; width: 100%; image-rendering: pixelated; }
 .dlw-mod figcaption { margin-top: .8rem; font-size: .93rem; line-height: 1.6; color: var(--parch-dim); text-align: left; font-style: normal; }
 @media (max-width: 860px) { .dlw-mods-gallery, .dlw-mod-pair { grid-template-columns: 1fr; } }
+
+/* ---- Language packs (layouts/_partials/language-packs.html): the Languages page and the home page ---- */
+.dlg-packs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.4rem; margin: 1.5rem 0 2rem; }
+.dlg-pack { display: flex; flex-direction: column; min-width: 0; background: var(--ink-1); border: 1px solid var(--rule); border-top: 2px solid var(--gold); }
+.dlg-pack > img { display: block; width: 100%; height: auto; margin: 0; border-bottom: 1px solid var(--rule); }
+.dlg-body { display: flex; flex-direction: column; flex: 1; padding: 1.4rem 1.5rem 1.5rem; }
+.dlg-pack h3, .content .dlg-pack h3 { margin: 0 0 .5rem !important; font-family: var(--serif); font-weight: 400; font-size: 2rem !important; line-height: 1.2; color: var(--parch); }
+.dlg-pack h3 small { display: block; margin-top: .2rem; font-size: 1.1rem; color: var(--gold-hi); }
+.dlg-pack p { margin: 0 0 .6rem; line-height: 1.6; font-size: 1rem; }
+.dlg-status { color: var(--parch-mute); }
+.dlg-get { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; margin-top: auto; padding-top: .8rem; }
+.dlg-btn { background: var(--gold); color: var(--ink-0) !important; border-radius: 7px; }
+.dlg-btn:hover { background: var(--gold-hi); }
+.dlg-yours { background: none; border: 1px dashed var(--rule); justify-content: center; }
+.dlg-yours .dlg-body { flex: 0 1 auto; }

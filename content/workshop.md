@@ -48,7 +48,7 @@ toc: false
   </div>
 </div>
 
-<p class="dlw-note">The Workshop includes samples of the opening in French, Spanish, Polish, Russian, Greek, Japanese and Korean. Players’ language packs are listed on the <a href="/download/#language-packs">Download page</a>.</p>
+<p class="dlw-note">The Workshop includes samples of the opening in French, Spanish, Polish, Russian, Greek, Japanese and Korean. Players’ language packs are on the <a href="/languages/">Languages page</a>.</p>
 
 <h2 id="what-it-does">What it does</h2>
 
@@ -100,7 +100,7 @@ toc: false
   <div class="dla-text">
     <div class="dl-kicker">In the game</div>
     <h3 class="dlw-h3">Your pack in the game</h3>
-    <p>Here, the city church card in eight languages: seven from the sample packs, and Chinese from the pack by <a href="https://github.com/ycsqwan">ycsqwan</a>. To play a finished pack, put it in the <code>packs/languages</code> folder inside Walpurgis and choose it on the launcher's Advanced tab.</p>
+    <p>Here, the city church card in eight languages: seven from the sample packs, and Chinese from the pack by <a href="https://github.com/ycsqwan">ycsqwan</a>. To play a finished pack, see <a href="/languages/#install">how to install one</a>.</p>
   </div>
   <figure class="dla-figure">
     {{< language-show >}}

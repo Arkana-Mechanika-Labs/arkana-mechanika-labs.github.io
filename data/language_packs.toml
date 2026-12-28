@@ -1,0 +1,33 @@
+# The players' language packs, shown on the Languages page and on the home page
+# (layouts/_partials/language-packs.html). To add a pack, copy a [[packs]] block.
+#   native, lang   the language's own name, and its code
+#   english        its English name
+#   by             the author; from: the translation it is made from, if it is someone else's
+#   status, needs  one short line each
+#   zip, page      the direct download, and the pack's own page
+#   image, alt     a 960x600 screenshot taken with this pack, in static/images/languages/
+
+[[packs]]
+native = "简体中文"
+lang = "zh-Hans"
+english = "Simplified Chinese"
+by = "ycsqwan"
+status = "Experimental, not yet fully proofread"
+needs = "Walpurgis 1.1.4 or later"
+zip = "https://github.com/ycsqwan/darklands-restoration-zh-pack/archive/refs/heads/main.zip"
+page = "https://github.com/ycsqwan/darklands-restoration-zh-pack"
+image = "church-zh.jpg"
+alt = "A city church card in Simplified Chinese"
+
+[[packs]]
+native = "Русский"
+lang = "ru"
+english = "Russian"
+by = "Luger-git"
+from = "Renonverbis"
+status = "Version 1.0"
+needs = "Walpurgis 1.3.0-rc2 or later"
+zip = "https://github.com/Luger-git/walpurgis-russian-pack/releases/latest/download/ru.zip"
+page = "https://github.com/Luger-git/walpurgis-russian-pack"
+image = "pack-ru-city-gate.jpg"
+alt = "A city gate card in Russian"

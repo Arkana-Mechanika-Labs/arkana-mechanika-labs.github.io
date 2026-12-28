@@ -1,0 +1,28 @@
+{{- /*
+  One card per language pack, then a card that invites translators.
+  Used on the home page and the Languages page. The packs are listed in data/language_packs.toml;
+  the styles are in drp.css, "Language packs".
+*/ -}}
+<div class="dlg-packs">
+  {{- range site.Data.language_packs.packs }}
+  <article class="dlg-pack">
+    <img src="/images/languages/{{ .image }}" alt="{{ .alt }}" width="960" height="600" loading="lazy">
+    <div class="dlg-body">
+      <h3><span lang="{{ .lang }}">{{ .native }}</span> <small>{{ .english }}</small></h3>
+      <p>By {{ .by }}{{ with .from }}, from the translation by {{ . }}{{ end }}</p>
+      <p class="dlg-status">{{ .status }}<br>Needs {{ .needs }}</p>
+      <div class="dlg-get">
+        <a class="dl-btn dlg-btn" href="{{ .zip }}" aria-label="Download the {{ .english }} pack">Download the pack</a>
+        <a href="{{ .page }}" target="_blank" rel="noopener noreferrer" aria-label="The {{ .english }} pack's page on GitHub (opens another site)">Its page ↗</a>
+      </div>
+    </div>
+  </article>
+  {{- end }}
+  <article class="dlg-pack dlg-yours">
+    <div class="dlg-body">
+      <h3>Your language?</h3>
+      <p>Translate the game with the Walpurgis Workshop, a free editor that shows each text as the game draws it. No programming needed.</p>
+      <div class="dlg-get"><a class="dl-btn dl-btn-ghost" href="/workshop/">Start translating</a></div>
+    </div>
+  </article>
+</div>

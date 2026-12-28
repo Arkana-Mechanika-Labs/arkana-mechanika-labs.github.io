@@ -39,129 +39,160 @@ enableRobotsTXT = true
     [menu.main.params]
       cta = true
   [[menu.main]]
-    name = "The Walpurgis Workshop"
-    url = "/workshop/"
-    parent = "game"
-    weight = 5
-    [menu.main.params]
-      description = "Translate the game and make mods"
-  [[menu.main]]
-    name = "News"
-    url = "/news/"
+    identifier = "play"
+    name = "Play"
     weight = 10
   [[menu.main]]
-    identifier = "game"
-    name = "The Game"
+    name = "Languages"
+    url = "/languages/"
+    parent = "play"
+    weight = 10
+    [menu.main.params]
+      description = "Play in your language: the players' packs"
+  [[menu.main]]
+    name = "Linux & Steam Deck"
+    url = "/download/#linux-and-the-steam-deck-experimental"
+    parent = "play"
     weight = 20
+    [menu.main.params]
+      description = "How to install and start it there"
+  [[menu.main]]
+    name = "The Restored Rules"
+    url = "/restored/"
+    parent = "play"
+    weight = 30
+    [menu.main.params]
+      description = "What the 1992 game holds but never lets you reach"
+  [[menu.main]]
+    name = "Restoration FAQ"
+    url = "/faq/"
+    parent = "play"
+    weight = 40
+    [menu.main.params]
+      description = "Questions about the project"
+  [[menu.main]]
+    identifier = "create"
+    name = "Create"
+    weight = 20
+  [[menu.main]]
+    name = "The Walpurgis Workshop"
+    url = "/workshop/"
+    parent = "create"
+    weight = 10
+    [menu.main.params]
+      description = "The editor: translate the game and make mods"
+  [[menu.main]]
+    name = "Make a mod"
+    url = "/workshop/#mods-preview"
+    parent = "create"
+    weight = 20
+    [menu.main.params]
+      description = "Stories, quests, places, items and saints"
+  [[menu.main]]
+    name = "File Formats"
+    url = "/formats/"
+    parent = "create"
+    weight = 30
+    [menu.main.params]
+      description = "The game's files, documented"
+  [[menu.main]]
+    name = "Tools"
+    url = "/tools/"
+    parent = "create"
+    weight = 40
+    [menu.main.params]
+      description = "The project's own tools"
+  [[menu.main]]
+    identifier = "discover"
+    name = "Discover"
+    weight = 30
   [[menu.main]]
     name = "The Darklands FAQ 4.0"
     url = "/community-faq/"
-    parent = "game"
+    parent = "discover"
     weight = 10
     [menu.main.params]
       description = "The players' guide, checked against the original program"
   [[menu.main]]
     name = "History"
     url = "/history/"
-    parent = "game"
+    parent = "discover"
     weight = 20
     [menu.main.params]
       description = "The video series on how Darklands was made"
   [[menu.main]]
     name = "Bugs & Oddities"
     url = "/formats/original-bugs-and-oddities/"
-    parent = "game"
+    parent = "discover"
     weight = 30
     [menu.main.params]
       description = "The 1992 game's quirks and defects, explained"
   [[menu.main]]
-    identifier = "project"
-    name = "Project"
-    weight = 30
-  [[menu.main]]
-    name = "Roadmap"
-    url = "/roadmap/"
-    parent = "project"
-    weight = 10
-    [menu.main.params]
-      description = "What comes next"
-  [[menu.main]]
-    name = "The Restored Rules"
-    url = "/restored/"
-    parent = "project"
-    weight = 15
-    [menu.main.params]
-      description = "What the 1992 game holds but never lets you reach"
-  [[menu.main]]
-    name = "How It Is Made"
-    url = "/method/"
-    parent = "project"
-    weight = 20
-    [menu.main.params]
-      description = "How we compare Walpurgis with the original game"
-  [[menu.main]]
-    name = "Restoration FAQ"
-    url = "/faq/"
-    parent = "project"
-    weight = 30
-    [menu.main.params]
-      description = "Questions about the project"
-  [[menu.main]]
-    name = "File Formats"
-    url = "/formats/"
-    parent = "project"
-    weight = 40
-    [menu.main.params]
-      description = "The game's files, documented"
-  [[menu.main]]
-    name = "Tools"
-    url = "/tools/"
-    parent = "project"
-    weight = 50
-    [menu.main.params]
-      description = "The project's own tools"
-  [[menu.main]]
     name = "Links"
     url = "/links/"
-    parent = "project"
-    weight = 70
+    parent = "discover"
+    weight = 40
     [menu.main.params]
       description = "Darklands sites, and where to get the game"
   [[menu.main]]
-    identifier = "community"
-    name = "Community"
+    identifier = "project"
+    name = "Project"
     weight = 40
   [[menu.main]]
     name = "Get Involved"
     url = "/community/"
-    parent = "community"
+    parent = "project"
     weight = 10
     [menu.main.params]
       description = "Play, report, translate, research"
   [[menu.main]]
+    name = "Roadmap"
+    url = "/roadmap/"
+    parent = "project"
+    weight = 20
+    [menu.main.params]
+      description = "What comes next"
+  [[menu.main]]
+    name = "How It Is Made"
+    url = "/method/"
+    parent = "project"
+    weight = 30
+    [menu.main.params]
+      description = "How we compare Walpurgis with the original game"
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    parent = "project"
+    weight = 40
+    [menu.main.params]
+      description = "Who we are"
+  [[menu.main]]
     name = "Discord ↗"
     url = "https://discord.gg/HjzWvmHhqZ"
-    parent = "community"
-    weight = 20
+    parent = "project"
+    weight = 50
     [menu.main.params]
       description = "Talk with other players"
   [[menu.main]]
     name = "GitHub ↗"
     url = "https://github.com/Arkana-Mechanika-Studios/walpurgis"
-    parent = "community"
-    weight = 30
+    parent = "project"
+    weight = 60
     [menu.main.params]
       description = "Source code and problem reports"
   [[menu.main]]
     name = "Other projects"
     url = "/projects/"
-    weight = 47
+    parent = "project"
+    weight = 70
+    [menu.main.params]
+      description = "The studio's tools and other classics"
   [[menu.main]]
-    name = "About"
-    url = "/about/"
-    weight = 45
+    name = "News"
+    url = "/news/"
+    weight = 50
   [[menu.main]]
     name = "Search"
-    weight = 50
+    weight = 60
     [menu.main.params]
       type = "search"
