@@ -161,7 +161,28 @@ type: dlpage
       <p class="dlp-soon"><a href="https://youtu.be/4hfuNTC0jcM" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a> · The sources, pictures and music are listed under the video.</p>
     </div>
   </article>
+  <article class="dlp-episode">
+    <div class="dlh-player dl-frame" data-yt="cIRM-rOKJjY" data-title="A History of Darklands, Part 8: The Designers Return" role="button" tabindex="0" aria-label="Play part 8 (loads YouTube)">
+      <img class="smooth" src="/images/history/part8-night-watch.png" alt="" loading="lazy">
+      <button type="button" aria-hidden="true" tabindex="-1">▶</button>
+      <span class="note">Plays from YouTube once you click</span>
+    </div>
+    <div>
+      <div class="dl-kicker">Part 8 · 8 minutes · out now</div>
+      <h2 class="dl-title">The Designers Return</h2>
+      <p>Between 2011 and 2020, Darklands goes back on sale and its designer goes back to its players: the game on GOG and Steam, the owners who kept changing, Josh Sawyer crossing Germany by train with the game running, the questions Arnold Hendrick answered for three years, the sequel he couldn’t fund and the new game he began instead, and the papers and backup tape that Doug Whatley gave to a museum. In memory of Arnold Hendrick (1950–2020).</p>
+      <ol class="dlp-chapters">
+        <li><a href="https://youtu.be/cIRM-rOKJjY?t=57" target="_blank" rel="noopener noreferrer">Back on sale</a> <span class="dlp-time">0:57</span></li>
+        <li><a href="https://youtu.be/cIRM-rOKJjY?t=132" target="_blank" rel="noopener noreferrer">New readers</a> <span class="dlp-time">2:12</span></li>
+        <li><a href="https://youtu.be/cIRM-rOKJjY?t=164" target="_blank" rel="noopener noreferrer">Ask the original designer</a> <span class="dlp-time">2:44</span></li>
+        <li><a href="https://youtu.be/cIRM-rOKJjY?t=258" target="_blank" rel="noopener noreferrer">A new Darklands</a> <span class="dlp-time">4:18</span></li>
+        <li><a href="https://youtu.be/cIRM-rOKJjY?t=328" target="_blank" rel="noopener noreferrer">The box and the tape</a> <span class="dlp-time">5:28</span></li>
+        <li><a href="https://youtu.be/cIRM-rOKJjY?t=413" target="_blank" rel="noopener noreferrer">Arnold Hendrick</a> <span class="dlp-time">6:53</span></li>
+      </ol>
+      <p class="dlp-soon"><a href="https://youtu.be/cIRM-rOKJjY" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a> · The sources, pictures and music are listed under the video.</p>
+    </div>
+  </article>
   <article class="dlp-episode dlp-later">
-    <div><div class="dl-kicker">Later parts</div><p>Part 8, <em>The Designers Return</em>, comes next: Darklands back on sale, and the people who made it talking to its players again.</p></div>
+    <div><div class="dl-kicker">Later parts</div><p>Part 9 comes next: the games made in the spirit of Darklands, and how the original came to be rebuilt.</p></div>
   </article>
 </div>
