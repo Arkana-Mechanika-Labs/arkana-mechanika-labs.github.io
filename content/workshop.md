@@ -1,13 +1,13 @@
 ---
 title: The Walpurgis Workshop
-description: "The Walpurgis Workshop (beta): a free editor for translating the whole of Darklands into your language, and for making mods without writing a file: a story map, a storyboard, quests, places, items and saints. Beta 1.3.0-beta.2, with the game's 1.3.0-rc2, and six example mods."
+description: "The Walpurgis Workshop (beta): a free editor for translating the whole of Darklands into your language, and for making mods without writing a file: a story map, a storyboard, quests, companions, places, items, saints and maps of your own. Beta 1.3.0-beta.3, with the game's 1.3.0-rc3, and six example mods."
 type: dlpage
 toc: false
 ---
 
 <div class="dld-top">
   <div class="dld-intro">
-    <div class="dl-kicker">Workshop beta · for Walpurgis 1.3.0-rc2 or later</div>
+    <div class="dl-kicker">Workshop beta · for Walpurgis 1.3.0-rc3 or later</div>
     <p class="dlp-lead">Play Darklands in your language. The Workshop is a free editor for translating the whole game: the card texts, the screens, the names of items, places and saints, and the battle messages.</p>
     <p>It shows every text as the game draws it, checks your translation with the game's own check, and starts the game at the text you are working on. It is a beta, made for translators who are not programmers.</p>
     <p>The Workshop reads text, pictures and fonts from your English copy of Darklands 483.07. It includes short translation samples in seven languages.</p>
@@ -140,7 +140,7 @@ toc: false
   <div class="dld-step">
     <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
     <h3>Install Walpurgis</h3>
-    <p>Get <strong>Walpurgis 1.3.0-rc2</strong> or later from the <a href="/download/">Download page</a> or the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest">same release</a> as the Workshop. Install Walpurgis in its own folder, separate from Darklands. You can edit with an older engine, but you need version 1.3.0-rc2 or later to try a card in the game.</p>
+    <p>Get <strong>Walpurgis 1.3.0-rc3</strong> or later from the <a href="/download/">Download page</a> or the <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest">same release</a> as the Workshop. Install Walpurgis in its own folder, separate from Darklands. You can edit with an older engine, but you need version 1.3.0-rc3 or later to try a card in the game.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h6l2 2h10V19H3z"/><path d="M12 11.5v5M9.5 14l2.5 2.5 2.5-2.5"/></svg>
@@ -186,7 +186,7 @@ toc: false
     </a>
     <a class="dlw-guide" href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/workshop/README.md" target="_blank" rel="noopener noreferrer">
       <strong>The guide for modders ↗</strong>
-      <span>13 chapters with pictures, from a first mod in 15 minutes to sharing it. It comes with the Workshop too.</span>
+      <span>14 chapters with pictures, from a first mod in 15 minutes to sharing it. It comes with the Workshop too.</span>
     </a>
     <div class="dlw-guide">
       <strong>The reference</strong>
@@ -197,9 +197,9 @@ toc: false
 
 <section class="dlw-preview" id="mods-preview">
   <div class="dlw-preview-head">
-    <div class="dl-kicker">In 1.3.0-rc2 · beta</div>
+    <div class="dl-kicker">In 1.3.0-rc3 · beta</div>
     <h2>Mods (beta)</h2>
-    <p class="dlw-intro">The Workshop makes mods as well as translations, and you write no file by hand. A mod can tell a whole storyline: quests with a giver, a destination, a reward and a deadline, events at a spot on the map or on a date, cities under siege or at a fair, new places, and castles and mines to explore. These storyline parts were tested automatically, and hardly by hand yet, so tell us how it went. Six example mods come with the Workshop, to play and to learn from. The mod format is still in beta, so it may change a little before it is final, and a mod made now may need a small change then.</p>
+    <p class="dlw-intro">The Workshop makes mods as well as translations, and you write no file by hand. A mod can tell a whole storyline: quests with a giver, a destination, a reward and a deadline, events at a spot on the map or on a date, companions who join the party, cities under siege or at a fair, new places, and castles and mines to explore. It can also bring a second map, a land of its own to which the party sails. These parts were tested automatically, and hardly by hand yet, so tell us how it went. Six example mods come with the Workshop, to play and to learn from. The mod format is still in beta, so it may change a little before it is final, and a mod made now may need a small change then.</p>
   </div>
 
   <div class="dlw-preview-grid dlw-mods-one">
@@ -213,14 +213,35 @@ toc: false
     </figure>
   </div>
 
+  <h3 class="dlw-mods-title" id="maps">Maps of your own</h3>
+  <p class="dlw-intro">New in beta.3: <strong>New map…</strong> on the start page begins a land of your own. It is an empty sea at first, or empty grassland, and you paint the rest; or you take a ready-made island or wide land, with two towns and a road that you can walk on at once. You can save an unfinished map, and the page says what it still needs. The <strong>Maps</strong> page also takes in a map you have. The party sails there from a harbour of the game, or a new game begins there. Your cards and quests name its places like the game's own. <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/blob/master/docs/workshop/14-maps.md" target="_blank" rel="noopener noreferrer">How to make one ↗</a></p>
+  <div class="dlw-preview-grid dlw-mods-one">
+    <figure class="dlw-preview-shot">
+      <div class="dl-frame"><a href="/images/1.3.0/workshop-map.png" target="_blank" title="Open full size"><img src="/images/1.3.0/workshop-map.png" alt="The Maps page: a made-up land with marks for its towns, villages and castles, a ship's way between two towns, and the panel of the town chosen" loading="lazy"></a></div>
+      <figcaption><strong>The whole land.</strong> Put down towns, villages and castles, drag them, and draw ships from town to town. What the check finds is marked at its place, and the game starts at any place you choose.</figcaption>
+    </figure>
+    <figure class="dlw-preview-shot">
+      <div class="dl-frame"><a href="/images/1.3.0/workshop-map-paint.png" target="_blank" title="Open full size"><img src="/images/1.3.0/workshop-map-paint.png" alt="Painting the sea along the coast of a made-up land, with the brushes for each kind of land above the map" loading="lazy"></a></div>
+      <figcaption><strong>Paint the land.</strong> Sea, woods, hills, rivers and roads, with a brush, a line or a fill. The brush goes round your towns and places. This map has made-up tiles; without tiles of its own it shows the game's, from your copy.</figcaption>
+    </figure>
+    <figure class="dlw-preview-shot">
+      <div class="dl-frame"><a href="/images/1.3.0/workshop-map-town.png" target="_blank" title="Open full size"><img src="/images/1.3.0/workshop-map-town.png" alt="The panel of a town on a made-up island: a tick for each building and shop, with names and how good a shop is" loading="lazy"></a></div>
+      <figcaption><strong>What a town has.</strong> Choose how large it is and who rules it, tick its buildings and shops, and say how good each shop is. Or take all of it over from a town of the game, and change what you like.</figcaption>
+    </figure>
+    <figure class="dlw-preview-shot">
+      <div class="dl-frame"><a href="/images/1.3.0/workshop-map-tiles.png" target="_blank" title="Open full size"><img src="/images/1.3.0/workshop-map-tiles.png" alt="The tiles page: made-up woods on a sample land, and their sixteen pictures" loading="lazy"></a></div>
+      <figcaption><strong>Tiles of your own.</strong> Drop your pictures on a sample land and see how they join. Where you have none, the game's own are drawn.</figcaption>
+    </figure>
+  </div>
+
   <div class="dlw-features dlw-preview-list">
     <div class="dlw-feature">
       <h3>New things and changes</h3>
-      <p>Forms for new places, items, saints, enemy types and potions, and for changes to the game's own items, cities, places, enemies, formulae and saints, with your own pictures and sounds.</p>
+      <p>Forms for companions, new places, items, saints, enemy types and potions, and for changes to the game's own items, cities, places, enemies, formulae and saints, with your own pictures and sounds.</p>
     </div>
     <div class="dlw-feature">
       <h3>Tools for modders</h3>
-      <p><strong>Check</strong> explains every problem with the game's own messages, <strong>Try in the game</strong> starts the game with your mod at a shop, a card, a battle or a saved game, and <strong>Pack to share…</strong> makes the zip. The Workshop asks before changes not saved are lost.</p>
+      <p><strong>Check</strong> explains every problem with the game's own messages, <strong>Try in the game</strong> starts the game with your mod at a shop, a card, a battle or a saved game, and <strong>Pack to share…</strong> makes the zip. The Workshop asks before changes not saved are lost, and what you write into a mod's files by hand stays.</p>
     </div>
     <div class="dlw-feature">
       <h3>One mod format</h3>

@@ -12,7 +12,7 @@ params:
   <div class="drp-hero-copy">
     <div class="drp-hero-eyebrow">Arkana Mechanika Studios</div>
     <p class="drp-hero-tagline">Darklands, rebuilt for today's Windows</p>
-    <p class="drp-hero-subtitle">MicroProse's 1992 role-playing game of saints, alchemy, witches and robber knights, running without DOSBox and playing exactly like the original. Version 1.3.0-rc2 is the current release.</p>
+    <p class="drp-hero-subtitle">MicroProse's 1992 role-playing game of saints, alchemy, witches and robber knights, running without DOSBox and playing exactly like the original. Version 1.3.0-rc3 is the current release.</p>
     <div class="drp-hero-buttons">
       <a href="/download/" class="drp-btn drp-btn-primary">Download</a>
       <a href="https://discord.gg/HjzWvmHhqZ" class="drp-btn drp-btn-outline" target="_blank" rel="noopener noreferrer">Join the Discord ↗</a>
@@ -47,8 +47,8 @@ Darklands is MicroProse's ambitious 1992 role-playing game set in a grounded, fo
 Walpurgis brings it back as a native program. This is not a remake and not an emulator: every rule of the original — combat, prices, saints, alchemy, the cards of every city and encounter, the generators of castles, mines and battlefields — has been rewritten from the original program and checked against it. The screens, the music and the sound are the original's, drawn and played from your own copy of the game.
 
 <div class="drp-current-note">
-  <strong>Version 1.3.0-rc2 is out</strong>
-  <p>Choose the rules you play: Fixed, the new default, mends the 1992 game's gameplay bugs; Original keeps the 1992 rules; Restored adds five things the 1992 game holds or promises but never gives you. New in 1.3: a quest screen (Alt+J), mods with full storylines, 27 more bugs fixed, and a new Workshop beta. You need your own copy of Darklands (GOG or Steam). <a href="/news/1.3.0-rc2-released/">What's new →</a> <a href="/download/">Get it →</a></p>
+  <strong>Version 1.3.0-rc3 is out</strong>
+  <p>Choose the rules you play: Fixed, the new default, mends the 1992 game's gameplay bugs; Original keeps the 1992 rules; Restored adds five things the 1992 game holds or promises but never gives you. New in 1.3: a quest screen (Alt+J), mods with full storylines and a second map to sail to, 28 more bugs fixed, and a new Workshop beta. You need your own copy of Darklands (GOG or Steam). <a href="/news/1.3.0-rc3-released/">What's new →</a> <a href="/download/">Get it →</a></p>
 </div>
 
 ## New on the way to 1.0

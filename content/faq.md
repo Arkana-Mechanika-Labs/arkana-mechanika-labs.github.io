@@ -16,7 +16,7 @@ Yes. The Walpurgis download requires a separate installation of Darklands 483.07
 
 ### What do I need to run it?
 
-Windows x64 or Linux x64. No .NET installation and no DOSBox: on Windows, unpack the zip and start `Walpurgis Launcher.exe` (or `Walpurgis.exe` to go straight to the game). The Linux build, also meant for the Steam Deck, is on the [download page](/download/); SDL 3 comes with it.
+Windows x64 or Linux x64. No .NET installation and no DOSBox: on Windows, unpack the zip and start `Walpurgis.exe`. It opens its settings screen first; tick **Skip this screen next time** there to go straight to the game from then on. The Linux build, also meant for the Steam Deck, is on the [download page](/download/); SDL 3 comes with it.
 
 ### Does it play like the original?
 

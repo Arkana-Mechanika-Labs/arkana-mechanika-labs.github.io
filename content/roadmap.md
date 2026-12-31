@@ -80,7 +80,7 @@ Walpurgis runs natively and reads the pictures, music and sound from your copy o
 <div class="drm-body">
 <h3 id="13-the-battle-fixes-and-mods-in-the-works">The battle fixes and mods</h3>
 
-[1.3.0-rc2](/news/1.3.0-rc2-released/) is out, the second release candidate of the first version under the name Walpurgis, with a quest screen, mods with full storylines, travel maps in picture packs and 27 more bug fixes. If nothing serious turns up in about a week, the same build is named 1.3.0. What 1.3 is about:
+[1.3.0-rc3](/news/1.3.0-rc3-released/) is out, the third release candidate of the first version under the name Walpurgis, with a quest screen, mods with full storylines and a second map to sail to, travel maps in picture packs and 28 more bug fixes. What 1.3 is about:
 
 - the battle engine restructured, checked against the original after every change, and then the battle fixes;
 - the remaining sets of fixes of the original's bugs, set by set, and fixes for the problems players report;
@@ -89,7 +89,8 @@ Walpurgis runs natively and reads the pictures, music and sound from your copy o
 - the **mod system and its tools**, built so that the mod format is fixed only once:
   - the mod specification, after a review of the draft on the Discord;
   - one mod format and its loader: today's picture, sound, language and font packs become mods, with a checker that explains every problem, and a **Mods** tab in the launcher;
-  - mods that change the game's records (items, cities, saints, formulae, enemies) and add new ones; and **whole storylines**, with cards, quests, events on the map or on a date, cities that change for a time, new places, and castles and mines to explore;
+  - mods that change the game's records (items, cities, saints, formulae, enemies) and add new ones; and **whole storylines**, with cards, quests, events on the map or on a date, cities that change for a time, companions, new places, and castles and mines to explore;
+  - **a second map** in a mod: a land of its own to sail to or to begin in, with its own tiles if the mod wants them, painted in the Workshop from an empty sea or a ready-made land;
   - the **Workshop** as the modders' tool too, with an editor for each kind of mod, six example mods and a guide ([more on the Workshop page](/workshop/#mods-preview));
   - a **developer mode** in the game.
 - **Custom** rules: single rule switches set by hand, in developer mode, for mod makers; the game is then shown as Custom.

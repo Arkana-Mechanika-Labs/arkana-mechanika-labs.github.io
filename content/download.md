@@ -9,7 +9,7 @@ type: dlpage
   <div class="dld-intro">
     <div class="dl-kicker">Latest release</div>
     <p class="dlp-lead">Download the Walpurgis engine for Windows or Linux. Choose the rules you play, Original, Fixed or Restored, and add mods from the launcher's Mods tab.</p>
-    <p class="dld-links"><a href="/news/1.3.0-rc2-released/">What's new in 1.3.0-rc2</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
+    <p class="dld-links"><a href="/news/1.3.0-rc3-released/">What's new in 1.3.0-rc3</a> · <a href="#release-notes">Release notes</a> · <a href="https://github.com/Arkana-Mechanika-Studios/walpurgis/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a></p>
     <div class="dld-need">
       <img class="dld-need-art" src="/images/download/jean-mielot.jpg" alt="Jean Miélot, a 15th-century scribe, copying a book at his desk" title="Jean Miélot at his desk, Brussels, 15th century. Public domain, via Wikimedia Commons." loading="lazy">
       <div class="dld-need-text">
@@ -38,29 +38,29 @@ type: dlpage
   <div class="dld-step">
     <span class="dld-num">1</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg>
     <h3>Unpack</h3>
-    <p>Unpack the zip into a folder of its own, or over your 1.2, 1.1.x or 1.0 folder: on its first start it copies your settings across from the old name and says so. No .NET installation is needed.</p>
+    <p>Unpack the zip into a folder of its own, or over your 1.2, 1.1.x or 1.0 folder to keep your settings: on its first start it copies them across from the old name and says so. Your saved games stay in the game's own folder and work at once. No .NET installation is needed.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">2</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
-    <h3>Start the launcher</h3>
-    <p>Start <code>Walpurgis Launcher.exe</code>. It finds your Darklands by itself (GOG, Steam, or a folder next to it). Check the game folder and the settings: display, picture filter with a preview, sound and packs.</p>
+    <h3>Start Walpurgis</h3>
+    <p>Start <code>Walpurgis.exe</code>. It opens the launcher, its settings screen, and finds your Darklands by itself (GOG, Steam, or a folder next to it). Check the game folder and the settings: display, picture filter with a preview, sound and packs.</p>
   </div>
   <div class="dld-step">
     <span class="dld-num">3</span><svg class="dld-icon dld-step-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>
     <h3>Play</h3>
-    <p>Press Play. It starts like the original: the banner, the opening, then the start screen. Later, <code>Walpurgis.exe</code> starts the game directly. Mods are ticked and ordered on the launcher's <strong>Mods</strong> tab.</p>
+    <p>Press Play. It starts like the original: the banner, the opening, then the start screen. To go straight to the game from then on, tick <strong>Skip this screen next time</strong>; hold <strong>Shift</strong> as the program starts to see the launcher again. Mods are ticked and ordered on the launcher's <strong>Mods</strong> tab.</p>
   </div>
 </div>
 
 <figure class="dld-shot">
-  <div class="dl-frame"><img src="/images/1.3.0/launcher.jpg" alt="The launcher, with its General, Advanced and Mods tabs, the game folder, the display and sound settings and the Play button" loading="lazy"></div>
+  <div class="dl-frame"><img src="/images/1.3.0/launcher.jpg" alt="The launcher, with its General, Advanced and Mods tabs, the game folder, the display and sound settings, the box Skip this screen next time and the Play button" loading="lazy"></div>
   <figcaption>The launcher. Its settings are kept in <code>walpurgis.settings.json</code>.</figcaption>
 </figure>
 
 <details class="dld-older">
 <summary>What is in the zip</summary>
 
-`Walpurgis.exe`, `Walpurgis Launcher.exe`, `SDL3.dll`, `libmt32emu.dll`, an `MT32_ROMS` folder for your MT-32 ROM files, a `SOUNDFONT` folder for a SoundFont of your own, `mods` and `packs` folders (with the HD fonts pack, and room for language and sound packs), the licence, the third-party notices, the guides and the release notes.
+`Walpurgis.exe`, `SDL3.dll`, `libmt32emu.dll`, an `MT32_ROMS` folder for your MT-32 ROM files, a `SOUNDFONT` folder for a SoundFont of your own, `mods` and `packs` folders (with the HD fonts pack, and room for language and sound packs), the licence, the third-party notices, the guides and the release notes.
 
 </details>
 
@@ -73,7 +73,7 @@ Play in Simplified Chinese or Russian, with packs made by players: the **[Langua
     <div class="dl-kicker">Translating and modding</div>
     <h3 id="translating-the-darklands-workshop-beta">The Walpurgis Workshop (beta)</h3>
 
-The **Walpurgis Workshop** is the translators' and modders' editor. Download it from the [same release as the game](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest). It needs the game 1.3.0-rc2 or later, and comes with six example mods and guides for translators and modders. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
+The **Walpurgis Workshop** is the translators' and modders' editor. Download it from the [same release as the game](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases/latest). Take the two from the same release: it needs the game 1.3.0-rc3 or later. It comes with six example mods and guides for translators and modders. Unzip it into the game's folder. What it does, the samples and the video tutorial are on the **[Workshop page](/workshop/)**.
 
   </div>
   <a class="dld-workshop-art dl-frame" href="/workshop/"><img src="/images/1.2.0/workshop-editor-card-text.png" alt="A card text in the Workshop, with the game's preview" loading="lazy"></a>
@@ -83,7 +83,7 @@ The **Walpurgis Workshop** is the translators' and modders' editor. Download it 
 
 <figure class="dld-tux"><img src="/images/download/tux.png" alt="Tux, the Linux penguin" loading="lazy"><figcaption>Tux by Larry Ewing, made with The GIMP.</figcaption></figure>
 
-The Linux archive is built for Linux x64. On Steam Deck, try desktop mode or add it to Steam as a non-Steam game. Unpack it with `tar` so that `Walpurgis` stays executable, then start `./Walpurgis-Launcher` for the settings or `./Walpurgis` for the game. Coming from 1.2, run `./install-desktop-entries` again to replace the old menu entries. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. It has been tested on desktop Linux; on a real Steam Deck it has had little testing so far, so if something does not work, please report it with your distribution or device and what you saw.
+The Linux archive is built for Linux x64. On Steam Deck, try desktop mode or add it to Steam as a non-Steam game. Unpack it with `tar` so that `Walpurgis` stays executable, then start `./Walpurgis`: its settings screen comes first, as on Windows. `./Walpurgis-Launcher` shows that screen even when you have set it to be skipped. Coming from 1.2, run `./install-desktop-entries` again to replace the old menu entries. **SDL 3** comes with it (`libSDL3.so.0`, beside the program), so it also runs on systems without SDL 3 of their own, such as Ubuntu 24.04 and 22.04 or Debian 12. It finds the game in Steam's libraries (including the Deck's SD card), Heroic, GOG/Lutris and Wine prefixes. It has been tested on desktop Linux; on a real Steam Deck it has had little testing so far, so if something does not work, please report it with your distribution or device and what you saw.
 
 ## Good to know
 
@@ -123,9 +123,15 @@ The keys and the mouse are the original's (Alt-S save, Alt-L load, Alt-P pause, 
 
 The full notes of each release are on [GitHub](https://github.com/Arkana-Mechanika-Studios/walpurgis/releases).
 
+### 1.3.0-rc3, January 1, 2027
+
+The third release candidate of 1.3. There is **one program to start**: `Walpurgis.exe` opens the settings screen itself, and `Walpurgis Launcher.exe` is gone. **Esc on the load screen in a battle** goes back to the battle; from 1.2.0 to 1.3.0-rc2 the game lost its tasks, rewards and brews there, and a game saved after that cannot be mended, so go back to one saved before. Greeting a robber knight's men after losing to the knight no longer ends the program, the witches' altar in the dragon's land can be broken, the quest screen keeps open quests open after a battle, and letters no longer vanish beside the pointer with font packs. 1.3 now fixes 28 more of the 1992 game's bugs; **Fixed** mends 92 places, as in rc2. Mods can bring **a second map** to sail to, companions, a saint's help and city states by the calendar. Workshop 1.3.0-beta.3, in the same release, makes and paints such maps, and its guide for modders has a new chapter on them. All 1,057 recorded battles and sessions agree with the original. Your saved games work at once, and your settings carry over when you unzip it over your old folder. [What's new](/news/1.3.0-rc3-released/).
+
+SHA-256 of the Windows zip: `f710c07619eca7057fdfb7851b0d231e116edd8a683b9345a8d2266f6b9e592e`; of the Linux archive: `95c89b626b479c8cbc124d59c16a6d4ce1bc12b82660cb4a840900d55e79796a`
+
 ### 1.3.0-rc2, December 23, 2026
 
-The second release candidate of 1.3. It adds a **quest screen** (Alt+J), which keeps what the party was told of each quest; volumes for the music and the sound effects; and one more fix in the **Fixed** rules, which now mend 92 places: no more free starting kits on the party creation menu. 1.3 now fixes 27 more of the 1992 game's bugs. Translations are better: sharp menus with font packs, names typed in your own alphabet with a translation pack, and hot keys that work with any keyboard layout. Mods can tell **full storylines**, with quests, events on the map or on a date, cities under siege or at a fair, new places, and castles and mines to explore; these parts were tested automatically, and hardly by hand yet. Workshop 1.3.0-beta.2, in the same release, has a story map, a storyboard, a guide for modders and a sixth example mod, The Grey Keep. All 1,057 recorded battles and sessions agree with the original. Your saved games and settings carry over.
+The second release candidate of 1.3. It adds a **quest screen** (Alt+J), which keeps what the party was told of each quest; volumes for the music and the sound effects; and one more fix in the **Fixed** rules, which now mend 92 places: no more free starting kits on the party creation menu. 1.3 now fixes 27 more of the 1992 game's bugs. Translations are better: sharp menus with font packs, names typed in your own alphabet with a translation pack, and hot keys that work with any keyboard layout. Mods can tell **full storylines**, with quests, events on the map or on a date, cities under siege or at a fair, new places, and castles and mines to explore; these parts were tested automatically, and hardly by hand yet. Workshop 1.3.0-beta.2, in the same release, has a story map, a storyboard, a guide for modders and a sixth example mod, The Grey Keep. All 1,057 recorded battles and sessions agree with the original. Your saved games and settings carry over. [What's new](/news/1.3.0-rc2-released/).
 
 SHA-256 of the Windows zip: `c9a0f2d1d66e91feb0ed1a0ffcbd3bf9f27f92fe354cc60807fb690dd102dcbe`; of the Linux archive: `df92ab37c1dfd76c0b976fcc2395bd2dcbdd1a06aa0eef3525297db2a58b70b3`
 
